@@ -10,6 +10,8 @@ Menu.setApplicationMenu(null);
 const viewsRoot = path.join(__dirname, 'views');
 const allowedTemplates = new Set([
   'home/home.njk',
+  'admin/home/home.njk',
+  'admin/books_admin/books_admin.html',
   'book_detail/book_detail.njk'
 ]);
 
