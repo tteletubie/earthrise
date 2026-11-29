@@ -5,6 +5,16 @@
       template: 'home/home.njk',
       loadSharedFonts: true
     },
+    '#admin': {
+      template: 'admin/home/home.njk',
+      stylesheet: 'views/admin/home/styles.css',
+      loadSharedFonts: true
+    },
+    '#books-admin': {
+      template: 'admin/books_admin/books_admin.html',
+      stylesheet: 'views/admin/books_admin/styles.css',
+      loadSharedFonts: true
+    },
     '#book': {
       template: 'book_detail/book_detail.njk',
       stylesheet: 'views/book_detail/styles.css',
