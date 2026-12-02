@@ -2,6 +2,7 @@ const db = require('../database/connection');
 
 const questionTypes = new Set(['recordar', 'comprender', 'conectar']);
 const publicationStates = new Set(['Publicado', 'Borrador']);
+const contentTypes = new Set(['pdf', 'manual']);
 
 function requiredText(value, label, maxLength) {
   if (typeof value !== 'string') {
@@ -65,6 +66,7 @@ function getBooks() {
       l.ilustrador,
       l.portada_url,
       l.paginas,
+      l.tipo_contenido,
       l.minutos_lectura,
       l.estado,
       l.descripcion,
@@ -98,6 +100,7 @@ function getBook(id) {
       l.portada_url,
       l.archivo_url,
       l.paginas,
+      l.tipo_contenido,
       l.minutos_lectura,
       l.estado,
       c.nombre AS categoria,
@@ -114,6 +117,13 @@ function getBook(id) {
 
   if (!book) throw new Error('No se encontró el libro solicitado.');
 
+  const pages = db.prepare(`
+    SELECT orden, imagen_url, texto
+    FROM pagina_libro
+    WHERE id_libro = ?
+    ORDER BY orden
+  `).all(bookId);
+
   const activity = db.prepare(`
     SELECT id_actividad, titulo, instrucciones, minutos
     FROM actividad
@@ -122,7 +132,7 @@ function getBook(id) {
     LIMIT 1
   `).get(bookId);
 
-  if (!activity) return { ...book, activity: null };
+  if (!activity) return { ...book, paginas_contenido: pages, activity: null };
 
   const questions = db.prepare(`
     SELECT
@@ -140,7 +150,7 @@ function getBook(id) {
     ORDER BY p.orden
   `).all(activity.id_actividad);
 
-  return { ...book, activity: { ...activity, preguntas: questions } };
+  return { ...book, paginas_contenido: pages, activity: { ...activity, preguntas: questions } };
 }
 
 function saveBook(payload, activeUser) {
@@ -153,17 +163,32 @@ function saveBook(payload, activeUser) {
   const title = requiredText(payload.titulo, 'El título', 150);
   const author = requiredText(payload.autor, 'El autor', 120);
   const illustrator = optionalText(payload.ilustrador, 'El ilustrador', 120);
-  const description = optionalText(payload.descripcion, 'La descripción', 5000);
+  const description = optionalText(payload.descripcion, 'La descripción', 305);
   const categoryId = requiredId(payload.id_categoria, 'La categoría');
   const gradeId = requiredId(payload.id_grado, 'El grado');
-  const pages = optionalPositiveInteger(payload.paginas, 'El número de páginas');
+  const contentType = payload.tipo_contenido || 'pdf';
+  if (!contentTypes.has(contentType)) throw new Error('El formato del libro no es válido.');
+  const manualPages = payload.paginas_contenido;
+  const pages = contentType === 'manual'
+    ? requiredId(payload.paginas, 'El número de páginas')
+    : optionalPositiveInteger(payload.paginas, 'El número de páginas');
   const readingMinutes = optionalPositiveInteger(payload.minutos_lectura, 'El tiempo de lectura');
   const state = payload.estado;
   if (!publicationStates.has(state)) throw new Error('El estado de publicación no es válido.');
   const cover = Object.hasOwn(payload, 'portada_url')
     ? assetValue(payload.portada_url, 'La portada', false)
     : undefined;
-  const file = assetValue(payload.archivo_url, 'El archivo del libro', !bookId);
+  const file = assetValue(payload.archivo_url, 'El archivo del libro', contentType === 'pdf' && !bookId);
+  let normalizedPages = [];
+  if (contentType === 'manual') {
+    if (pages > 200 || !Array.isArray(manualPages) || manualPages.length !== pages) {
+      throw new Error('El libro debe tener entre 1 y 200 páginas, con contenido para cada una.');
+    }
+    normalizedPages = manualPages.map((page, index) => ({
+      image: assetValue(page?.imagen_url, `La imagen de la página ${index + 1}`, true),
+      text: requiredText(page?.texto, `El texto de la página ${index + 1}`, 10000)
+    }));
+  }
   const activityPayload = payload.activity;
 
   if (!db.prepare('SELECT 1 FROM categoria WHERE id_categoria = ?').get(categoryId)) {
@@ -187,27 +212,38 @@ function saveBook(payload, activeUser) {
     }
 
     const coverUrl = cover === undefined ? existing?.portada_url || null : cover;
-    const fileUrl = file || existing?.archivo_url;
-    if (!fileUrl) throw new Error('Selecciona el archivo del libro.');
+    const fileUrl = contentType === 'pdf' ? file || existing?.archivo_url || '' : '';
 
     let savedBookId = bookId;
     if (bookId) {
       db.prepare(`
         UPDATE libro
         SET id_categoria = ?, titulo = ?, autor = ?, ilustrador = ?, descripcion = ?,
-            portada_url = ?, archivo_url = ?, paginas = ?, minutos_lectura = ?, estado = ?
+            portada_url = ?, archivo_url = ?, tipo_contenido = ?, paginas = ?,
+            minutos_lectura = ?, estado = ?
         WHERE id_libro = ?
       `).run(categoryId, title, author, illustrator, description, coverUrl, fileUrl,
-        pages, readingMinutes, state, bookId);
+        contentType, pages, readingMinutes, state, bookId);
     } else {
       const result = db.prepare(`
         INSERT INTO libro (
           id_categoria, titulo, autor, ilustrador, descripcion, portada_url, archivo_url,
-          paginas, minutos_lectura, estado, id_usuario
-        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+          tipo_contenido, paginas, minutos_lectura, estado, id_usuario
+        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
       `).run(categoryId, title, author, illustrator, description, coverUrl, fileUrl,
-        pages, readingMinutes, state, activeUser.id_usuario);
+        contentType, pages, readingMinutes, state, activeUser.id_usuario);
       savedBookId = Number(result.lastInsertRowid);
+    }
+
+    db.prepare('DELETE FROM pagina_libro WHERE id_libro = ?').run(savedBookId);
+    if (contentType === 'manual') {
+      const insertPage = db.prepare(`
+        INSERT INTO pagina_libro (id_libro, orden, imagen_url, texto)
+        VALUES (?, ?, ?, ?)
+      `);
+      normalizedPages.forEach((page, index) => {
+        insertPage.run(savedBookId, index + 1, page.image, page.text);
+      });
     }
 
     db.prepare('DELETE FROM libro_grado WHERE id_libro = ?').run(savedBookId);

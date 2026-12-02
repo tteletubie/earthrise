@@ -32,6 +32,7 @@ function addColumnIfMissing(table, column, definition) {
 
 addColumnIfMissing('libro', 'ilustrador', 'VARCHAR(120)');
 addColumnIfMissing('libro', 'paginas', 'INTEGER');
+addColumnIfMissing('libro', 'tipo_contenido', "VARCHAR(10) NOT NULL DEFAULT 'pdf'");
 addColumnIfMissing('libro', 'minutos_lectura', 'INTEGER');
 addColumnIfMissing('libro', 'estado', "VARCHAR(20) NOT NULL DEFAULT 'Borrador'");
 addColumnIfMissing('actividad', 'minutos', 'INTEGER NOT NULL DEFAULT 8');

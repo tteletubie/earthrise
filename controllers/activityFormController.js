@@ -160,15 +160,119 @@
         });
     }
 
+    function collectManualPages(app) {
+        return [...app.querySelectorAll('.manual-page-card')].map((card) => ({
+            imagen_url: card.querySelector('.manual-page-image-url').value,
+            texto: card.querySelector('.manual-page-text').value
+        }));
+    }
+
+    function renderManualPages(app, count, initialPages = collectManualPages(app)) {
+        const list = app.querySelector('#manual-pages-list');
+        const pages = Array.from({ length: count }, (_, index) => initialPages[index] || {});
+        list.replaceChildren();
+
+        pages.forEach((page, index) => {
+            const card = document.createElement('article');
+            card.className = 'manual-page-card';
+
+            const imageWrap = document.createElement('div');
+            imageWrap.className = 'manual-page-image';
+            const preview = document.createElement('img');
+            preview.alt = `Imagen de la página ${index + 1}`;
+            preview.hidden = !page.imagen_url;
+            if (page.imagen_url) preview.src = page.imagen_url;
+            const imagePlaceholder = document.createElement('span');
+            imagePlaceholder.textContent = page.imagen_url ? '' : 'Sin imagen seleccionada';
+            imagePlaceholder.hidden = Boolean(page.imagen_url);
+            const imageButton = document.createElement('button');
+            imageButton.className = 'manual-page-image-button';
+            imageButton.type = 'button';
+            imageButton.textContent = page.imagen_url ? 'Cambiar imagen' : 'Seleccionar imagen';
+            const imageUrl = document.createElement('input');
+            imageUrl.className = 'manual-page-image-url';
+            imageUrl.type = 'hidden';
+            imageUrl.value = page.imagen_url || '';
+            imageWrap.append(preview, imagePlaceholder, imageButton, imageUrl);
+
+            const fields = document.createElement('div');
+            fields.className = 'manual-page-fields';
+            const pageTitle = document.createElement('div');
+            pageTitle.className = 'etiqueta3';
+            pageTitle.textContent = `Página ${index + 1}`;
+            const textLabel = document.createElement('label');
+            textLabel.className = 'campo';
+            const textCaption = document.createElement('span');
+            textCaption.className = 'etiqueta3';
+            textCaption.textContent = 'Texto de la página *';
+            const text = document.createElement('textarea');
+            text.className = 'manual-page-text';
+            text.maxLength = 10000;
+            text.placeholder = 'Escribe el párrafo que se mostrará junto a la imagen…';
+            text.required = true;
+            text.value = page.texto || '';
+            textLabel.append(textCaption, text);
+            fields.append(pageTitle, textLabel);
+            card.append(imageWrap, fields);
+            list.append(card);
+
+            imageButton.addEventListener('click', async () => {
+                showMessage(app, '');
+                imageButton.disabled = true;
+                try {
+                    const result = await window.api.catalog.selectAsset('pageImage');
+                    if (!result.success) {
+                        showMessage(app, result.error || `No se pudo seleccionar la imagen de la página ${index + 1}.`);
+                        return;
+                    }
+                    if (result.cancelled) return;
+                    imageUrl.value = result.data.url;
+                    preview.src = result.data.url;
+                    preview.hidden = false;
+                    imagePlaceholder.hidden = true;
+                    imageButton.textContent = 'Cambiar imagen';
+                } catch (error) {
+                    showMessage(app, error.message || `No se pudo seleccionar la imagen de la página ${index + 1}.`);
+                } finally {
+                    imageButton.disabled = false;
+                }
+            });
+        });
+    }
+
     function initialize(app, navigate, params = new URLSearchParams()) {
         const form = app.querySelector('#book-form');
         const activitySection = app.querySelector('#activity-section');
         const activityRemoved = app.querySelector('#activity-removed');
         const saveButton = app.querySelector('#save-book');
+        const pagesField = form.elements.namedItem('paginas');
+        const pdfSource = app.querySelector('#book-pdf-source');
+        const manualPagesEditor = app.querySelector('#manual-pages-editor');
+        const manualModeRadios = [...app.querySelectorAll('[name="book-source-mode"]')];
         const bookId = params.get('bookId');
         let activityEnabled = true;
+        let manualPages = [];
         saveButton.disabled = true;
         saveButton.querySelector('.etiqueta5').textContent = 'Cargando…';
+
+        const isManualMode = () => form.elements.namedItem('book-source-mode').value === 'manual';
+        const updateSourceMode = () => {
+            const manual = isManualMode();
+            pdfSource.hidden = manual;
+            manualPagesEditor.hidden = !manual;
+            pagesField.required = manual;
+            app.querySelector('#pages-label').textContent = manual ? 'Páginas *' : 'Páginas';
+            app.querySelectorAll('.manual-page-text').forEach((field) => {
+                field.required = manual;
+            });
+            if (manual) {
+                const count = Number(pagesField.value);
+                if (Number.isSafeInteger(count) && count >= 1 && count <= 200
+                    && app.querySelectorAll('.manual-page-card').length !== count) {
+                    renderManualPages(app, count);
+                }
+            }
+        };
 
         const setActivityEnabled = (enabled) => {
             activityEnabled = enabled;
@@ -199,6 +303,7 @@
                 app.querySelector('#editor-title').textContent = 'Agregar libro y actividad';
                 saveButton.querySelector('.etiqueta5').textContent = 'Guardar libro';
                 addQuestion(app);
+                updateSourceMode();
                 return;
             }
 
@@ -219,6 +324,13 @@
                 ? { url: book.portada_url, name: '' }
                 : null);
             app.querySelector('#book-state-badge').textContent = book.estado;
+            manualPages = book.paginas_contenido || [];
+            manualModeRadios.find((radio) => {
+                radio.checked = radio.value === (book.tipo_contenido || 'pdf');
+                return radio.checked;
+            });
+            renderManualPages(app, manualPages.length, manualPages);
+            updateSourceMode();
 
             if (book.activity) {
                 setField(form, 'activity-title', book.activity.titulo);
@@ -246,6 +358,16 @@
         });
         app.querySelector('#restore-activity').addEventListener('click', () => setActivityEnabled(true));
         app.querySelector('#cancelar-actividad').addEventListener('click', () => navigate('#books-admin'));
+        manualModeRadios.forEach((radio) => radio.addEventListener('change', updateSourceMode));
+        pagesField.addEventListener('change', () => {
+            if (!isManualMode()) return;
+            const count = Number(pagesField.value);
+            if (!Number.isSafeInteger(count) || count < 1 || count > 200) {
+                app.querySelector('#manual-pages-list').replaceChildren();
+                return;
+            }
+            renderManualPages(app, count);
+        });
         bindAssetPicker(app, '#choose-book-file', 'book');
         bindAssetPicker(app, '#choose-cover-file', 'cover');
         app.querySelector('#clear-cover-file').addEventListener('click', () => {
@@ -258,8 +380,21 @@
             if (!form.reportValidity()) return;
 
             const fields = new FormData(form);
-            const archivoUrl = fields.get('archivo_url');
-            if (!archivoUrl) {
+            const contentType = fields.get('book-source-mode');
+            const pages = contentType === 'manual' ? collectManualPages(app) : [];
+            if (contentType === 'manual') {
+                const pageCount = Number(fields.get('paginas'));
+                if (!Number.isSafeInteger(pageCount) || pageCount < 1 || pageCount > 200
+                    || pages.length !== pageCount) {
+                    showMessage(app, 'Indica un número de páginas válido y completa el contenido de cada una.');
+                    return;
+                }
+                const missingImage = pages.findIndex((page) => !page.imagen_url);
+                if (missingImage !== -1) {
+                    showMessage(app, `Selecciona una imagen para la página ${missingImage + 1}.`);
+                    return;
+                }
+            } else if (!fields.get('archivo_url')) {
                 showMessage(app, 'Selecciona el archivo PDF del libro.');
                 return;
             }
@@ -285,7 +420,9 @@
                 minutos_lectura: fields.get('minutos_lectura'),
                 descripcion: fields.get('descripcion'),
                 estado: fields.get('estado'),
-                archivo_url: archivoUrl,
+                tipo_contenido: contentType,
+                archivo_url: contentType === 'pdf' ? fields.get('archivo_url') : '',
+                paginas_contenido: pages,
                 portada_url: fields.get('portada_url'),
                 activity
             };

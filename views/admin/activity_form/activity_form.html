@@ -38,8 +38,8 @@
                 </div>
                 <div class="autora">
                     <label class="campo2">
-                        <span class="etiqueta3">Páginas</span>
-                        <input class="entrada" name="paginas" type="number" min="1" step="1">
+                        <span class="etiqueta3" id="pages-label">Páginas</span>
+                        <input class="entrada" name="paginas" type="number" min="1" max="200" step="1">
                     </label>
                     <label class="campo2">
                         <span class="etiqueta3">Lectura estimada (min)</span>
@@ -48,9 +48,34 @@
                 </div>
                 <label class="campo">
                     <span class="etiqueta3">Descripción</span>
-                    <textarea class="entrada editor-textarea" name="descripcion" maxlength="5000" rows="3"></textarea>
+                    <textarea class="entrada editor-textarea" name="descripcion" maxlength="305" rows="3"></textarea>
                 </label>
-                <div class="campo">
+                <fieldset class="book-source-field">
+                    <legend class="etiqueta3">Formato del libro</legend>
+                    <div class="book-source-switch">
+                        <label class="book-source-option">
+                            <input type="radio" name="book-source-mode" value="pdf" checked>
+                            <span class="book-source-icon" aria-hidden="true">
+                                <i data-lucide="file-text"></i>
+                            </span>
+                            <span class="book-source-copy">
+                                <span class="book-source-title">Subir PDF</span>
+                                <span class="book-source-description">Carga el libro como archivo.</span>
+                            </span>
+                        </label>
+                        <label class="book-source-option">
+                            <input type="radio" name="book-source-mode" value="manual">
+                            <span class="book-source-icon" aria-hidden="true">
+                                <i data-lucide="align-left"></i>
+                            </span>
+                            <span class="book-source-copy">
+                                <span class="book-source-title">Ingresar párrafos</span>
+                                <span class="book-source-description">Captura el texto y sus páginas.</span>
+                            </span>
+                        </label>
+                    </div>
+                </fieldset>
+                <div class="campo" id="book-pdf-source">
                     <span class="etiqueta3">Archivo del libro (PDF) *</span>
                     <div class="archivo-cargado">
                         <i class="file-text-icon" data-lucide="file-text" aria-hidden="true"></i>
@@ -62,6 +87,15 @@
                     </div>
                     <input type="hidden" name="archivo_url">
                 </div>
+                <section class="manual-pages-editor" id="manual-pages-editor" aria-labelledby="manual-pages-title" hidden>
+                    <div class="manual-pages-heading">
+                        <div>
+                            <div class="etiqueta3" id="manual-pages-title">Contenido por página</div>
+                            <div class="book-source-description">Agrega una imagen y el texto que se leerá en cada página.</div>
+                        </div>
+                    </div>
+                    <div class="manual-pages-list" id="manual-pages-list"></div>
+                </section>
                 <div class="portada-editable">
                     <div class="portada-del-libro" id="cover-preview">
                         <img class="ilustracin-del-cuento" id="cover-image" alt="Vista previa de portada" hidden>

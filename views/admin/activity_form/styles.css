@@ -61,6 +61,214 @@
     gap: 0px;
 }
 
+.edicin-del-material .book-source-field {
+    align-self: stretch;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+.edicin-del-material .book-source-field legend {
+    margin-bottom: 7px;
+    padding: 0;
+}
+
+.edicin-del-material .book-source-switch {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+}
+
+.edicin-del-material .book-source-option {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #dddcd1;
+    border-radius: 8px;
+    background: #fffefa;
+    color: #285344;
+    cursor: pointer;
+    transition: border-color 160ms ease, background-color 160ms ease, box-shadow 160ms ease;
+}
+
+.edicin-del-material .book-source-option:hover {
+    border-color: #9aafa0;
+}
+
+.edicin-del-material .book-source-option:has(input:checked) {
+    border-color: #285344;
+    background: #e6ede3;
+    box-shadow: inset 0 0 0 1px #285344;
+}
+
+.edicin-del-material .book-source-option:focus-within {
+    outline: 2px solid #6f957f;
+    outline-offset: 2px;
+}
+
+.edicin-del-material .book-source-option input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+}
+
+.edicin-del-material .book-source-icon {
+    display: grid;
+    width: 34px;
+    height: 34px;
+    flex: 0 0 34px;
+    place-items: center;
+    border-radius: 6px;
+    background: #f6f4ed;
+}
+
+.edicin-del-material .book-source-icon svg {
+    width: 18px;
+    height: 18px;
+}
+
+.edicin-del-material .book-source-copy {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.edicin-del-material .book-source-title {
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.25;
+}
+
+.edicin-del-material .book-source-description {
+    color: #728078;
+    font-size: 12px;
+    line-height: 1.35;
+}
+
+.edicin-del-material .manual-pages-editor {
+    flex: 0 0 auto;
+    width: 100%;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.edicin-del-material .manual-pages-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.edicin-del-material .manual-pages-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+    align-items: start;
+    gap: 10px;
+}
+
+.edicin-del-material .manual-page-card {
+    display: grid;
+    grid-template-rows: minmax(0, 1fr) auto;
+    gap: 8px;
+    min-width: 0;
+    aspect-ratio: 1;
+    padding: 12px;
+    border: 1px solid #dddcd1;
+    border-radius: 8px;
+    background: #f6f4ed;
+}
+
+.edicin-del-material .manual-page-image {
+    display: flex;
+    min-height: 0;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    overflow: hidden;
+    border: 1px dashed #b9c3b9;
+    border-radius: 6px;
+    background: #fffefa;
+    color: #728078;
+    text-align: center;
+}
+
+.edicin-del-material .manual-page-image img {
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    object-fit: cover;
+}
+
+.edicin-del-material .manual-page-image span {
+    padding: 0 8px;
+    font-size: 12px;
+}
+
+.edicin-del-material .manual-page-fields {
+    display: flex;
+    min-width: 0;
+    min-height: 0;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.edicin-del-material .manual-page-fields .campo {
+    min-height: 0;
+}
+
+.edicin-del-material .manual-page-fields textarea {
+    width: 100%;
+    height: 60px;
+    min-height: 60px;
+    flex: 0 0 60px;
+    resize: vertical;
+    border: 1px solid #dddcd1;
+    border-radius: 6px;
+    padding: 9px 10px;
+    background: #fffefa;
+    color: #263d34;
+    font: 400 14px/1.4 "Source Sans 3", sans-serif;
+}
+
+.edicin-del-material .manual-page-image-button {
+    max-width: calc(100% - 12px);
+    min-height: 32px;
+    border: 1px solid #dddcd1;
+    border-radius: 6px;
+    padding: 5px 9px;
+    background: #fffefa;
+    color: #285344;
+    font: 400 13px/1.2 "Source Sans 3", sans-serif;
+    cursor: pointer;
+}
+
+.edicin-del-material .manual-page-image-button:disabled {
+    cursor: wait;
+    opacity: 0.7;
+}
+
+@media (max-width: 420px) {
+    .edicin-del-material .book-source-switch {
+        grid-template-columns: 1fr;
+    }
+
+    .edicin-del-material .manual-page-card {
+        grid-template-columns: 1fr;
+    }
+
+    .edicin-del-material .manual-page-image {
+        min-height: 110px;
+    }
+}
+
 .edicin-del-material .accesos {
     align-self: stretch;
     display: flex;
@@ -1033,6 +1241,11 @@
         width: 100%;
         min-width: 0;
     }
+
+    .edicin-del-material .manual-pages-editor {
+        width: 100%;
+    }
+
 }
 
 .edicin-del-material .formulario-de-libro-y-activida {

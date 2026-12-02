@@ -8,7 +8,8 @@ const UserModel = require('../models/userModel');
 
 const assetTypes = {
   book: { extensions: ['pdf'], maxSize: 50 * 1024 * 1024, label: 'Documento PDF' },
-  cover: { extensions: ['jpg', 'jpeg', 'png', 'webp'], maxSize: 10 * 1024 * 1024, label: 'Portada' }
+  cover: { extensions: ['jpg', 'jpeg', 'png', 'webp'], maxSize: 10 * 1024 * 1024, label: 'Portada' },
+  pageImage: { extensions: ['jpg', 'jpeg', 'png', 'webp'], maxSize: 10 * 1024 * 1024, label: 'Imagen de página' }
 };
 
 function registerCatalogController() {
