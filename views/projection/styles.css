@@ -19,15 +19,14 @@
     src: url("fonts/source-sans-3-700.ttf") format("truetype");
 }
 
-html,
-body {
+.lectura-en-proyeccin{
     height: 100%;
     margin: 0;
     overflow: hidden;
     line-height: normal;
 }
 
-.lectura-en-proyeccin {
+.lectura-en-proyeccin{
     width: 100%;
     height: 60rem;
     position: relative;
@@ -42,7 +41,7 @@ body {
     font-family: "Source Sans 3";
 }
 
-.barra-de-lectura {
+.lectura-en-proyeccin .barra-de-lectura{
     align-self: stretch;
     height: 5rem;
     border-bottom: 1px solid #dddcd1;
@@ -56,26 +55,26 @@ body {
     gap: 1.25rem;
 }
 
-.libro-en-proyeccin {
+.lectura-en-proyeccin .libro-en-proyeccin{
     overflow: hidden;
     display: flex;
     align-items: center;
     gap: 0.875rem;
 }
 
-.book-open-icon {
+.lectura-en-proyeccin .book-open-icon{
     height: 1.688rem;
     width: 1.688rem;
     position: relative;
 }
 
-.subttulo {
+.lectura-en-proyeccin .subttulo{
     position: relative;
     line-height: 135%;
     font-weight: 600;
 }
 
-.etiqueta {
+.lectura-en-proyeccin .etiqueta{
     border-radius: 5px;
     background-color: #e6ede3;
     overflow: hidden;
@@ -86,7 +85,7 @@ body {
     color: #285344;
 }
 
-.opciones-de-proyeccin {
+.lectura-en-proyeccin .opciones-de-proyeccin{
     overflow: hidden;
     display: flex;
     align-items: flex-start;
@@ -95,7 +94,7 @@ body {
     color: #285344;
 }
 
-.botn {
+.lectura-en-proyeccin .botn{
     height: 2.125rem;
     border-radius: 6px;
     background-color: #fffefa;
@@ -108,7 +107,7 @@ body {
     padding: 0rem 0.75rem;
 }
 
-.botn3 {
+.lectura-en-proyeccin .botn3{
     height: 2.125rem;
     border-radius: 6px;
     background-color: #fffefa;
@@ -122,13 +121,13 @@ body {
     gap: 0.5rem;
 }
 
-.minimize-2-icon {
+.lectura-en-proyeccin .minimize-2-icon{
     height: 1.063rem;
     width: 1.063rem;
     position: relative;
 }
 
-.pgina-proyectada {
+.lectura-en-proyeccin .pgina-proyectada{
     align-self: stretch;
     flex: 1;
     overflow: hidden;
@@ -139,7 +138,7 @@ body {
     font-size: 0.875rem;
 }
 
-.escena-final-del-cuento {
+.lectura-en-proyeccin .escena-final-del-cuento{
     align-self: stretch;
     flex: 1;
     border-radius: 10px;
@@ -150,7 +149,7 @@ body {
     align-items: flex-start;
 }
 
-.texto-de-la-lectura {
+.lectura-en-proyeccin .texto-de-la-lectura{
     align-self: stretch;
     width: 51.125rem;
     overflow: hidden;
@@ -164,7 +163,7 @@ body {
     gap: 1.375rem;
 }
 
-.etiqueta6 {
+.lectura-en-proyeccin .etiqueta6{
     align-self: stretch;
     position: relative;
     line-height: 135%;
@@ -172,7 +171,7 @@ body {
     color: #728078;
 }
 
-.ttulo {
+.lectura-en-proyeccin .ttulo{
     align-self: stretch;
     position: relative;
     font-size: 2.625rem;
@@ -180,14 +179,14 @@ body {
     font-weight: 600;
 }
 
-.ttulo2 {
+.lectura-en-proyeccin .ttulo2{
     align-self: stretch;
     position: relative;
     font-size: 1.875rem;
     line-height: 148%;
 }
 
-.subttulo2 {
+.lectura-en-proyeccin .subttulo2{
     align-self: stretch;
     position: relative;
     font-size: 1.25rem;
@@ -196,7 +195,7 @@ body {
     color: #285344;
 }
 
-.ilustracin-de-cierre {
+.lectura-en-proyeccin .ilustracin-de-cierre{
     align-self: stretch;
     flex: 1;
     max-width: 100%;
@@ -205,7 +204,7 @@ body {
     object-fit: cover;
 }
 
-.navegacin-de-lectura {
+.lectura-en-proyeccin .navegacin-de-lectura{
     align-self: stretch;
     height: 6.625rem;
     overflow: hidden;
@@ -220,7 +219,7 @@ body {
     color: #285344;
 }
 
-.botn4 {
+.lectura-en-proyeccin .botn4{
     height: 2.625rem;
     border-radius: 6px;
     background-color: #fffefa;
@@ -234,7 +233,7 @@ body {
     gap: 0.5rem;
 }
 
-.progreso-de-lectura {
+.lectura-en-proyeccin .progreso-de-lectura{
     overflow: hidden;
     display: flex;
     flex-direction: column;
@@ -244,14 +243,14 @@ body {
     color: #263d34;
 }
 
-.indicador-de-pginas {
+.lectura-en-proyeccin .indicador-de-pginas{
     overflow: hidden;
     display: flex;
     align-items: flex-start;
     gap: 0.312rem;
 }
 
-.pgina-leda {
+.lectura-en-proyeccin .pgina-leda{
     height: 0.25rem;
     width: 1.625rem;
     position: relative;
@@ -259,14 +258,14 @@ body {
     background-color: #285344;
 }
 
-.descripcin {
+.lectura-en-proyeccin .descripcin{
     position: relative;
     font-size: 0.813rem;
     line-height: 135%;
     color: #728078;
 }
 
-.botn5 {
+.lectura-en-proyeccin .botn5{
     height: 2.625rem;
     border-radius: 6px;
     background-color: #285344;
@@ -282,64 +281,64 @@ body {
 }
 
 /* Laptop screens: 1025px to 1440px wide (includes 1366×768) */
-@media (min-width: 1025px) and (max-width: 1440px) {
+@media (min-width: 1025px) and (max-width: 1440px){
 
     /* The original fixes 60rem (960px) of height: fit the window instead */
-    .lectura-en-proyeccin {
+    .lectura-en-proyeccin{
         height: 100vh;
         min-height: 0;
     }
 
     /* --- Top bar --- */
-    .barra-de-lectura {
+    .lectura-en-proyeccin .barra-de-lectura{
         height: 3.625rem;
         padding: 0 1.75rem;
         gap: 0.875rem;
     }
 
-    .libro-en-proyeccin {
+    .lectura-en-proyeccin .libro-en-proyeccin{
         gap: 0.625rem;
         min-width: 0;
     }
 
-    .book-open-icon {
+    .lectura-en-proyeccin .book-open-icon{
         height: 1.375rem;
         width: 1.375rem;
     }
 
-    .subttulo {
+    .lectura-en-proyeccin .subttulo{
         font-size: 1.125rem;
     }
 
-    .opciones-de-proyeccin {
+    .lectura-en-proyeccin .opciones-de-proyeccin{
         gap: 0.625rem;
         font-size: 0.875rem;
     }
 
-    .botn,
-    .botn3 {
+    .lectura-en-proyeccin .botn,
+    .lectura-en-proyeccin .botn3{
         height: 2rem;
         padding: 0 0.625rem;
     }
 
-    .minimize-2-icon {
+    .lectura-en-proyeccin .minimize-2-icon{
         height: 0.938rem;
         width: 0.938rem;
     }
 
     /* --- Projected page --- */
-    .pgina-proyectada {
+    .lectura-en-proyeccin .pgina-proyectada{
         min-height: 0;
         padding: 1.125rem 1.75rem 0.625rem;
     }
 
-    .escena-final-del-cuento {
+    .lectura-en-proyeccin .escena-final-del-cuento{
         min-height: 0;
         min-width: 0;
     }
 
     /* --- Reading text (from 51.125rem fixed to a proportional width) --- */
-    .texto-de-la-lectura {
+    .lectura-en-proyeccin .texto-de-la-lectura{
         width: 56%;
         min-width: 0;
         padding: 1.375rem 2rem;
@@ -348,81 +347,81 @@ body {
         overflow-y: auto;
     }
 
-    .etiqueta6 {
+    .lectura-en-proyeccin .etiqueta6{
         font-size: 0.813rem;
     }
 
-    .ttulo {
+    .lectura-en-proyeccin .ttulo{
         font-size: 2rem;
     }
 
-    .ttulo2 {
+    .lectura-en-proyeccin .ttulo2{
         font-size: 1.375rem;
         line-height: 145%;
     }
 
-    .subttulo2 {
+    .lectura-en-proyeccin .subttulo2{
         font-size: 1.063rem;
     }
 
     /* --- Illustration: fills the remaining space without overflowing --- */
-    .ilustracin-de-cierre {
+    .lectura-en-proyeccin .ilustracin-de-cierre{
         min-width: 0;
         height: 100%;
     }
 
     /* --- Reading navigation (from 6.625rem to 5rem) --- */
-    .navegacin-de-lectura {
+    .lectura-en-proyeccin .navegacin-de-lectura{
         height: 5rem;
         padding: 0 1.75rem 0.625rem;
         gap: 0.875rem;
         font-size: 0.875rem;
     }
 
-    .botn4,
-    .botn5 {
+    .lectura-en-proyeccin .botn4,
+    .lectura-en-proyeccin .botn5{
         height: 2.375rem;
         padding: 0 0.875rem;
     }
 
-    .progreso-de-lectura {
+    .lectura-en-proyeccin .progreso-de-lectura{
         gap: 0.438rem;
         font-size: 0.938rem;
     }
 
-    .pgina-leda {
+    .lectura-en-proyeccin .pgina-leda{
         width: 1.375rem;
     }
 
-    .descripcin {
+    .lectura-en-proyeccin .descripcin{
         font-size: 0.75rem;
     }
 }
 
 /* Short heights (768px with the browser bar): compact a little more */
-@media (max-height: 800px) and (min-width: 1025px) {
-    .barra-de-lectura {
+@media (max-height: 800px) and (min-width: 1025px){
+    .lectura-en-proyeccin .barra-de-lectura{
         height: 3.25rem;
     }
 
-    .pgina-proyectada {
+    .lectura-en-proyeccin .pgina-proyectada{
         padding-top: 0.875rem;
     }
 
-    .texto-de-la-lectura {
+    .lectura-en-proyeccin .texto-de-la-lectura{
         padding: 1.125rem 1.75rem;
         gap: 0.75rem;
     }
 
-    .ttulo {
+    .lectura-en-proyeccin .ttulo{
         font-size: 1.75rem;
     }
 
-    .ttulo2 {
+    .lectura-en-proyeccin .ttulo2{
         font-size: 1.25rem;
     }
 
-    .navegacin-de-lectura {
+    .lectura-en-proyeccin .navegacin-de-lectura{
         height: 4.375rem;
     }
 }

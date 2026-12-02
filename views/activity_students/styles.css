@@ -19,18 +19,12 @@
     src: url("fonts/source-sans-3-700.ttf") format("truetype");
 }
 
-* {
+.actividad-en-proyeccin,
+.actividad-en-proyeccin *{
     box-sizing: border-box;
 }
 
-body {
-    margin: 0;
-    font-family: "Source Sans 3";
-    font-size: 66.67%;
-}
-
-
-.actividad-en-proyeccin {
+.actividad-en-proyeccin{
     width: 100%;
     height: 1080px;
     position: relative;
@@ -45,7 +39,7 @@ body {
     font-family: 'Source Sans 3';
 }
 
-.barra-de-proyeccin {
+.actividad-en-proyeccin .barra-de-proyeccin{
     align-self: stretch;
     height: 80px;
     border-bottom: 1px solid #dddcd1;
@@ -60,26 +54,26 @@ body {
     color: #263d34;
 }
 
-.libro-y-modo-de-proyeccin {
+.actividad-en-proyeccin .libro-y-modo-de-proyeccin{
     overflow: hidden;
     display: flex;
     align-items: center;
     gap: 14px;
 }
 
-.book-open-icon {
+.actividad-en-proyeccin .book-open-icon{
     height: 27px;
     width: 27px;
     position: relative;
 }
 
-.subttulo {
+.actividad-en-proyeccin .subttulo{
     position: relative;
     line-height: 135%;
     font-weight: 600;
 }
 
-.etiqueta {
+.actividad-en-proyeccin .etiqueta{
     border-radius: 5px;
     background-color: #e6ede3;
     overflow: hidden;
@@ -90,7 +84,7 @@ body {
     color: #285344;
 }
 
-.opciones-de-proyeccin {
+.actividad-en-proyeccin .opciones-de-proyeccin{
     overflow: hidden;
     display: flex;
     align-items: flex-start;
@@ -99,7 +93,7 @@ body {
     color: #285344;
 }
 
-.botn {
+.actividad-en-proyeccin .botn{
     height: 34px;
     border-radius: 6px;
     background-color: #fffefa;
@@ -112,7 +106,7 @@ body {
     padding: 0px 12px;
 }
 
-.botn3 {
+.actividad-en-proyeccin .botn3{
     height: 34px;
     border-radius: 6px;
     background-color: #fffefa;
@@ -126,13 +120,13 @@ body {
     gap: 8px;
 }
 
-.minimize-2-icon {
+.actividad-en-proyeccin .minimize-2-icon{
     height: 17px;
     width: 17px;
     position: relative;
 }
 
-.pregunta-para-el-grupo {
+.actividad-en-proyeccin .pregunta-para-el-grupo{
     align-self: stretch;
     height: 866px;
     overflow: hidden;
@@ -146,7 +140,7 @@ body {
     font-size: 16px;
 }
 
-.ttulo-de-la-actividad {
+.actividad-en-proyeccin .ttulo-de-la-actividad{
     width: 1760px;
     height: 92px;
     overflow: hidden;
@@ -157,20 +151,20 @@ body {
     gap: 6px;
 }
 
-.contexto-de-la {
+.actividad-en-proyeccin .contexto-de-la{
     position: relative;
     line-height: 125%;
     font-weight: 600;
 }
 
-.ttulo {
+.actividad-en-proyeccin .ttulo{
     position: relative;
     font-size: 36px;
     line-height: 125%;
     color: #263d34;
 }
 
-.pregunta-1-recordar {
+.actividad-en-proyeccin .pregunta-1-recordar{
     width: 1760px;
     height: 682px;
     border-radius: 8px;
@@ -187,7 +181,7 @@ body {
     font-size: 19px;
 }
 
-.progreso-y-habilidad {
+.actividad-en-proyeccin .progreso-y-habilidad{
     height: 44px;
     border-radius: 4px;
     background-color: #e6ede2;
@@ -198,7 +192,7 @@ body {
     justify-content: center;
 }
 
-.consigna-de-conversacin {
+.actividad-en-proyeccin .consigna-de-conversacin{
     width: 1568px;
     height: 340px;
     overflow: hidden;
@@ -213,7 +207,7 @@ body {
     color: #263d34;
 }
 
-.pregunta-para-proyectar {
+.actividad-en-proyeccin .pregunta-para-proyectar{
     width: 1380px;
     position: relative;
     line-height: 125%;
@@ -221,7 +215,7 @@ body {
     display: inline-block;
 }
 
-.invitacin-a-participar {
+.actividad-en-proyeccin .invitacin-a-participar{
     width: 1380px;
     position: relative;
     font-size: 30px;
@@ -230,7 +224,7 @@ body {
     display: inline-block;
 }
 
-.mostrar-respuesta-de-apoyo {
+.actividad-en-proyeccin .mostrar-respuesta-de-apoyo{
     width: 280px;
     height: 52px;
     border-radius: 6px;
@@ -247,7 +241,7 @@ body {
     font-size: 15px;
 }
 
-.respuesta-de-apoyo-oculta-al {
+.actividad-en-proyeccin .respuesta-de-apoyo-oculta-al{
     width: 1440px;
     background-color: #e6ede2;
     overflow: hidden;
@@ -260,7 +254,7 @@ body {
     font-size: 18px;
 }
 
-.navegacin-de-actividad {
+.actividad-en-proyeccin .navegacin-de-actividad{
     align-self: stretch;
     height: 134px;
     overflow: hidden;
@@ -274,7 +268,7 @@ body {
     font-size: 15px;
 }
 
-.volver-al-libro {
+.actividad-en-proyeccin .volver-al-libro{
     height: 48px;
     width: 196px;
     border-radius: 6px;
@@ -290,7 +284,7 @@ body {
     gap: 8px;
 }
 
-.progreso-de-la-actividad {
+.actividad-en-proyeccin .progreso-de-la-actividad{
     height: 76px;
     width: 720px;
     overflow: hidden;
@@ -303,7 +297,7 @@ body {
     color: #263d34;
 }
 
-.indicador-de-preguntas {
+.actividad-en-proyeccin .indicador-de-preguntas{
     height: 5px;
     overflow: hidden;
     flex-shrink: 0;
@@ -312,7 +306,7 @@ body {
     gap: 8px;
 }
 
-.pregunta-1 {
+.actividad-en-proyeccin .pregunta-1{
     height: 5px;
     width: 54px;
     position: relative;
@@ -322,7 +316,7 @@ body {
     flex-shrink: 0;
 }
 
-.pregunta-2 {
+.actividad-en-proyeccin .pregunta-2{
     height: 5px;
     width: 54px;
     position: relative;
@@ -332,13 +326,13 @@ body {
     flex-shrink: 0;
 }
 
-.recordatorio-para-el {
+.actividad-en-proyeccin .recordatorio-para-el{
     position: relative;
     line-height: 125%;
     color: #52685c;
 }
 
-.siguiente-pregunta {
+.actividad-en-proyeccin .siguiente-pregunta{
     height: 48px;
     width: 210px;
     border-radius: 6px;
@@ -356,53 +350,53 @@ body {
 }
 
 /* Laptop screens: 1025px to 1440px wide (includes 1366×768) */
-@media (min-width: 1025px) and (max-width: 1440px) {
+@media (min-width: 1025px) and (max-width: 1440px){
 
     /* The original fixes 1080px of height: fit the window instead */
-    .actividad-en-proyeccin {
+    .actividad-en-proyeccin{
         height: 100vh;
         min-height: 0;
     }
 
     /* --- Top bar --- */
-    .barra-de-proyeccin {
+    .actividad-en-proyeccin .barra-de-proyeccin{
         height: 58px;
         padding: 0 28px;
         gap: 14px;
     }
 
-    .libro-y-modo-de-proyeccin {
+    .actividad-en-proyeccin .libro-y-modo-de-proyeccin{
         gap: 10px;
         min-width: 0;
     }
 
-    .book-open-icon {
+    .actividad-en-proyeccin .book-open-icon{
         height: 22px;
         width: 22px;
     }
 
-    .subttulo {
+    .actividad-en-proyeccin .subttulo{
         font-size: 18px;
     }
 
-    .opciones-de-proyeccin {
+    .actividad-en-proyeccin .opciones-de-proyeccin{
         gap: 10px;
         font-size: 14px;
     }
 
-    .botn,
-    .botn3 {
+    .actividad-en-proyeccin .botn,
+    .actividad-en-proyeccin .botn3{
         height: 32px;
         padding: 0 10px;
     }
 
-    .minimize-2-icon {
+    .actividad-en-proyeccin .minimize-2-icon{
         height: 15px;
         width: 15px;
     }
 
     /* --- Question area: from fixed 866px to the remaining space --- */
-    .pregunta-para-el-grupo {
+    .actividad-en-proyeccin .pregunta-para-el-grupo{
         height: auto;
         flex: 1;
         min-height: 0;
@@ -412,18 +406,18 @@ body {
         font-size: 14px;
     }
 
-    .ttulo-de-la-actividad {
+    .actividad-en-proyeccin .ttulo-de-la-actividad{
         width: 100%;
         height: auto;
         gap: 4px;
     }
 
-    .ttulo {
+    .actividad-en-proyeccin .ttulo{
         font-size: 28px;
     }
 
     /* --- Question card: from 1760px × 682px fixed to fluid --- */
-    .pregunta-1-recordar {
+    .actividad-en-proyeccin .pregunta-1-recordar{
         width: 100%;
         height: auto;
         flex: 1;
@@ -433,12 +427,12 @@ body {
         font-size: 17px;
     }
 
-    .progreso-y-habilidad {
+    .actividad-en-proyeccin .progreso-y-habilidad{
         height: 36px;
     }
 
     /* --- Discussion prompt: 1568px / 1380px → percentages --- */
-    .consigna-de-conversacin {
+    .actividad-en-proyeccin .consigna-de-conversacin{
         width: 100%;
         height: auto;
         flex: 1;
@@ -447,49 +441,49 @@ body {
         font-size: 44px;
     }
 
-    .pregunta-para-proyectar {
+    .actividad-en-proyeccin .pregunta-para-proyectar{
         width: 90%;
         line-height: 120%;
     }
 
-    .invitacin-a-participar {
+    .actividad-en-proyeccin .invitacin-a-participar{
         width: 90%;
         font-size: 22px;
     }
 
-    .mostrar-respuesta-de-apoyo {
+    .actividad-en-proyeccin .mostrar-respuesta-de-apoyo{
         width: 240px;
         height: 44px;
         font-size: 14px;
     }
 
-    .respuesta-de-apoyo-oculta-al {
+    .actividad-en-proyeccin .respuesta-de-apoyo-oculta-al{
         width: 90%;
         padding: 16px 24px 0;
         font-size: 16px;
     }
 
     /* --- Activity navigation (from 134px to 92px) --- */
-    .navegacin-de-actividad {
+    .actividad-en-proyeccin .navegacin-de-actividad{
         height: 92px;
         padding: 0 56px 14px;
         gap: 14px;
         font-size: 14px;
     }
 
-    .volver-al-libro {
+    .actividad-en-proyeccin .volver-al-libro{
         height: 42px;
         width: 170px;
         padding: 0 14px;
     }
 
-    .siguiente-pregunta {
+    .actividad-en-proyeccin .siguiente-pregunta{
         height: 42px;
         width: 185px;
         padding: 0 14px;
     }
 
-    .progreso-de-la-actividad {
+    .actividad-en-proyeccin .progreso-de-la-actividad{
         width: 480px;
         max-width: 100%;
         height: auto;
@@ -497,46 +491,46 @@ body {
         font-size: 17px;
     }
 
-    .pregunta-1,
-    .pregunta-2 {
+    .actividad-en-proyeccin .pregunta-1,
+    .actividad-en-proyeccin .pregunta-2{
         width: 44px;
     }
 }
 
 /* Short heights (768px with the browser bar): compact a little more */
-@media (max-height: 800px) and (min-width: 1025px) {
-    .barra-de-proyeccin {
+@media (max-height: 800px) and (min-width: 1025px){
+    .actividad-en-proyeccin .barra-de-proyeccin{
         height: 52px;
     }
 
-    .pregunta-para-el-grupo {
+    .actividad-en-proyeccin .pregunta-para-el-grupo{
         padding-top: 16px;
         gap: 12px;
     }
 
-    .ttulo {
+    .actividad-en-proyeccin .ttulo{
         font-size: 26px;
     }
 
-    .pregunta-1-recordar {
+    .actividad-en-proyeccin .pregunta-1-recordar{
         padding: 22px 48px 18px;
         gap: 14px;
     }
 
-    .consigna-de-conversacin {
+    .actividad-en-proyeccin .consigna-de-conversacin{
         font-size: 40px;
     }
 
-    .invitacin-a-participar {
+    .actividad-en-proyeccin .invitacin-a-participar{
         font-size: 20px;
     }
 
-    .navegacin-de-actividad {
+    .actividad-en-proyeccin .navegacin-de-actividad{
         height: 80px;
     }
 }
 
-.volver-al-libro .subttulo,
-.siguiente-pregunta .subttulo {
+.actividad-en-proyeccin .volver-al-libro .subttulo,
+.actividad-en-proyeccin .siguiente-pregunta .subttulo{
     font-size: 15px;
 }

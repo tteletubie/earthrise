@@ -19,15 +19,14 @@
     src: url("fonts/source-sans-3-700.ttf") format("truetype");
 }
 
-html,
-body {
+.actividad-de-comprensin{
     height: 100%;
     margin: 0;
     overflow: hidden;
     line-height: normal;
 }
 
-.actividad-de-comprensin {
+.actividad-de-comprensin{
     width: 100%;
     height: 1080px;
     position: relative;
@@ -42,7 +41,7 @@ body {
     font-family: 'Source Sans 3';
 }
 
-.barra-de-actividad {
+.actividad-de-comprensin .barra-de-actividad{
     align-self: stretch;
     height: 80px;
     border-bottom: 1px solid #dddcd1;
@@ -56,26 +55,26 @@ body {
     gap: 20px;
 }
 
-.contexto-de-actividad {
+.actividad-de-comprensin .contexto-de-actividad{
     overflow: hidden;
     display: flex;
     align-items: center;
     gap: 12px;
 }
 
-.messages-square-icon {
+.actividad-de-comprensin .messages-square-icon{
     height: 25px;
     width: 25px;
     position: relative;
 }
 
-.subttulo {
+.actividad-de-comprensin .subttulo{
     position: relative;
     line-height: 135%;
     font-weight: 600;
 }
 
-.etiqueta {
+.actividad-de-comprensin .etiqueta{
     border-radius: 5px;
     background-color: #eeeadb;
     overflow: hidden;
@@ -86,7 +85,7 @@ body {
     color: #285344;
 }
 
-.acciones-de-actividad {
+.actividad-de-comprensin .acciones-de-actividad{
     overflow: hidden;
     display: flex;
     align-items: flex-start;
@@ -95,7 +94,7 @@ body {
     color: #285344;
 }
 
-.botn {
+.actividad-de-comprensin .botn{
     height: 42px;
     border-radius: 6px;
     background-color: #fffefa;
@@ -110,13 +109,13 @@ body {
     cursor: pointer;
 }
 
-.arrow-left-icon {
+.actividad-de-comprensin .arrow-left-icon{
     height: 17px;
     width: 17px;
     position: relative;
 }
 
-.botn2 {
+.actividad-de-comprensin .botn2{
     height: 42px;
     border-radius: 6px;
     background-color: #285344;
@@ -130,7 +129,7 @@ body {
     color: #fff;
 }
 
-.actividad-y-gua-docente {
+.actividad-de-comprensin .actividad-y-gua-docente{
     align-self: stretch;
     flex: 1;
     overflow: hidden;
@@ -141,7 +140,7 @@ body {
     font-size: 22px;
 }
 
-.preguntas-para-el-grupo {
+.actividad-de-comprensin .preguntas-para-el-grupo{
     flex: 1;
     overflow: hidden;
     display: flex;
@@ -150,7 +149,7 @@ body {
     gap: 20px;
 }
 
-.introduccin-a-la-actividad {
+.actividad-de-comprensin .introduccin-a-la-actividad{
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -161,14 +160,14 @@ body {
     color: #285344;
 }
 
-.etiqueta5 {
+.actividad-de-comprensin .etiqueta5{
     align-self: stretch;
     position: relative;
     line-height: 135%;
     font-weight: 600;
 }
 
-.ttulo {
+.actividad-de-comprensin .ttulo{
     align-self: stretch;
     position: relative;
     font-size: 36px;
@@ -176,7 +175,7 @@ body {
     color: #263d34;
 }
 
-.descripcin {
+.actividad-de-comprensin .descripcin{
     align-self: stretch;
     position: relative;
     font-size: 18px;
@@ -184,7 +183,7 @@ body {
     color: #728078;
 }
 
-.pregunta-de-comprensin {
+.actividad-de-comprensin .pregunta-de-comprensin{
     align-self: stretch;
     border-radius: 10px;
     background-color: #fffefa;
@@ -196,7 +195,7 @@ body {
     gap: 18px;
 }
 
-.nmero-de-pregunta {
+.actividad-de-comprensin .nmero-de-pregunta{
     height: 38px;
     width: 38px;
     border-radius: 6px;
@@ -209,7 +208,7 @@ body {
     justify-content: center;
 }
 
-.contenido-de-pregunta {
+.actividad-de-comprensin .contenido-de-pregunta{
     flex: 1;
     overflow: hidden;
     display: flex;
@@ -220,7 +219,7 @@ body {
     color: #728078;
 }
 
-.subttulo3 {
+.actividad-de-comprensin .subttulo3{
     align-self: stretch;
     position: relative;
     font-size: 25px;
@@ -229,7 +228,7 @@ body {
     color: #263d34;
 }
 
-.respuesta-mostrada {
+.actividad-de-comprensin .respuesta-mostrada{
     align-self: stretch;
     border-radius: 6px;
     background-color: #e6ede3;
@@ -242,7 +241,7 @@ body {
     color: #285344;
 }
 
-.subttulo4 {
+.actividad-de-comprensin .subttulo4{
     align-self: stretch;
     position: relative;
     font-size: 21px;
@@ -250,7 +249,7 @@ body {
     color: #263d34;
 }
 
-.cierre-de-la-conversacin {
+.actividad-de-comprensin .cierre-de-la-conversacin{
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -261,19 +260,19 @@ body {
     color: #285344;
 }
 
-.sprout-icon {
+.actividad-de-comprensin .sprout-icon{
     height: 22px;
     width: 22px;
     position: relative;
 }
 
-.descripcin2 {
+.actividad-de-comprensin .descripcin2{
     flex: 1;
     position: relative;
     line-height: 135%;
 }
 
-.controles-del-maestro {
+.actividad-de-comprensin .controles-del-maestro{
     width: 320px;
     overflow: hidden;
     flex-shrink: 0;
@@ -284,7 +283,7 @@ body {
     font-size: 15px;
 }
 
-.respuestas-de-apoyo {
+.actividad-de-comprensin .respuestas-de-apoyo{
     align-self: stretch;
     border-radius: 10px;
     background-color: #fffefa;
@@ -297,7 +296,7 @@ body {
     gap: 20px;
 }
 
-.encabezado-docente {
+.actividad-de-comprensin .encabezado-docente{
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -306,27 +305,27 @@ body {
     font-size: 21px;
 }
 
-.sliders-horizontal-icon {
+.actividad-de-comprensin .sliders-horizontal-icon{
     height: 21px;
     width: 21px;
     position: relative;
 }
 
-.subttulo9 {
+.actividad-de-comprensin .subttulo9{
     flex: 1;
     position: relative;
     line-height: 135%;
     font-weight: 600;
 }
 
-.descripcin3 {
+.actividad-de-comprensin .descripcin3{
     align-self: stretch;
     position: relative;
     line-height: 135%;
     color: #728078;
 }
 
-.control-de-respuesta {
+.actividad-de-comprensin .control-de-respuesta{
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -335,7 +334,7 @@ body {
     gap: 8px;
 }
 
-.estado-de-respuesta {
+.actividad-de-comprensin .estado-de-respuesta{
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -344,7 +343,7 @@ body {
     gap: 20px;
 }
 
-.botn3 {
+.actividad-de-comprensin .botn3{
     align-self: stretch;
     height: 34px;
     border-radius: 6px;
@@ -361,7 +360,7 @@ body {
     color: #285344;
 }
 
-.estado-de-respuesta2 {
+.actividad-de-comprensin .estado-de-respuesta2{
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -369,7 +368,7 @@ body {
     justify-content: space-between;
 }
 
-.botn6 {
+.actividad-de-comprensin .botn6{
     align-self: stretch;
     height: 34px;
     border-radius: 6px;
@@ -384,7 +383,7 @@ body {
     color: #285344;
 }
 
-.consejo-para-conversar {
+.actividad-de-comprensin .consejo-para-conversar{
     align-self: stretch;
     border-radius: 10px;
     background-color: #f5ebd4;
@@ -397,7 +396,7 @@ body {
     font-size: 16px;
 }
 
-.tiempo-de-actividad {
+.actividad-de-comprensin .tiempo-de-actividad{
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -405,13 +404,13 @@ body {
     gap: 8px;
 }
 
-.clock-3-icon {
+.actividad-de-comprensin .clock-3-icon{
     height: 20px;
     width: 20px;
     position: relative;
 }
 
-.descripcin4 {
+.actividad-de-comprensin .descripcin4{
     align-self: stretch;
     position: relative;
     font-size: 15px;
@@ -419,7 +418,7 @@ body {
     color: #285344;
 }
 
-.botn7 {
+.actividad-de-comprensin .botn7{
     align-self: stretch;
     height: 42px;
     border-radius: 6px;
@@ -435,7 +434,7 @@ body {
     color: #fff;
 }
 
-.informacin-de-sesin {
+.actividad-de-comprensin .informacin-de-sesin{
     align-self: stretch;
     height: 46px;
     border-top: 1px solid #dddcd1;
@@ -451,54 +450,54 @@ body {
     color: #728078;
 }
 
-.descripcin5 {
+.actividad-de-comprensin .descripcin5{
     position: relative;
     line-height: 135%;
 }
 
 /* Laptop screens: 1025px to 1440px wide (includes 1366×768) */
-@media (min-width: 1025px) and (max-width: 1440px) {
+@media (min-width: 1025px) and (max-width: 1440px){
 
     /* The original fixes 1080px of height: fit the window instead */
-    .actividad-de-comprensin {
+    .actividad-de-comprensin{
         height: 100vh;
         min-height: 0;
     }
 
     /* --- Top bar --- */
-    .barra-de-actividad {
+    .actividad-de-comprensin .barra-de-actividad{
         height: 58px;
         padding: 0 28px;
         gap: 14px;
     }
 
-    .contexto-de-actividad {
+    .actividad-de-comprensin .contexto-de-actividad{
         gap: 10px;
         min-width: 0;
     }
 
-    .messages-square-icon {
+    .actividad-de-comprensin .messages-square-icon{
         height: 22px;
         width: 22px;
     }
 
-    .subttulo {
+    .actividad-de-comprensin .subttulo{
         font-size: 18px;
     }
 
-    .acciones-de-actividad {
+    .actividad-de-comprensin .acciones-de-actividad{
         gap: 10px;
         font-size: 14px;
     }
 
-    .botn,
-    .botn2 {
+    .actividad-de-comprensin .botn,
+    .actividad-de-comprensin .botn2{
         height: 36px;
         padding: 0 14px;
     }
 
     /* --- Body: the bar and footer stay fixed, the content scrolls --- */
-    .actividad-y-gua-docente {
+    .actividad-de-comprensin .actividad-y-gua-docente{
         min-height: 0;
         overflow-x: hidden;
         overflow-y: auto;
@@ -507,122 +506,122 @@ body {
     }
 
     /* --- Questions column --- */
-    .preguntas-para-el-grupo {
+    .actividad-de-comprensin .preguntas-para-el-grupo{
         min-width: 0;
         overflow: visible;
         gap: 14px;
     }
 
-    .introduccin-a-la-actividad {
+    .actividad-de-comprensin .introduccin-a-la-actividad{
         gap: 6px;
         font-size: 13px;
     }
 
-    .ttulo {
+    .actividad-de-comprensin .ttulo{
         font-size: 28px;
         line-height: 125%;
     }
 
-    .descripcin {
+    .actividad-de-comprensin .descripcin{
         font-size: 15px;
     }
 
-    .pregunta-de-comprensin {
+    .actividad-de-comprensin .pregunta-de-comprensin{
         padding: 16px;
         gap: 14px;
     }
 
-    .nmero-de-pregunta {
+    .actividad-de-comprensin .nmero-de-pregunta{
         height: 32px;
         width: 32px;
     }
 
-    .contenido-de-pregunta {
+    .actividad-de-comprensin .contenido-de-pregunta{
         min-width: 0;
         gap: 8px;
     }
 
-    .subttulo3 {
+    .actividad-de-comprensin .subttulo3{
         font-size: 20px;
     }
 
-    .respuesta-mostrada {
+    .actividad-de-comprensin .respuesta-mostrada{
         padding: 12px;
         gap: 4px;
     }
 
-    .subttulo4 {
+    .actividad-de-comprensin .subttulo4{
         font-size: 17px;
         line-height: 140%;
     }
 
-    .cierre-de-la-conversacin {
+    .actividad-de-comprensin .cierre-de-la-conversacin{
         gap: 8px;
         font-size: 15px;
         padding: 4px 4px 0;
     }
 
-    .sprout-icon {
+    .actividad-de-comprensin .sprout-icon{
         height: 19px;
         width: 19px;
     }
 
     /* --- Teacher controls: 320px → 280px --- */
-    .controles-del-maestro {
+    .actividad-de-comprensin .controles-del-maestro{
         width: 280px;
         overflow: visible;
         gap: 14px;
         font-size: 14px;
     }
 
-    .respuestas-de-apoyo {
+    .actividad-de-comprensin .respuestas-de-apoyo{
         padding: 16px;
         gap: 14px;
     }
 
-    .encabezado-docente {
+    .actividad-de-comprensin .encabezado-docente{
         gap: 8px;
         font-size: 18px;
     }
 
-    .sliders-horizontal-icon {
+    .actividad-de-comprensin .sliders-horizontal-icon{
         height: 19px;
         width: 19px;
     }
 
-    .control-de-respuesta {
+    .actividad-de-comprensin .control-de-respuesta{
         gap: 6px;
     }
 
-    .botn3,
-    .botn6 {
+    .actividad-de-comprensin .botn3,
+    .actividad-de-comprensin .botn6{
         height: 32px;
         padding: 0 10px;
     }
 
-    .consejo-para-conversar {
+    .actividad-de-comprensin .consejo-para-conversar{
         padding: 16px;
         gap: 10px;
         font-size: 15px;
     }
 
-    .clock-3-icon {
+    .actividad-de-comprensin .clock-3-icon{
         height: 18px;
         width: 18px;
     }
 
-    .descripcin4 {
+    .actividad-de-comprensin .descripcin4{
         font-size: 14px;
         line-height: 140%;
     }
 
-    .botn7 {
+    .actividad-de-comprensin .botn7{
         height: 38px;
         padding: 0 14px;
     }
 
     /* --- Session info footer --- */
-    .informacin-de-sesin {
+    .actividad-de-comprensin .informacin-de-sesin{
         height: 38px;
         padding: 0 28px;
         gap: 14px;
@@ -631,25 +630,25 @@ body {
 }
 
 /* Short heights (768px with the browser bar): compact a little more */
-@media (max-height: 800px) and (min-width: 1025px) {
-    .barra-de-actividad {
+@media (max-height: 800px) and (min-width: 1025px){
+    .actividad-de-comprensin .barra-de-actividad{
         height: 52px;
     }
 
-    .actividad-y-gua-docente {
+    .actividad-de-comprensin .actividad-y-gua-docente{
         padding-top: 14px;
         gap: 16px;
     }
 
-    .ttulo {
+    .actividad-de-comprensin .ttulo{
         font-size: 26px;
     }
 
-    .subttulo3 {
+    .actividad-de-comprensin .subttulo3{
         font-size: 19px;
     }
 
-    .informacin-de-sesin {
+    .actividad-de-comprensin .informacin-de-sesin{
         height: 34px;
     }
 }
