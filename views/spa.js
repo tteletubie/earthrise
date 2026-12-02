@@ -52,6 +52,7 @@
   };
   let activeViewStylesheet = null;
   let latestStylesheetRequest = 0;
+  let preparedViewStylesheet = null;
   let latestRender = 0;
 
   function showLoading() {
@@ -111,37 +112,33 @@
     currentMain.replaceChildren(currentNavbar, ...nextContent);
   }
 
-  function loadViewStylesheet(stylesheetPath) {
+  function loadViewStylesheet(stylesheetPath, requestId) {
     const stylesheetUrl = stylesheetPath
       ? new URL(stylesheetPath, window.location.href).href
       : null;
 
     if (activeViewStylesheet?.href === stylesheetUrl) {
-      latestStylesheetRequest += 1;
-      return Promise.resolve();
-    }
-
-    if (!stylesheetUrl) {
-      latestStylesheetRequest += 1;
-      activeViewStylesheet?.remove();
-      activeViewStylesheet = null;
-      return Promise.resolve();
+      return Promise.resolve({ stylesheetUrl, link: null, requestId });
     }
 
     return new Promise((resolve, reject) => {
-      const requestId = ++latestStylesheetRequest;
+      if (!stylesheetUrl) {
+        resolve({ stylesheetUrl, link: null, requestId });
+        return;
+      }
+
       const link = document.createElement('link');
       link.rel = 'stylesheet';
+      link.media = 'not all';
       link.href = stylesheetUrl;
-      const previousStylesheet = activeViewStylesheet;
       link.onload = () => {
-        if (requestId === latestStylesheetRequest) {
-          activeViewStylesheet = link;
-          previousStylesheet?.remove();
-        } else {
+        if (requestId !== latestStylesheetRequest) {
           link.remove();
+          resolve({ stylesheetUrl, link: null, requestId });
+          return;
         }
-        resolve();
+        preparedViewStylesheet = link;
+        resolve({ stylesheetUrl, link, requestId });
       };
       link.onerror = () => {
         link.remove();
@@ -149,6 +146,32 @@
       };
       document.head.append(link);
     });
+  }
+
+  function activateViewStylesheet(stylesheetRequest) {
+    if (stylesheetRequest.requestId !== latestStylesheetRequest) return;
+
+    if (stylesheetRequest.stylesheetUrl === null) {
+      activeViewStylesheet?.remove();
+      activeViewStylesheet = null;
+      return;
+    }
+
+    if (!stylesheetRequest.link) return;
+
+    const previousStylesheet = activeViewStylesheet;
+    stylesheetRequest.link.media = 'all';
+    activeViewStylesheet = stylesheetRequest.link;
+    preparedViewStylesheet = null;
+    previousStylesheet?.remove();
+  }
+
+  function discardViewStylesheet(stylesheetRequest) {
+    if (!stylesheetRequest?.link || stylesheetRequest.link === activeViewStylesheet) return;
+    stylesheetRequest.link.remove();
+    if (preparedViewStylesheet === stylesheetRequest.link) {
+      preparedViewStylesheet = null;
+    }
   }
 
   function navigate(hash) {
@@ -160,6 +183,9 @@
 
   async function renderCurrentRoute() {
     const renderId = ++latestRender;
+    const stylesheetRequestId = ++latestStylesheetRequest;
+    preparedViewStylesheet?.remove();
+    preparedViewStylesheet = null;
     showLoading();
 
     let hash = window.location.hash;
@@ -176,8 +202,9 @@
       return;
     }
 
+    let stylesheetRequest;
     try {
-      await loadViewStylesheet(route.stylesheet);
+      stylesheetRequest = await loadViewStylesheet(route.stylesheet, stylesheetRequestId);
       if (renderId !== latestRender) return;
       if (route.loadSharedFonts) {
         await window.loadFonts();
@@ -188,10 +215,12 @@
       const result = await window.api.templates.render(route.template, bookId);
       if (renderId !== latestRender) return;
       if (!result || result.success !== true) {
+        discardViewStylesheet(stylesheetRequest);
         showError(result && result.error ? result.error : 'The view could not be rendered.');
         return;
       }
       app.querySelector('.spa-route-error')?.remove();
+      activateViewStylesheet(stylesheetRequest);
       replaceView(result.html);
       app.removeAttribute('aria-busy');
       if (window.lucide) {
@@ -220,6 +249,7 @@
       }
     } catch (error) {
       if (renderId === latestRender) {
+        discardViewStylesheet(stylesheetRequest);
         showError(error && error.message ? error.message : 'The view could not be rendered.');
       }
     } finally {
