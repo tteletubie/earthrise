@@ -14,6 +14,6 @@ contextBridge.exposeInMainWorld('api', {
     selectAsset: (type) => ipcRenderer.invoke('catalog:select-asset', type)
   },
   templates: {
-    render: (templateName) => ipcRenderer.invoke('templates:render', templateName)
+    render: (templateName, bookId) => ipcRenderer.invoke('templates:render', templateName, bookId)
   }
 });
