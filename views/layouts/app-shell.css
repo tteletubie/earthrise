@@ -135,11 +135,30 @@ body {
     font-size: 15px;
     color: #263d34;
     text-decoration: none;
+    transition: background-color 180ms ease, transform 180ms ease;
 }
 
 #app > .app-layout > .navegacin-lateral .men > .opcin-de-navegacin[aria-current="page"],
 #app > .app-layout > .navegacin-lateral .men > .opcin-de-navegacin2 {
     background-color: #e6ede3;
+}
+
+#app > .app-layout > .navegacin-lateral .men > .opcin-de-navegacin:hover,
+#app > .app-layout > .navegacin-lateral .men > .opcin-de-navegacin-admin:hover {
+    transform: translateX(2px);
+}
+
+#app > .app-layout > .navegacin-lateral .men > .opcin-de-navegacin:active,
+#app > .app-layout > .navegacin-lateral .men > .opcin-de-navegacin-admin:active {
+    transform: scale(0.98);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #app > .app-layout > .navegacin-lateral .men > .opcin-de-navegacin,
+    #app > .app-layout > .navegacin-lateral .men > .opcin-de-navegacin-admin,
+    #app > .app-layout > .navegacin-lateral .men > .opcin-de-navegacin2 {
+        transition: none;
+    }
 }
 
 #app > .app-layout > .navegacin-lateral .men .library-icon {

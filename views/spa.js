@@ -117,6 +117,7 @@
       : null;
 
     if (activeViewStylesheet?.href === stylesheetUrl) {
+      latestStylesheetRequest += 1;
       return Promise.resolve();
     }
 
