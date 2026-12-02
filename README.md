@@ -1,4 +1,4 @@
-# Earthrise [bank books 💰]
+# EarthRise [bank books 💰]
 
 ## Usage
 Install with: `npm install`, and <br>
