@@ -13,7 +13,7 @@ const viewsRoot = path.join(__dirname, 'views');
 const allowedTemplates = new Set([
   'home/home.njk',
   'admin/home/home.njk',
-  'admin/books_admin/books_admin.html',
+  'admin/books_admin/books_admin.njk',
   'book_detail/book_detail.njk',
   'admin/activity_form/activity_form.html',
   'projection/projection.html',
@@ -53,7 +53,7 @@ const templateShells = {
     actionIcon: 'graduation-cap',
     actionIconName: 'graduation-cap'
   },
-  'admin/books_admin/books_admin.html': {
+  'admin/books_admin/books_admin.njk': {
     rootClass: 'administracin-de-libros',
     activeNav: 'books',
     showBooksLink: true,
