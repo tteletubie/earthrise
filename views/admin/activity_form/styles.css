@@ -22,16 +22,16 @@
     font-display: swap;
 }
 
-.edicin-del-material *{
+.edicin-del-material * {
     box-sizing: border-box;
 }
 
-.edicin-del-material{
+.edicin-del-material {
     margin: 0;
     font-family: "Source Sans 3";
 }
 
-.edicin-del-material .formulario-de-libro-y-activida{
+.edicin-del-material .formulario-de-libro-y-activida {
     width: 100%;
     height: 1080px;
     position: relative;
@@ -45,7 +45,7 @@
     font-family: 'Source Sans 3';
 }
 
-.edicin-del-material .navegacin-lateral{
+.edicin-del-material .navegacin-lateral {
     height: 1080px;
     width: 224px;
     background-color: #fffefa;
@@ -61,7 +61,7 @@
     gap: 0px;
 }
 
-.edicin-del-material .accesos{
+.edicin-del-material .accesos {
     align-self: stretch;
     display: flex;
     flex-direction: column;
@@ -69,7 +69,7 @@
     gap: 38px;
 }
 
-.edicin-del-material .identidad-escolar{
+.edicin-del-material .identidad-escolar {
     overflow: hidden;
     display: flex;
     align-items: center;
@@ -77,7 +77,7 @@
     flex-shrink: 0;
 }
 
-.edicin-del-material .smbolo{
+.edicin-del-material .smbolo {
     height: 42px;
     width: 39px;
     border-radius: 6px;
@@ -90,13 +90,13 @@
     justify-content: center;
 }
 
-.edicin-del-material .book-open-icon{
+.edicin-del-material .book-open-icon {
     width: 25px;
     height: 25px;
     position: relative;
 }
 
-.edicin-del-material .nombre{
+.edicin-del-material .nombre {
     overflow: hidden;
     display: flex;
     flex-direction: column;
@@ -104,19 +104,19 @@
     gap: 1px;
 }
 
-.edicin-del-material .subttulo{
+.edicin-del-material .subttulo {
     position: relative;
     line-height: 135%;
 }
 
-.edicin-del-material .descripcin{
+.edicin-del-material .descripcin {
     position: relative;
     font-size: 12px;
     line-height: 135%;
     color: #728078;
 }
 
-.edicin-del-material .men{
+.edicin-del-material .men {
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -128,7 +128,7 @@
     color: #263d34;
 }
 
-.edicin-del-material .etiqueta{
+.edicin-del-material .etiqueta {
     align-self: stretch;
     position: relative;
     font-size: 12px;
@@ -137,7 +137,7 @@
     color: #728078;
 }
 
-.edicin-del-material .opcin-de-navegacin{
+.edicin-del-material .opcin-de-navegacin {
     align-self: stretch;
     height: 46px;
     border-radius: 6px;
@@ -153,19 +153,19 @@
     text-decoration: none;
 }
 
-.edicin-del-material .library-icon{
+.edicin-del-material .library-icon {
     height: 20px;
     width: 20px;
     position: relative;
 }
 
-.edicin-del-material .descripcin2{
+.edicin-del-material .descripcin2 {
     flex: 1;
     position: relative;
     line-height: 135%;
 }
 
-.edicin-del-material .opcin-de-navegacin2{
+.edicin-del-material .opcin-de-navegacin2 {
     align-self: stretch;
     height: 46px;
     border-radius: 6px;
@@ -179,14 +179,14 @@
     gap: 10px;
 }
 
-.edicin-del-material .etiqueta2{
+.edicin-del-material .etiqueta2 {
     flex: 1;
     position: relative;
     line-height: 135%;
     font-weight: 600;
 }
 
-.edicin-del-material .sesin{
+.edicin-del-material .sesin {
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -197,7 +197,7 @@
     color: #263d34;
 }
 
-.edicin-del-material .informacin-de-la-escuela{
+.edicin-del-material .informacin-de-la-escuela {
     align-self: stretch;
     border-radius: 6px;
     background-color: #f6f4ed;
@@ -209,20 +209,20 @@
     gap: 6px;
 }
 
-.edicin-del-material .school-icon{
+.edicin-del-material .school-icon {
     width: 22px;
     height: 22px;
     position: relative;
 }
 
-.edicin-del-material .etiqueta3{
+.edicin-del-material .etiqueta3 {
     align-self: stretch;
     position: relative;
     line-height: 135%;
     font-weight: 600;
 }
 
-.edicin-del-material .descripcin3{
+.edicin-del-material .descripcin3 {
     align-self: stretch;
     position: relative;
     font-size: 12px;
@@ -230,7 +230,7 @@
     color: #728078;
 }
 
-.edicin-del-material .usuario{
+.edicin-del-material .usuario {
     overflow: hidden;
     display: flex;
     align-items: center;
@@ -238,7 +238,7 @@
     font-size: 13px;
 }
 
-.edicin-del-material .iniciales{
+.edicin-del-material .iniciales {
     height: 36px;
     width: 36px;
     border-radius: 18px;
@@ -251,7 +251,7 @@
     justify-content: center;
 }
 
-.edicin-del-material .cuenta{
+.edicin-del-material .cuenta {
     overflow: hidden;
     display: flex;
     flex-direction: column;
@@ -260,13 +260,13 @@
     font-size: 14px;
 }
 
-.edicin-del-material .etiqueta5{
+.edicin-del-material .etiqueta5 {
     position: relative;
     line-height: 135%;
     font-weight: 600;
 }
 
-.edicin-del-material .cerrar-sesin{
+.edicin-del-material .cerrar-sesin {
     overflow: hidden;
     display: flex;
     align-items: center;
@@ -274,13 +274,13 @@
     color: #728078;
 }
 
-.edicin-del-material .log-out-icon{
+.edicin-del-material .log-out-icon {
     height: 17px;
     width: 17px;
     position: relative;
 }
 
-.edicin-del-material .rea-de-trabajo{
+.edicin-del-material .rea-de-trabajo {
     align-self: stretch;
     flex: 1;
     overflow: hidden;
@@ -291,7 +291,7 @@
     color: #728078;
 }
 
-.edicin-del-material .barra-superior{
+.edicin-del-material .barra-superior {
     align-self: stretch;
     height: 74px;
     border-bottom: 1px solid #dddcd1;
@@ -305,7 +305,7 @@
     gap: 20px;
 }
 
-.edicin-del-material .etiqueta6{
+.edicin-del-material .etiqueta6 {
     border-radius: 5px;
     background-color: #eeeadb;
     overflow: hidden;
@@ -316,7 +316,7 @@
     color: #285344;
 }
 
-.edicin-del-material{
+.edicin-del-material {
     align-self: stretch;
     flex: 1;
     overflow: hidden;
@@ -329,7 +329,7 @@
     color: #263d34;
 }
 
-.edicin-del-material .encabezado{
+.edicin-del-material .encabezado {
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -337,7 +337,7 @@
     gap: 24px;
 }
 
-.edicin-del-material .ttulo-y-descripcin{
+.edicin-del-material .ttulo-y-descripcin {
     flex: 1;
     overflow: hidden;
     display: flex;
@@ -346,13 +346,13 @@
     gap: 6px;
 }
 
-.edicin-del-material .ttulo{
+.edicin-del-material .ttulo {
     align-self: stretch;
     position: relative;
     line-height: 135%;
 }
 
-.edicin-del-material .descripcin7{
+.edicin-del-material .descripcin7 {
     align-self: stretch;
     position: relative;
     font-size: 16px;
@@ -360,7 +360,7 @@
     color: #728078;
 }
 
-.edicin-del-material .etiqueta8{
+.edicin-del-material .etiqueta8 {
     border-radius: 5px;
     background-color: #e6ede3;
     overflow: hidden;
@@ -371,7 +371,7 @@
     color: #285344;
 }
 
-.edicin-del-material .formulario-completo{
+.edicin-del-material .formulario-completo {
     align-self: stretch;
     flex: 1;
     overflow: hidden;
@@ -381,7 +381,7 @@
     font-size: 14px;
 }
 
-.edicin-del-material .datos-del-libro{
+.edicin-del-material .datos-del-libro {
     align-self: stretch;
     width: 560px;
     border-radius: 10px;
@@ -397,7 +397,7 @@
     gap: 12px;
 }
 
-.edicin-del-material .subttulo2{
+.edicin-del-material .subttulo2 {
     align-self: stretch;
     position: relative;
     font-size: 22px;
@@ -405,7 +405,7 @@
     font-weight: 600;
 }
 
-.edicin-del-material .campo{
+.edicin-del-material .campo {
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -414,7 +414,7 @@
     gap: 7px;
 }
 
-.edicin-del-material .entrada{
+.edicin-del-material .entrada {
     align-self: stretch;
     border-radius: 6px;
     background-color: #fffefa;
@@ -428,7 +428,7 @@
     font-size: 15px;
 }
 
-.edicin-del-material .autora{
+.edicin-del-material .autora {
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -436,7 +436,7 @@
     gap: 12px;
 }
 
-.edicin-del-material .campo2{
+.edicin-del-material .campo2 {
     flex: 1;
     overflow: hidden;
     display: flex;
@@ -445,7 +445,7 @@
     gap: 7px;
 }
 
-.edicin-del-material .entrada4{
+.edicin-del-material .entrada4 {
     align-self: stretch;
     border-radius: 6px;
     background-color: #fffefa;
@@ -460,13 +460,13 @@
     font-size: 15px;
 }
 
-.edicin-del-material .chevron-down-icon{
+.edicin-del-material .chevron-down-icon {
     height: 16px;
     width: 16px;
     position: relative;
 }
 
-.edicin-del-material .archivo-cargado{
+.edicin-del-material .archivo-cargado {
     align-self: stretch;
     height: 49px;
     border-radius: 6px;
@@ -481,14 +481,14 @@
     gap: 9px;
 }
 
-.edicin-del-material .file-text-icon{
+.edicin-del-material .file-text-icon {
     height: 21px;
     width: 21px;
     position: relative;
     flex-shrink: 0;
 }
 
-.edicin-del-material .nombre-del-archivo{
+.edicin-del-material .nombre-del-archivo {
     flex: 1;
     overflow: hidden;
     display: flex;
@@ -498,7 +498,7 @@
     flex-shrink: 0;
 }
 
-.edicin-del-material .botn{
+.edicin-del-material .botn {
     height: 34px;
     border-radius: 6px;
     background-color: #fffefa;
@@ -514,7 +514,7 @@
     color: #285344;
 }
 
-.edicin-del-material .portada-editable{
+.edicin-del-material .portada-editable {
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -523,7 +523,7 @@
     font-size: 10px;
 }
 
-.edicin-del-material .portada-del-libro{
+.edicin-del-material .portada-del-libro {
     height: 108px;
     width: 84px;
     border-radius: 5px;
@@ -535,7 +535,7 @@
     align-items: flex-start;
 }
 
-.edicin-del-material .datos-de-portada{
+.edicin-del-material .datos-de-portada {
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -545,13 +545,13 @@
     gap: 3px;
 }
 
-.edicin-del-material .etiqueta19{
+.edicin-del-material .etiqueta19 {
     align-self: stretch;
     position: relative;
     line-height: 108%;
 }
 
-.edicin-del-material .descripcin17{
+.edicin-del-material .descripcin17 {
     align-self: stretch;
     position: relative;
     font-size: 7px;
@@ -559,7 +559,7 @@
     color: #285344;
 }
 
-.edicin-del-material .ilustracin-del-cuento{
+.edicin-del-material .ilustracin-del-cuento {
     align-self: stretch;
     flex: 1;
     position: relative;
@@ -569,7 +569,7 @@
     object-fit: cover;
 }
 
-.edicin-del-material .carga-de-portada{
+.edicin-del-material .carga-de-portada {
     flex: 1;
     overflow: hidden;
     display: flex;
@@ -579,7 +579,7 @@
     font-size: 14px;
 }
 
-.edicin-del-material .descripcin18{
+.edicin-del-material .descripcin18 {
     align-self: stretch;
     position: relative;
     font-size: 13px;
@@ -587,7 +587,7 @@
     color: #728078;
 }
 
-.edicin-del-material .botn2{
+.edicin-del-material .botn2 {
     height: 34px;
     border-radius: 6px;
     background-color: #fffefa;
@@ -604,7 +604,7 @@
     color: #285344;
 }
 
-.edicin-del-material .estado-del-libro{
+.edicin-del-material .estado-del-libro {
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -612,7 +612,7 @@
     gap: 12px;
 }
 
-.edicin-del-material .campo8{
+.edicin-del-material .campo8 {
     flex: 1;
     overflow: hidden;
     display: flex;
@@ -621,7 +621,7 @@
     font-size: 15px;
 }
 
-.edicin-del-material .entrada8{
+.edicin-del-material .entrada8 {
     align-self: stretch;
     border-radius: 6px;
     background-color: #fffefa;
@@ -635,7 +635,7 @@
     min-height: 42px;
 }
 
-.edicin-del-material .edicin-de-la-actividad{
+.edicin-del-material .edicin-de-la-actividad {
     align-self: stretch;
     flex: 1;
     border-radius: 10px;
@@ -649,7 +649,7 @@
     gap: 12px;
 }
 
-.edicin-del-material .encabezado-de-edicin{
+.edicin-del-material .encabezado-de-edicin {
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -659,7 +659,7 @@
     font-size: 22px;
 }
 
-.edicin-del-material .eliminar-actividad{
+.edicin-del-material .eliminar-actividad {
     overflow: hidden;
     display: flex;
     align-items: center;
@@ -668,13 +668,13 @@
     color: #ae6550;
 }
 
-.edicin-del-material .trash-2-icon{
+.edicin-del-material .trash-2-icon {
     height: 15px;
     width: 15px;
     position: relative;
 }
 
-.edicin-del-material .campo10{
+.edicin-del-material .campo10 {
     width: 78px;
     overflow: hidden;
     flex-shrink: 0;
@@ -684,7 +684,7 @@
     gap: 7px;
 }
 
-.edicin-del-material .etiquetas-de-campos{
+.edicin-del-material .etiquetas-de-campos {
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -695,7 +695,7 @@
     color: #728078;
 }
 
-.edicin-del-material .preguntas-de-comprensin{
+.edicin-del-material .preguntas-de-comprensin {
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -704,7 +704,7 @@
     gap: 10px;
 }
 
-.edicin-del-material .editor-de-pregunta{
+.edicin-del-material .editor-de-pregunta {
     align-self: stretch;
     border-radius: 6px;
     background-color: #f6f4ed;
@@ -717,7 +717,7 @@
     gap: 8px;
 }
 
-.edicin-del-material .identificacin-y-eliminacin{
+.edicin-del-material .identificacin-y-eliminacin {
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -726,13 +726,13 @@
     gap: 20px;
 }
 
-.edicin-del-material .trash-2-icon2{
+.edicin-del-material .trash-2-icon2 {
     height: 14px;
     width: 14px;
     position: relative;
 }
 
-.edicin-del-material .campos-de-comprensin{
+.edicin-del-material .campos-de-comprensin {
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -740,7 +740,7 @@
     gap: 10px;
 }
 
-.edicin-del-material .texto-de-pregunta{
+.edicin-del-material .texto-de-pregunta {
     flex: 1;
     border-radius: 5px;
     background-color: #fffefa;
@@ -754,13 +754,13 @@
     min-height: 77px;
 }
 
-.edicin-del-material .descripcin24{
+.edicin-del-material .descripcin24 {
     align-self: stretch;
     position: relative;
     line-height: 125%;
 }
 
-.edicin-del-material .agregar-preguntas{
+.edicin-del-material .agregar-preguntas {
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -771,7 +771,7 @@
     color: #285344;
 }
 
-.edicin-del-material .botn3{
+.edicin-del-material .botn3 {
     height: 34px;
     border-radius: 6px;
     background-color: #fffefa;
@@ -785,14 +785,14 @@
     gap: 8px;
 }
 
-.edicin-del-material .descripcin32{
+.edicin-del-material .descripcin32 {
     position: relative;
     font-size: 13px;
     line-height: 135%;
     color: #728078;
 }
 
-.edicin-del-material .guardar-edicin{
+.edicin-del-material .guardar-edicin {
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -803,7 +803,7 @@
     color: #728078;
 }
 
-.edicin-del-material .acciones-del-formulario{
+.edicin-del-material .acciones-del-formulario {
     overflow: hidden;
     display: flex;
     align-items: flex-start;
@@ -812,7 +812,7 @@
     color: #285344;
 }
 
-.edicin-del-material .botn4{
+.edicin-del-material .botn4 {
     height: 42px;
     border-radius: 6px;
     background-color: #fffefa;
@@ -825,7 +825,7 @@
     padding: 0px 18px;
 }
 
-.edicin-del-material .botn5{
+.edicin-del-material .botn5 {
     height: 42px;
     border-radius: 6px;
     background-color: #285344;
@@ -1035,7 +1035,7 @@
     }
 }
 
-.edicin-del-material .formulario-de-libro-y-activida{
+.edicin-del-material .formulario-de-libro-y-activida {
     width: 100%;
     height: 1080px;
     position: relative;
@@ -1049,7 +1049,7 @@
     font-family: 'Source Sans 3';
 }
 
-.edicin-del-material .navegacin-lateral{
+.edicin-del-material .navegacin-lateral {
     height: 1080px;
     width: 224px;
     background-color: #fffefa;
@@ -1065,7 +1065,7 @@
     gap: 0px;
 }
 
-.edicin-del-material .accesos{
+.edicin-del-material .accesos {
     align-self: stretch;
     display: flex;
     flex-direction: column;
@@ -1073,7 +1073,7 @@
     gap: 38px;
 }
 
-.edicin-del-material .identidad-escolar{
+.edicin-del-material .identidad-escolar {
     overflow: hidden;
     display: flex;
     align-items: center;
@@ -1081,7 +1081,7 @@
     flex-shrink: 0;
 }
 
-.edicin-del-material .smbolo{
+.edicin-del-material .smbolo {
     height: 42px;
     width: 39px;
     border-radius: 6px;
@@ -1094,13 +1094,13 @@
     justify-content: center;
 }
 
-.edicin-del-material .book-open-icon{
+.edicin-del-material .book-open-icon {
     width: 25px;
     height: 25px;
     position: relative;
 }
 
-.edicin-del-material .nombre{
+.edicin-del-material .nombre {
     overflow: hidden;
     display: flex;
     flex-direction: column;
@@ -1108,19 +1108,19 @@
     gap: 1px;
 }
 
-.edicin-del-material .subttulo{
+.edicin-del-material .subttulo {
     position: relative;
     line-height: 135%;
 }
 
-.edicin-del-material .descripcin{
+.edicin-del-material .descripcin {
     position: relative;
     font-size: 12px;
     line-height: 135%;
     color: #728078;
 }
 
-.edicin-del-material .men{
+.edicin-del-material .men {
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -1132,7 +1132,7 @@
     color: #263d34;
 }
 
-.edicin-del-material .etiqueta{
+.edicin-del-material .etiqueta {
     align-self: stretch;
     position: relative;
     font-size: 12px;
@@ -1141,7 +1141,7 @@
     color: #728078;
 }
 
-.edicin-del-material .opcin-de-navegacin{
+.edicin-del-material .opcin-de-navegacin {
     align-self: stretch;
     height: 46px;
     border-radius: 6px;
@@ -1155,19 +1155,19 @@
     gap: 10px;
 }
 
-.edicin-del-material .library-icon{
+.edicin-del-material .library-icon {
     height: 20px;
     width: 20px;
     position: relative;
 }
 
-.edicin-del-material .descripcin2{
+.edicin-del-material .descripcin2 {
     flex: 1;
     position: relative;
     line-height: 135%;
 }
 
-.edicin-del-material .opcin-de-navegacin2{
+.edicin-del-material .opcin-de-navegacin2 {
     align-self: stretch;
     height: 46px;
     border-radius: 6px;
@@ -1181,14 +1181,14 @@
     gap: 10px;
 }
 
-.edicin-del-material .etiqueta2{
+.edicin-del-material .etiqueta2 {
     flex: 1;
     position: relative;
     line-height: 135%;
     font-weight: 600;
 }
 
-.edicin-del-material .sesin{
+.edicin-del-material .sesin {
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -1199,7 +1199,7 @@
     color: #263d34;
 }
 
-.edicin-del-material .informacin-de-la-escuela{
+.edicin-del-material .informacin-de-la-escuela {
     align-self: stretch;
     border-radius: 6px;
     background-color: #f6f4ed;
@@ -1211,20 +1211,20 @@
     gap: 6px;
 }
 
-.edicin-del-material .school-icon{
+.edicin-del-material .school-icon {
     width: 22px;
     height: 22px;
     position: relative;
 }
 
-.edicin-del-material .etiqueta3{
+.edicin-del-material .etiqueta3 {
     align-self: stretch;
     position: relative;
     line-height: 135%;
     font-weight: 600;
 }
 
-.edicin-del-material .descripcin3{
+.edicin-del-material .descripcin3 {
     align-self: stretch;
     position: relative;
     font-size: 12px;
@@ -1232,7 +1232,7 @@
     color: #728078;
 }
 
-.edicin-del-material .usuario{
+.edicin-del-material .usuario {
     overflow: hidden;
     display: flex;
     align-items: center;
@@ -1240,7 +1240,7 @@
     font-size: 13px;
 }
 
-.edicin-del-material .iniciales{
+.edicin-del-material .iniciales {
     height: 36px;
     width: 36px;
     border-radius: 18px;
@@ -1253,7 +1253,7 @@
     justify-content: center;
 }
 
-.edicin-del-material .cuenta{
+.edicin-del-material .cuenta {
     overflow: hidden;
     display: flex;
     flex-direction: column;
@@ -1262,13 +1262,13 @@
     font-size: 14px;
 }
 
-.edicin-del-material .etiqueta5{
+.edicin-del-material .etiqueta5 {
     position: relative;
     line-height: 135%;
     font-weight: 600;
 }
 
-.edicin-del-material .cerrar-sesin{
+.edicin-del-material .cerrar-sesin {
     overflow: hidden;
     display: flex;
     align-items: center;
@@ -1276,13 +1276,13 @@
     color: #728078;
 }
 
-.edicin-del-material .log-out-icon{
+.edicin-del-material .log-out-icon {
     height: 17px;
     width: 17px;
     position: relative;
 }
 
-.edicin-del-material .rea-de-trabajo{
+.edicin-del-material .rea-de-trabajo {
     align-self: stretch;
     flex: 1;
     overflow: hidden;
@@ -1293,7 +1293,7 @@
     color: #728078;
 }
 
-.edicin-del-material .barra-superior{
+.edicin-del-material .barra-superior {
     align-self: stretch;
     height: 74px;
     border-bottom: 1px solid #dddcd1;
@@ -1307,7 +1307,7 @@
     gap: 20px;
 }
 
-.edicin-del-material .etiqueta6{
+.edicin-del-material .etiqueta6 {
     border-radius: 5px;
     background-color: #eeeadb;
     overflow: hidden;
@@ -1318,7 +1318,7 @@
     color: #285344;
 }
 
-.edicin-del-material{
+.edicin-del-material {
     align-self: stretch;
     flex: 1;
     overflow: hidden;
@@ -1331,7 +1331,7 @@
     color: #263d34;
 }
 
-.edicin-del-material .encabezado{
+.edicin-del-material .encabezado {
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -1339,7 +1339,7 @@
     gap: 24px;
 }
 
-.edicin-del-material .ttulo-y-descripcin{
+.edicin-del-material .ttulo-y-descripcin {
     flex: 1;
     overflow: hidden;
     display: flex;
@@ -1348,13 +1348,13 @@
     gap: 6px;
 }
 
-.edicin-del-material .ttulo{
+.edicin-del-material .ttulo {
     align-self: stretch;
     position: relative;
     line-height: 135%;
 }
 
-.edicin-del-material .descripcin7{
+.edicin-del-material .descripcin7 {
     align-self: stretch;
     position: relative;
     font-size: 16px;
@@ -1362,7 +1362,7 @@
     color: #728078;
 }
 
-.edicin-del-material .etiqueta8{
+.edicin-del-material .etiqueta8 {
     border-radius: 5px;
     background-color: #e6ede3;
     overflow: hidden;
@@ -1373,17 +1373,41 @@
     color: #285344;
 }
 
-.edicin-del-material .formulario-completo{
+.edicin-del-material .formulario-completo {
     align-self: stretch;
     flex: 1;
-    overflow: hidden;
+    min-height: 0;
+    overflow-x: hidden;
+    overflow-y: auto;
     display: flex;
     align-items: flex-start;
     gap: 20px;
     font-size: 14px;
 }
 
-.edicin-del-material .datos-del-libro{
+.edicin-del-material .formulario-completo {
+    scrollbar-width: thin;
+    scrollbar-color: #9aa89d #f6f4ed;
+}
+
+.edicin-del-material .formulario-completo::-webkit-scrollbar {
+    width: 8px;
+}
+
+.edicin-del-material .formulario-completo::-webkit-scrollbar-track {
+    background: #f6f4ed;
+}
+
+.edicin-del-material .formulario-completo::-webkit-scrollbar-thumb {
+    border-radius: 8px;
+    background: #9aa89d;
+}
+
+.edicin-del-material .formulario-completo::-webkit-scrollbar-thumb:hover {
+    background: #728078;
+}
+
+.edicin-del-material .datos-del-libro {
     align-self: stretch;
     width: 560px;
     border-radius: 10px;
@@ -1399,7 +1423,7 @@
     gap: 12px;
 }
 
-.edicin-del-material .subttulo2{
+.edicin-del-material .subttulo2 {
     align-self: stretch;
     position: relative;
     font-size: 22px;
@@ -1407,7 +1431,7 @@
     font-weight: 600;
 }
 
-.edicin-del-material .campo{
+.edicin-del-material .campo {
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -1416,7 +1440,7 @@
     gap: 7px;
 }
 
-.edicin-del-material .entrada{
+.edicin-del-material .entrada {
     align-self: stretch;
     border-radius: 6px;
     background-color: #fffefa;
@@ -1430,7 +1454,7 @@
     font-size: 15px;
 }
 
-.edicin-del-material .autora{
+.edicin-del-material .autora {
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -1438,7 +1462,7 @@
     gap: 12px;
 }
 
-.edicin-del-material .campo2{
+.edicin-del-material .campo2 {
     flex: 1;
     overflow: hidden;
     display: flex;
@@ -1447,7 +1471,7 @@
     gap: 7px;
 }
 
-.edicin-del-material .entrada4{
+.edicin-del-material .entrada4 {
     align-self: stretch;
     border-radius: 6px;
     background-color: #fffefa;
@@ -1462,13 +1486,13 @@
     font-size: 15px;
 }
 
-.edicin-del-material .chevron-down-icon{
+.edicin-del-material .chevron-down-icon {
     height: 16px;
     width: 16px;
     position: relative;
 }
 
-.edicin-del-material .archivo-cargado{
+.edicin-del-material .archivo-cargado {
     align-self: stretch;
     height: 49px;
     border-radius: 6px;
@@ -1483,14 +1507,14 @@
     gap: 9px;
 }
 
-.edicin-del-material .file-text-icon{
+.edicin-del-material .file-text-icon {
     height: 21px;
     width: 21px;
     position: relative;
     flex-shrink: 0;
 }
 
-.edicin-del-material .nombre-del-archivo{
+.edicin-del-material .nombre-del-archivo {
     flex: 1;
     overflow: hidden;
     display: flex;
@@ -1500,7 +1524,7 @@
     flex-shrink: 0;
 }
 
-.edicin-del-material .botn{
+.edicin-del-material .botn {
     height: 34px;
     border-radius: 6px;
     background-color: #fffefa;
@@ -1516,7 +1540,7 @@
     color: #285344;
 }
 
-.edicin-del-material .portada-editable{
+.edicin-del-material .portada-editable {
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -1525,7 +1549,7 @@
     font-size: 10px;
 }
 
-.edicin-del-material .portada-del-libro{
+.edicin-del-material .portada-del-libro {
     height: 108px;
     width: 84px;
     border-radius: 5px;
@@ -1537,7 +1561,7 @@
     align-items: flex-start;
 }
 
-.edicin-del-material .datos-de-portada{
+.edicin-del-material .datos-de-portada {
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -1547,13 +1571,13 @@
     gap: 3px;
 }
 
-.edicin-del-material .etiqueta19{
+.edicin-del-material .etiqueta19 {
     align-self: stretch;
     position: relative;
     line-height: 108%;
 }
 
-.edicin-del-material .descripcin17{
+.edicin-del-material .descripcin17 {
     align-self: stretch;
     position: relative;
     font-size: 7px;
@@ -1561,7 +1585,7 @@
     color: #285344;
 }
 
-.edicin-del-material .ilustracin-del-cuento{
+.edicin-del-material .ilustracin-del-cuento {
     align-self: stretch;
     flex: 1;
     position: relative;
@@ -1571,7 +1595,7 @@
     object-fit: cover;
 }
 
-.edicin-del-material .carga-de-portada{
+.edicin-del-material .carga-de-portada {
     flex: 1;
     overflow: hidden;
     display: flex;
@@ -1581,7 +1605,7 @@
     font-size: 14px;
 }
 
-.edicin-del-material .descripcin18{
+.edicin-del-material .descripcin18 {
     align-self: stretch;
     position: relative;
     font-size: 13px;
@@ -1589,7 +1613,7 @@
     color: #728078;
 }
 
-.edicin-del-material .botn2{
+.edicin-del-material .botn2 {
     height: 34px;
     border-radius: 6px;
     background-color: #fffefa;
@@ -1606,7 +1630,7 @@
     color: #285344;
 }
 
-.edicin-del-material .estado-del-libro{
+.edicin-del-material .estado-del-libro {
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -1614,7 +1638,7 @@
     gap: 12px;
 }
 
-.edicin-del-material .campo8{
+.edicin-del-material .campo8 {
     flex: 1;
     overflow: hidden;
     display: flex;
@@ -1623,7 +1647,7 @@
     font-size: 15px;
 }
 
-.edicin-del-material .entrada8{
+.edicin-del-material .entrada8 {
     align-self: stretch;
     border-radius: 6px;
     background-color: #fffefa;
@@ -1637,7 +1661,7 @@
     min-height: 42px;
 }
 
-.edicin-del-material .edicin-de-la-actividad{
+.edicin-del-material .edicin-de-la-actividad {
     align-self: stretch;
     flex: 1;
     border-radius: 10px;
@@ -1651,7 +1675,7 @@
     gap: 12px;
 }
 
-.edicin-del-material .encabezado-de-edicin{
+.edicin-del-material .encabezado-de-edicin {
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -1661,7 +1685,7 @@
     font-size: 22px;
 }
 
-.edicin-del-material .eliminar-actividad{
+.edicin-del-material .eliminar-actividad {
     overflow: hidden;
     display: flex;
     align-items: center;
@@ -1670,13 +1694,13 @@
     color: #ae6550;
 }
 
-.edicin-del-material .trash-2-icon{
+.edicin-del-material .trash-2-icon {
     height: 15px;
     width: 15px;
     position: relative;
 }
 
-.edicin-del-material .campo10{
+.edicin-del-material .campo10 {
     width: 78px;
     overflow: hidden;
     flex-shrink: 0;
@@ -1686,7 +1710,7 @@
     gap: 7px;
 }
 
-.edicin-del-material .etiquetas-de-campos{
+.edicin-del-material .etiquetas-de-campos {
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -1697,7 +1721,7 @@
     color: #728078;
 }
 
-.edicin-del-material .preguntas-de-comprensin{
+.edicin-del-material .preguntas-de-comprensin {
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -1706,7 +1730,7 @@
     gap: 10px;
 }
 
-.edicin-del-material .editor-de-pregunta{
+.edicin-del-material .editor-de-pregunta {
     align-self: stretch;
     border-radius: 6px;
     background-color: #f6f4ed;
@@ -1719,7 +1743,7 @@
     gap: 8px;
 }
 
-.edicin-del-material .identificacin-y-eliminacin{
+.edicin-del-material .identificacin-y-eliminacin {
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -1728,13 +1752,13 @@
     gap: 20px;
 }
 
-.edicin-del-material .trash-2-icon2{
+.edicin-del-material .trash-2-icon2 {
     height: 14px;
     width: 14px;
     position: relative;
 }
 
-.edicin-del-material .campos-de-comprensin{
+.edicin-del-material .campos-de-comprensin {
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -1742,7 +1766,7 @@
     gap: 10px;
 }
 
-.edicin-del-material .texto-de-pregunta{
+.edicin-del-material .texto-de-pregunta {
     flex: 1;
     border-radius: 5px;
     background-color: #fffefa;
@@ -1756,13 +1780,13 @@
     min-height: 77px;
 }
 
-.edicin-del-material .descripcin24{
+.edicin-del-material .descripcin24 {
     align-self: stretch;
     position: relative;
     line-height: 125%;
 }
 
-.edicin-del-material .agregar-preguntas{
+.edicin-del-material .agregar-preguntas {
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -1773,7 +1797,7 @@
     color: #285344;
 }
 
-.edicin-del-material .botn3{
+.edicin-del-material .botn3 {
     height: 34px;
     border-radius: 6px;
     background-color: #fffefa;
@@ -1787,14 +1811,14 @@
     gap: 8px;
 }
 
-.edicin-del-material .descripcin32{
+.edicin-del-material .descripcin32 {
     position: relative;
     font-size: 13px;
     line-height: 135%;
     color: #728078;
 }
 
-.edicin-del-material .guardar-edicin{
+.edicin-del-material .guardar-edicin {
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -1805,7 +1829,7 @@
     color: #728078;
 }
 
-.edicin-del-material .acciones-del-formulario{
+.edicin-del-material .acciones-del-formulario {
     overflow: hidden;
     display: flex;
     align-items: flex-start;
@@ -1814,7 +1838,7 @@
     color: #285344;
 }
 
-.edicin-del-material .botn4{
+.edicin-del-material .botn4 {
     height: 42px;
     border-radius: 6px;
     background-color: #fffefa;
@@ -1827,7 +1851,7 @@
     padding: 0px 18px;
 }
 
-.edicin-del-material .botn5{
+.edicin-del-material .botn5 {
     height: 42px;
     border-radius: 6px;
     background-color: #285344;

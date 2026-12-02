@@ -1,3 +1,4 @@
 - Fix db user table.
 - Fix book creation scroll.
 - Fix the links styles.
+- Fix scrollbars.

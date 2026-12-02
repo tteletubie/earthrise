@@ -894,3 +894,13 @@ input {
         width: auto;
     }
 }
+
+#app > .app-layout > main.rea-de-trabajo:has(> .gestin-del-catlogo),
+.gestin-del-catlogo .tabla-de-libros {
+    scrollbar-width: none;
+}
+
+#app > .app-layout > main.rea-de-trabajo:has(> .gestin-del-catlogo)::-webkit-scrollbar,
+.gestin-del-catlogo .tabla-de-libros::-webkit-scrollbar {
+    display: none;
+}
