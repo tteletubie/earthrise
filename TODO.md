@@ -1,4 +1,3 @@
-- Fix the tiling user creation window.
 - Fix db user table.
 - Fix book creation scroll.
 - Fix the links styles.
