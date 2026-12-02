@@ -65,6 +65,7 @@ CREATE TABLE IF NOT EXISTS libro (
   descripcion TEXT,
   portada_url VARCHAR(255),
   archivo_url VARCHAR(255) NOT NULL,
+  tipo_contenido VARCHAR(10) NOT NULL DEFAULT 'pdf',
   paginas INTEGER,
   minutos_lectura INTEGER,
   estado VARCHAR(20) NOT NULL DEFAULT 'Borrador',
@@ -74,6 +75,18 @@ CREATE TABLE IF NOT EXISTS libro (
   FOREIGN KEY (id_categoria) REFERENCES categoria (id_categoria),
   FOREIGN KEY (id_usuario) REFERENCES usuario (id_usuario)
 );
+
+CREATE TABLE IF NOT EXISTS pagina_libro (
+  id_pagina INTEGER PRIMARY KEY AUTOINCREMENT,
+  id_libro INTEGER NOT NULL,
+  orden INTEGER NOT NULL,
+  imagen_url VARCHAR(1000) NOT NULL,
+  texto TEXT NOT NULL,
+  FOREIGN KEY (id_libro) REFERENCES libro (id_libro) ON DELETE CASCADE
+);
+
+CREATE UNIQUE INDEX IF NOT EXISTS idx_pagina_libro_orden
+ON pagina_libro (id_libro, orden);
 
 CREATE TABLE IF NOT EXISTS libro_grado (
   id_libro_grado INTEGER PRIMARY KEY AUTOINCREMENT,
