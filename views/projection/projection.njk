@@ -1,0 +1,80 @@
+{% extends "layouts/app.njk" %}
+
+{% block content %}
+    <div class="lectura-en-proyeccin{% if libro.tipo_contenido != 'manual' %} pdf-projection{% endif %}">
+        <header class="barra-de-lectura">
+            <div class="libro-en-proyeccin">
+                <i class="book-open-icon" data-lucide="book-open" aria-hidden="true"></i>
+                <div class="subttulo projection-book-title">{{ libro.titulo }}</div>
+                <div class="etiqueta">
+                    <div class="subttulo">Modo proyección</div>
+                </div>
+            </div>
+            <div class="opciones-de-proyeccin">
+                {% if libro.tipo_contenido == 'manual' %}
+                <button class="projection-control" id="decreaseTextSize" type="button" aria-label="Reducir tamaño del texto">A−</button>
+                <button class="projection-control" id="increaseTextSize" type="button" aria-label="Aumentar tamaño del texto">A+</button>
+                {% endif %}
+                <button class="projection-control projection-exit" id="salirProyeccion" type="button">
+                    <i data-lucide="minimize-2" aria-hidden="true"></i>
+                    <span>Salir de proyección</span>
+                </button>
+            </div>
+        </header>
+
+        <main class="pgina-proyectada">
+            {% if libro.tipo_contenido == 'manual' %}
+            <div class="manual-book-reader" id="manual-book-reader">
+                {% for pagina in libro.paginas_contenido %}
+                <article class="manual-book-page" data-manual-page="{{ loop.index0 }}" {% if not loop.first %}hidden{% endif %}>
+                    <img src="{{ pagina.imagen_url }}" alt="Ilustración de la página {{ loop.index }}">
+                    <div class="manual-book-page-text">
+                        <div class="manual-page-label">{{ libro.titulo }} · PÁGINA {{ loop.index }}</div>
+                        <p>{{ pagina.texto }}</p>
+                    </div>
+                </article>
+                {% endfor %}
+            </div>
+            {% else %}
+            <iframe class="book-pdf" title="Libro {{ libro.titulo }}" src="{{ libro.archivo_url }}"></iframe>
+            {% endif %}
+        </main>
+
+        <footer class="navegacin-de-lectura">
+            {% if libro.tipo_contenido == 'manual' %}
+            <button class="page-navigation-button" id="previous-manual-page" type="button" disabled>
+                <i data-lucide="arrow-left" aria-hidden="true"></i>
+                <span>Página anterior</span>
+            </button>
+            <div class="progreso-de-lectura">
+                <div class="page-indicator" id="manual-page-indicator" aria-live="polite">
+                    Página 1 de {{ libro.paginas }}
+                </div>
+                <div class="page-progress-bars" id="manual-page-progress" aria-hidden="true">
+                    {% for pagina in libro.paginas_contenido %}
+                    <span class="page-progress-segment{% if loop.first %} is-read{% endif %}" data-page-progress="{{ loop.index0 }}"></span>
+                    {% endfor %}
+                </div>
+                <div class="reading-message" id="reading-message">
+                    Usa las flechas para avanzar por el cuento.
+                </div>
+            </div>
+            <button class="page-navigation-button page-next-button" id="next-manual-page" type="button" {% if libro.paginas < 2 %}disabled{% endif %}>
+                <span>Página siguiente</span>
+                <i data-lucide="arrow-right" aria-hidden="true"></i>
+            </button>
+            {% else %}
+            <div class="progreso-de-lectura">
+                <div class="page-indicator">{{ libro.paginas or 'PDF' }}{% if libro.paginas %} páginas{% endif %}</div>
+                <div class="reading-message">Usa los controles del documento para cambiar de página y ampliar la lectura.</div>
+            </div>
+            {% endif %}
+            {% if libro.activity %}
+            <button class="activity-button" id="readingSession" type="button">
+                <span>Ir a la actividad</span>
+                <i data-lucide="arrow-right" aria-hidden="true"></i>
+            </button>
+            {% endif %}
+        </footer>
+    </div>
+{% endblock %}

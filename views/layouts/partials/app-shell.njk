@@ -1,5 +1,5 @@
 {% macro sidebar(shell, usuario) %}
-<aside class="navegacin-lateral">
+<aside class="navegacin-lateral"{% if shell.hideSidebar %} id="projection-sidebar"{% endif %}>
     <div class="accesos">
         <div class="identidad-escolar">
             <div class="smbolo">

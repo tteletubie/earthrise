@@ -16,7 +16,7 @@ const allowedTemplates = new Set([
   'admin/books_admin/books_admin.njk',
   'book_detail/book_detail.njk',
   'admin/activity_form/activity_form.html',
-  'projection/projection.html',
+  'projection/projection.njk',
   'reading_session/reading_session.html',
   'activity_students/activity_students.html',
   'pages/home.njk'
@@ -85,10 +85,12 @@ const templateShells = {
     breadcrumb: 'Espacio de administración',
     roleLabel: 'Administrador'
   },
-  'projection/projection.html': {
+  'projection/projection.njk': {
     rootClass: 'lectura-en-proyeccin',
     activeNav: 'library',
     showBooksLink: false,
+    hideTopBar: true,
+    hideSidebar: true,
     profileType: 'teacher',
     fallbackInitials: 'MG',
     fallbackName: 'María García',
@@ -163,7 +165,7 @@ ipcMain.handle('templates:render', async (event, templateName, bookId) => {
       context.opcionesCatalogo = CatalogModel.getCatalogOptions();
     } else if ([
       'book_detail/book_detail.njk',
-      'projection/projection.html',
+      'projection/projection.njk',
       'reading_session/reading_session.html',
       'activity_students/activity_students.html'
     ].includes(templateName)) {

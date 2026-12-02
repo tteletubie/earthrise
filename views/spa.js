@@ -26,7 +26,7 @@
       loadSharedFonts: true
     },
     '#projection': {
-      template: 'projection/projection.html',
+      template: 'projection/projection.njk',
       stylesheet: 'views/projection/styles.css',
       controller: 'projection',
       loadSharedFonts: true

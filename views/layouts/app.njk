@@ -1,9 +1,17 @@
 {% import "layouts/partials/app-shell.njk" as appShell %}
 
-<div class="app-layout">
+<div class="app-layout{% if shell.hideSidebar %} projection-layout{% endif %}">
+    {% if shell.hideSidebar %}
+    <button class="projection-sidebar-trigger" id="projection-sidebar-trigger" type="button"
+        aria-label="Mostrar menú lateral" aria-controls="projection-sidebar" aria-expanded="false">
+        <span aria-hidden="true"></span>
+    </button>
+    {% endif %}
     {{ appShell.sidebar(shell, usuario) }}
     <main class="rea-de-trabajo">
+        {% if not shell.hideTopBar %}
         {{ appShell.navbar(shell) }}
+        {% endif %}
         {% block content %}{% endblock %}
     </main>
 </div>
