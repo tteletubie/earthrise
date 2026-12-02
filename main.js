@@ -1,4 +1,4 @@
-const { app, BrowserWindow, Menu, ipcMain } = require('electron');
+const { app, BrowserWindow, Menu, ipcMain, nativeImage } = require('electron');
 const path = require('node:path');
 const fs = require('node:fs');
 const nunjucks = require('nunjucks');
@@ -8,6 +8,10 @@ const UserModel = require('./models/userModel');
 const CatalogModel = require('./models/catalogModel');
 
 Menu.setApplicationMenu(null);
+
+if (process.platform === 'win32') {
+  app.setAppUserModelId('com.earthrise.desktop');
+}
 
 const viewsRoot = path.join(__dirname, 'views');
 const allowedTemplates = new Set([
@@ -187,6 +191,7 @@ const createWindow = () => {
     minWidth: 320,
     minHeight: 240,
     backgroundColor: '#f5f5f5',
+    icon: path.join(__dirname, 'assets', process.platform === 'win32' ? 'icon.ico' : 'icon.png'),
     autoHideMenuBar: true,
     webPreferences: {
       contextIsolation: true,
@@ -200,6 +205,9 @@ const createWindow = () => {
 };
 
 app.whenReady().then(() => {
+  if (process.platform === 'darwin') {
+    app.dock.setIcon(nativeImage.createFromPath(path.join(__dirname, 'assets', 'icon.png')));
+  }
   verifyTemplates();
   registerUserController();
   registerCatalogController();
