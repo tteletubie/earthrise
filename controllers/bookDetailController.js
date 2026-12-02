@@ -5,12 +5,12 @@
 
     const projectForGroup = app.querySelector('#proyectarGrupo');
     projectForGroup?.addEventListener('click', () => {
-      window.location.href = 'views/projection/projection.html';
+      navigate('#projection');
     });
 
     const activityForGroup = app.querySelector('#activitySession');
     activityForGroup?.addEventListener('click', () => {
-      window.location.href = 'views/activity_students/activity_students.html';
+      navigate('#activity-students');
     });
   }
 

@@ -1,8 +1,9 @@
-lucide.createIcons();
+(() => {
+    function initialize(app, navigate) {
+        app.querySelector('#detailView')?.addEventListener('click', () => {
+            navigate('#projection');
+        });
+    }
 
-const activityForGroup = document.querySelector('#detailView');
-if (activityForGroup) {
-    activityForGroup.addEventListener('click', () => {
-        window.location.href = '../projection/projection.html';
-    });
-}
+    window.ActivityStudentsController = { initialize };
+})();

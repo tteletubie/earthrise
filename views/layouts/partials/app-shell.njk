@@ -1,0 +1,113 @@
+{% macro sidebar(shell, usuario) %}
+<aside class="navegacin-lateral">
+    <div class="accesos">
+        <div class="identidad-escolar">
+            <div class="smbolo">
+                <i class="book-open-icon" data-lucide="book-open" aria-hidden="true"></i>
+            </div>
+            <div class="nombre">
+                <b class="subttulo">Entre páginas</b>
+                <div class="descripcin">BANCO DE LIBROS ESCOLAR</div>
+            </div>
+        </div>
+        <nav class="men" aria-label="Navegación principal">
+            <div class="etiqueta">ESPACIO ESCOLAR</div>
+            {% if shell.activeNav == "books" %}
+            <a class="opcin-de-navegacin" href="#admin" aria-label="Volver a la biblioteca">
+                <i class="library-icon" data-lucide="library" aria-hidden="true"></i>
+                <div class="etiqueta2">Biblioteca</div>
+            </a>
+            {% else %}
+            <a class="opcin-de-navegacin" href="#home" aria-current="page">
+                <i class="library-icon" data-lucide="library" aria-hidden="true"></i>
+                <div class="etiqueta2">Biblioteca</div>
+            </a>
+            {% endif %}
+            {% if shell.showBooksLink %}
+                {% if shell.activeNav == "books" %}
+            <div class="opcin-de-navegacin2" aria-current="page">
+                <i class="library-icon" data-lucide="book-open" aria-hidden="true"></i>
+                <div class="etiqueta2">Administrar libros</div>
+            </div>
+                {% else %}
+            <a class="opcin-de-navegacin-admin" href="#books-admin" aria-label="Administrar libros">
+                <i class="library-icon" data-lucide="book-open" aria-hidden="true"></i>
+                <div class="etiqueta2">Administrar libros</div>
+            </a>
+                {% endif %}
+            {% endif %}
+        </nav>
+    </div>
+    <div class="sesin">
+        <div class="informacin-de-la-escuela">
+            <i class="school-icon" data-lucide="school" aria-hidden="true"></i>
+            <div class="etiqueta">Primaria Los Encinos</div>
+            <div class="descripcin2">Un libro, muchas formas de aprender.</div>
+        </div>
+        <div class="usuario">
+            <div class="iniciales">
+                <b class="subttulo">
+                    {% if usuario %}
+                        {{ usuario.nombre | first }}{{ usuario.apellido_paterno | first }}
+                    {% else %}
+                        {{ shell.fallbackInitials or "--" }}
+                    {% endif %}
+                </b>
+            </div>
+            <div class="cuenta">
+                {% if usuario %}
+                    <div class="etiqueta5">{{ usuario.nombre }} {{ usuario.apellido_paterno }}</div>
+                    <div class="descripcin">{{ shell.profileRole or ("Maestro · " + usuario.grado_nombre) }}</div>
+                {% elif shell.fallbackName %}
+                    <div class="etiqueta5">{{ shell.fallbackName }}</div>
+                    <div class="descripcin">{{ shell.fallbackRole }}</div>
+                {% else %}
+                    <div class="etiqueta5">Usuario no registrado</div>
+                    <div class="descripcin">Completa tu perfil</div>
+                {% endif %}
+            </div>
+        </div>
+        <div class="cerrar-sesin">
+            <i class="log-out-icon" data-lucide="log-out" aria-hidden="true"></i>
+            <div class="subttulo">Cerrar sesión</div>
+        </div>
+    </div>
+</aside>
+{% endmacro %}
+
+{% macro navbar(shell) %}
+<header class="barra-superior">
+    {% if shell.headerMode == "admin" %}
+    <div class="subttulo">{{ shell.breadcrumb }}</div>
+    <div class="etiqueta6">
+        <div class="etiqueta5">{{ shell.roleLabel }}</div>
+    </div>
+    {% else %}
+    <div class="descripcin5">{{ shell.breadcrumb }}</div>
+    {% if shell.headerMode == "teacher-action" %}
+    <div class="maestro-con-verificacion">
+        <div class="etiqueta6">
+            <div class="etiqueta5">{{ shell.roleLabel }}
+                {% if shell.roleIcon %}
+                <i class="{{ shell.roleIcon }}" data-lucide="{{ shell.roleIconName }}" aria-hidden="true"></i>
+                {% endif %}
+            </div>
+        </div>
+        {% if shell.actionHref %}
+        <a class="icono-maestro {{ shell.actionClass }}" href="{{ shell.actionHref }}" aria-label="{{ shell.actionLabel }}">
+            <i class="{{ shell.actionIcon }}" data-lucide="{{ shell.actionIconName }}" aria-hidden="true"></i>
+        </a>
+        {% else %}
+        <span class="icono-maestro" role="link" tabindex="0" aria-label="{{ shell.actionLabel }}">
+            <i class="{{ shell.actionIcon }}" data-lucide="{{ shell.actionIconName }}" aria-hidden="true"></i>
+        </span>
+        {% endif %}
+    </div>
+    {% else %}
+    <div class="etiqueta6">
+        <div class="etiqueta5">{{ shell.roleLabel }}</div>
+    </div>
+    {% endif %}
+    {% endif %}
+</header>
+{% endmacro %}

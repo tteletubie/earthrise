@@ -12,8 +12,123 @@ const allowedTemplates = new Set([
   'home/home.njk',
   'admin/home/home.njk',
   'admin/books_admin/books_admin.html',
-  'book_detail/book_detail.njk'
+  'book_detail/book_detail.njk',
+  'admin/activity_form/activity_form.html',
+  'projection/projection.html',
+  'reading_session/reading_session.html',
+  'activity_students/activity_students.html',
+  'pages/home.njk'
 ]);
+
+const templateShells = {
+  'home/home.njk': {
+    rootClass: 'biblioteca-del-maestro',
+    activeNav: 'library',
+    showBooksLink: false,
+    profileType: 'teacher',
+    headerMode: 'teacher-action',
+    breadcrumb: 'Biblioteca escolar / Espacio del maestro',
+    roleLabel: 'Maestro',
+    roleIcon: 'graduation-cap',
+    roleIconName: 'graduation-cap',
+    actionLabel: 'Abrir administración de libros',
+    actionIcon: 'log-out-icon',
+    actionIconName: 'user-round-shield'
+  },
+  'admin/home/home.njk': {
+    rootClass: 'biblioteca-del-maestro',
+    activeNav: 'library',
+    showBooksLink: true,
+    profileType: 'teacher',
+    headerMode: 'teacher-action',
+    breadcrumb: 'Biblioteca escolar / Espacio del maestro',
+    roleLabel: 'Administrador',
+    roleIcon: 'admin-shield-icon',
+    roleIconName: 'user-round-shield',
+    actionHref: '#home',
+    actionClass: 'cap-home',
+    actionLabel: 'Volver al espacio del maestro',
+    actionIcon: 'graduation-cap',
+    actionIconName: 'graduation-cap'
+  },
+  'admin/books_admin/books_admin.html': {
+    rootClass: 'administracin-de-libros',
+    activeNav: 'books',
+    showBooksLink: true,
+    profileType: 'admin',
+    profileRole: 'Administrador',
+    headerMode: 'admin',
+    breadcrumb: 'Espacio de administración',
+    roleLabel: 'Administrador'
+  },
+  'book_detail/book_detail.njk': {
+    rootClass: 'detalle-del-libro',
+    activeNav: 'library',
+    showBooksLink: false,
+    profileType: 'teacher',
+    fallbackInitials: 'MG',
+    fallbackName: 'María García',
+    fallbackRole: 'Maestro · 2.º A',
+    headerMode: 'plain',
+    breadcrumb: 'Biblioteca escolar / Espacio del maestro',
+    roleLabel: 'Maestro'
+  },
+  'admin/activity_form/activity_form.html': {
+    rootClass: 'formulario-de-libro-y-activida',
+    activeNav: 'books',
+    showBooksLink: true,
+    profileType: 'admin',
+    profileRole: 'Administrador',
+    headerMode: 'admin',
+    breadcrumb: 'Espacio de administración',
+    roleLabel: 'Administrador'
+  },
+  'projection/projection.html': {
+    rootClass: 'lectura-en-proyeccin',
+    activeNav: 'library',
+    showBooksLink: false,
+    profileType: 'teacher',
+    fallbackInitials: 'MG',
+    fallbackName: 'María García',
+    fallbackRole: 'Maestro · 2.º A',
+    headerMode: 'plain',
+    breadcrumb: 'Biblioteca escolar / Espacio del maestro',
+    roleLabel: 'Maestro'
+  },
+  'reading_session/reading_session.html': {
+    rootClass: 'actividad-de-comprensin',
+    activeNav: 'library',
+    showBooksLink: false,
+    profileType: 'teacher',
+    fallbackInitials: 'MG',
+    fallbackName: 'María García',
+    fallbackRole: 'Maestro · 2.º A',
+    headerMode: 'plain',
+    breadcrumb: 'Biblioteca escolar / Espacio del maestro',
+    roleLabel: 'Maestro'
+  },
+  'activity_students/activity_students.html': {
+    rootClass: 'actividad-en-proyeccin',
+    activeNav: 'library',
+    showBooksLink: false,
+    profileType: 'teacher',
+    fallbackInitials: 'MG',
+    fallbackName: 'María García',
+    fallbackRole: 'Maestro · 2.º A',
+    headerMode: 'plain',
+    breadcrumb: 'Biblioteca escolar / Espacio del maestro',
+    roleLabel: 'Maestro'
+  },
+  'pages/home.njk': {
+    rootClass: 'biblioteca-del-maestro',
+    activeNav: 'library',
+    showBooksLink: false,
+    profileType: 'teacher',
+    headerMode: 'plain',
+    breadcrumb: 'Biblioteca escolar / Espacio del maestro',
+    roleLabel: 'Maestro'
+  }
+};
 
 const nunjucksEnvironment = nunjucks.configure(viewsRoot, { autoescape: true });
 
@@ -37,7 +152,10 @@ ipcMain.handle('templates:render', async (event, templateName) => {
     }
 
     const activeUser = UserModel.getActiveTeacher();
-    const html = nunjucks.render(templateName, { usuario: activeUser || null });
+    const html = nunjucks.render(templateName, {
+      usuario: activeUser || null,
+      shell: templateShells[templateName]
+    });
     return { success: true, html };
   } catch (error) {
     return { success: false, error: error.message || 'The template could not be rendered.' };

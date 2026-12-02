@@ -3,6 +3,7 @@
   const routes = {
     '#home': {
       template: 'home/home.njk',
+      stylesheet: 'views/home/styles.css',
       loadSharedFonts: true
     },
     '#admin': {
@@ -13,6 +14,30 @@
     '#books-admin': {
       template: 'admin/books_admin/books_admin.html',
       stylesheet: 'views/admin/books_admin/styles.css',
+      loadSharedFonts: true
+    },
+    '#activity-form': {
+      template: 'admin/activity_form/activity_form.html',
+      stylesheet: 'views/admin/activity_form/styles.css',
+      controller: 'activityForm',
+      loadSharedFonts: true
+    },
+    '#projection': {
+      template: 'projection/projection.html',
+      stylesheet: 'views/projection/styles.css',
+      controller: 'projection',
+      loadSharedFonts: true
+    },
+    '#reading-session': {
+      template: 'reading_session/reading_session.html',
+      stylesheet: 'views/reading_session/styles.css',
+      controller: 'readingSession',
+      loadSharedFonts: true
+    },
+    '#activity-students': {
+      template: 'activity_students/activity_students.html',
+      stylesheet: 'views/activity_students/styles.css',
+      controller: 'activityStudents',
       loadSharedFonts: true
     },
     '#book': {
@@ -101,6 +126,18 @@
       }
       if (route.controller === 'bookDetail') {
         window.BookDetailController?.initialize(app, navigate);
+      }
+      if (route.controller === 'activityForm') {
+        window.ActivityFormController?.initialize(app, navigate);
+      }
+      if (route.controller === 'projection') {
+        window.ProjectionController?.initialize(app, navigate);
+      }
+      if (route.controller === 'readingSession') {
+        window.ReadingSessionController?.initialize(app, navigate);
+      }
+      if (route.controller === 'activityStudents') {
+        window.ActivityStudentsController?.initialize(app, navigate);
       }
     } catch (error) {
       showError(error && error.message ? error.message : 'The view could not be rendered.');

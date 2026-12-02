@@ -1,16 +1,6 @@
-<!DOCTYPE html>
-<html>
+{% extends "layouts/app.njk" %}
 
-<head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="initial-scale=1, width=device-width">
-
-    <link rel="stylesheet" href="./styles.css" />
-
-</head>
-
-<body>
-
+{% block content %}
     <div class="actividad-en-proyeccin">
         <div class="barra-de-proyeccin">
             <div class="libro-y-modo-de-proyeccin">
@@ -84,15 +74,4 @@
             </div>
         </div>
     </div>
-
-
-
-
-    <script src="../../node_modules/lucide/dist/umd/lucide.min.js"></script>
-    <script src="../fontLoader.js"></script>
-    <script>window.loadFonts('activity_students/fonts/');</script>
-    <script src="../../controllers/activityStudentsController.js"></script>
-
-</body>
-
-</html>
+{% endblock %}

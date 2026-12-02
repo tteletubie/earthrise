@@ -1,0 +1,388 @@
+html,
+body {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+}
+
+#app {
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+
+#app > .app-layout {
+    width: 100%;
+    height: 100vh;
+    min-height: 0;
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    overflow: hidden;
+    background-color: #f6f4ed;
+    color: #285344;
+    font-family: "Source Sans 3", sans-serif;
+}
+
+#app > .app-layout,
+#app > .app-layout * {
+    box-sizing: border-box;
+}
+
+#app > .app-layout > .navegacin-lateral {
+    align-self: stretch;
+    flex: 0 0 224px;
+    width: 224px;
+    height: 100%;
+    position: relative;
+    background-color: #fffefa;
+    border-right: 1px solid #dddcd1;
+    box-sizing: border-box;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding: 27px 20px 24px;
+    font-size: 15px;
+    color: #285344;
+}
+
+#app > .app-layout > .navegacin-lateral .accesos {
+    align-self: stretch;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 38px;
+}
+
+#app > .app-layout > .navegacin-lateral .identidad-escolar {
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    flex-shrink: 0;
+}
+
+#app > .app-layout > .navegacin-lateral .smbolo {
+    width: 39px;
+    height: 42px;
+    border-radius: 6px;
+    background-color: #e6ede3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+#app > .app-layout > .navegacin-lateral .smbolo .book-open-icon {
+    width: 25px;
+    height: 25px;
+}
+
+#app > .app-layout > .navegacin-lateral .nombre {
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1px;
+}
+
+#app > .app-layout > .navegacin-lateral .nombre .subttulo {
+    font-size: 20px;
+    line-height: 135%;
+    font-weight: 600;
+    color: #285344;
+}
+
+#app > .app-layout > .navegacin-lateral .nombre .descripcin {
+    font-size: 12px;
+    line-height: 135%;
+    color: #728078;
+}
+
+#app > .app-layout > .navegacin-lateral .men {
+    align-self: stretch;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    flex-shrink: 0;
+    font-size: 12px;
+    color: #728078;
+}
+
+#app > .app-layout > .navegacin-lateral .men > .etiqueta {
+    align-self: stretch;
+    font-size: 12px;
+    line-height: 135%;
+    font-weight: 600;
+    color: #728078;
+}
+
+#app > .app-layout > .navegacin-lateral .men > .opcin-de-navegacin,
+#app > .app-layout > .navegacin-lateral .men > .opcin-de-navegacin-admin,
+#app > .app-layout > .navegacin-lateral .men > .opcin-de-navegacin2 {
+    align-self: stretch;
+    min-height: 46px;
+    box-sizing: border-box;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    padding: 0 11px;
+    gap: 10px;
+    font-size: 15px;
+    color: #263d34;
+    text-decoration: none;
+}
+
+#app > .app-layout > .navegacin-lateral .men > .opcin-de-navegacin[aria-current="page"],
+#app > .app-layout > .navegacin-lateral .men > .opcin-de-navegacin2 {
+    background-color: #e6ede3;
+}
+
+#app > .app-layout > .navegacin-lateral .men .library-icon {
+    width: 20px;
+    height: 20px;
+    flex: 0 0 20px;
+}
+
+#app > .app-layout > .navegacin-lateral .men .etiqueta2 {
+    flex: 1;
+    font-size: 15px;
+    line-height: 135%;
+    font-weight: 600;
+    color: #263d34;
+}
+
+#app > .app-layout > .navegacin-lateral .sesin {
+    align-self: stretch;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    font-size: 14px;
+    color: #263d34;
+}
+
+#app > .app-layout > .navegacin-lateral .informacin-de-la-escuela {
+    align-self: stretch;
+    border-radius: 6px;
+    background-color: #f6f4ed;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 14px;
+    gap: 6px;
+}
+
+#app > .app-layout > .navegacin-lateral .informacin-de-la-escuela > .school-icon {
+    width: 22px;
+    height: 22px;
+}
+
+#app > .app-layout > .navegacin-lateral .informacin-de-la-escuela > .etiqueta {
+    font-size: 14px;
+    line-height: 135%;
+    color: #263d34;
+}
+
+#app > .app-layout > .navegacin-lateral .informacin-de-la-escuela > .descripcin2 {
+    align-self: stretch;
+    font-size: 12px;
+    line-height: 135%;
+    color: #728078;
+}
+
+#app > .app-layout > .navegacin-lateral .usuario {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+}
+
+#app > .app-layout > .navegacin-lateral .iniciales {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background-color: #eeeadb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 36px;
+}
+
+#app > .app-layout > .navegacin-lateral .cuenta {
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1px;
+    font-size: 14px;
+}
+
+#app > .app-layout > .navegacin-lateral .cuenta .etiqueta5 {
+    font-size: 13px;
+    line-height: 135%;
+    font-weight: 600;
+    color: #263d34;
+}
+
+#app > .app-layout > .navegacin-lateral .cuenta .descripcin {
+    font-size: 12px;
+    line-height: 135%;
+    color: #728078;
+}
+
+#app > .app-layout > .navegacin-lateral .usuario .iniciales .subttulo {
+    font-size: 13px;
+    line-height: 135%;
+    font-weight: 600;
+    color: #285344;
+}
+
+#app > .app-layout > .navegacin-lateral .cerrar-sesin .subttulo {
+    font-size: 14px;
+    line-height: 135%;
+    font-weight: 400;
+    color: #728078;
+}
+
+#app > .app-layout > .navegacin-lateral .cerrar-sesin {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #728078;
+}
+
+#app > .app-layout > .navegacin-lateral .cerrar-sesin .log-out-icon {
+    width: 17px;
+    height: 17px;
+}
+
+#app > .app-layout > main.rea-de-trabajo {
+    align-self: stretch;
+    flex: 1 1 0;
+    width: 0;
+    min-width: 0;
+    height: 100%;
+    min-height: 0;
+    overflow: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    font-size: 15px;
+    color: #728078;
+}
+
+#app > .app-layout > main.rea-de-trabajo > .barra-superior {
+    align-self: stretch;
+    min-height: 74px;
+    height: auto;
+    box-sizing: border-box;
+    border-bottom: 1px solid #dddcd1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    flex-shrink: 0;
+    overflow: visible;
+    padding: 12px 36px;
+    gap: 20px;
+    font-size: 15px;
+    color: #728078;
+}
+
+#app > .app-layout > main.rea-de-trabajo > .barra-superior > .subttulo,
+#app > .app-layout > main.rea-de-trabajo > .barra-superior > .descripcin5 {
+    font-size: 15px;
+    line-height: 135%;
+    color: #728078;
+}
+
+#app > .app-layout > main.rea-de-trabajo > .barra-superior .maestro-con-verificacion {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#app > .app-layout > main.rea-de-trabajo > .barra-superior .etiqueta6 {
+    border-radius: 5px;
+    background-color: #eeeadb;
+    display: flex;
+    align-items: center;
+    padding: 4px 10px;
+    font-size: 13px;
+    color: #285344;
+}
+
+#app > .app-layout > main.rea-de-trabajo > .barra-superior .etiqueta5 {
+    line-height: 135%;
+    font-weight: 600;
+}
+
+#app > .app-layout > main.rea-de-trabajo > .barra-superior .graduation-cap,
+#app > .app-layout > main.rea-de-trabajo > .barra-superior .admin-shield-icon {
+    display: inline-flex;
+    width: 14px;
+    height: 14px;
+    margin-left: 4px;
+    vertical-align: -2px;
+}
+
+#app > .app-layout > main.rea-de-trabajo > .barra-superior .icono-maestro {
+    width: 27px;
+    height: 27px;
+    border-radius: 50%;
+    background-color: #eeeadb;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    color: inherit;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+#app > .app-layout > main.rea-de-trabajo > .barra-superior .icono-maestro svg {
+    width: 14px;
+    height: 14px;
+}
+
+@media (max-width: 640px) {
+    #app > .app-layout > .navegacin-lateral {
+        flex-basis: 76px;
+        width: 76px;
+        padding: 16px 8px;
+    }
+
+    #app > .app-layout > .navegacin-lateral .identidad-escolar {
+        justify-content: center;
+    }
+
+    #app > .app-layout > .navegacin-lateral .nombre,
+    #app > .app-layout > .navegacin-lateral .men > .etiqueta,
+    #app > .app-layout > .navegacin-lateral .men .etiqueta2,
+    #app > .app-layout > .navegacin-lateral .informacin-de-la-escuela,
+    #app > .app-layout > .navegacin-lateral .usuario .cuenta,
+    #app > .app-layout > .navegacin-lateral .cerrar-sesin .subttulo {
+        display: none;
+    }
+
+    #app > .app-layout > .navegacin-lateral .men > .opcin-de-navegacin,
+    #app > .app-layout > .navegacin-lateral .men > .opcin-de-navegacin-admin,
+    #app > .app-layout > .navegacin-lateral .men > .opcin-de-navegacin2 {
+        justify-content: center;
+        padding: 0;
+    }
+
+    #app > .app-layout > .navegacin-lateral .usuario,
+    #app > .app-layout > .navegacin-lateral .cerrar-sesin {
+        align-self: center;
+    }
+
+    #app > .app-layout > main.rea-de-trabajo > .barra-superior {
+        padding: 10px 16px;
+    }
+}

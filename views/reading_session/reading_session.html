@@ -1,14 +1,6 @@
-<!DOCTYPE html>
-<html>
+{% extends "layouts/app.njk" %}
 
-<head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Entre páginas</title>
-    <link rel="stylesheet" href="styles.css" />
-</head>
-
-<body>
+{% block content %}
     <div class="actividad-de-comprensin">
         <div class="barra-de-actividad">
             <div class="contexto-de-actividad">
@@ -148,12 +140,4 @@
             <div class="descripcin5">Las respuestas de apoyo son orientativas.</div>
         </div>
     </div>
-
-
-    <script src="../../node_modules/lucide/dist/umd/lucide.min.js"></script>
-    <script src="../fontLoader.js"></script>
-    <script>window.loadFonts();</script>
-    <script src="../../controllers/readingSessionController.js"></script>
-</body>
-
-</html>
+{% endblock %}

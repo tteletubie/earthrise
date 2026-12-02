@@ -1,2 +1,9 @@
-{% block content %}
-{% endblock %}
+{% import "layouts/partials/app-shell.njk" as appShell %}
+
+<div class="app-layout">
+    {{ appShell.sidebar(shell, usuario) }}
+    <main class="rea-de-trabajo">
+        {{ appShell.navbar(shell) }}
+        {% block content %}{% endblock %}
+    </main>
+</div>
