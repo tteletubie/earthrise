@@ -5,6 +5,13 @@ CREATE TABLE IF NOT EXISTS categoria (
   nombre VARCHAR(60) NOT NULL UNIQUE
 );
 
+INSERT OR IGNORE INTO categoria (nombre) VALUES
+  ('Naturaleza'),
+  ('Ciencia'),
+  ('Convivencia'),
+  ('Imaginación'),
+  ('Lenguaje');
+
 CREATE TABLE IF NOT EXISTS grado (
   id_grado INTEGER PRIMARY KEY AUTOINCREMENT,
   nombre VARCHAR(20) NOT NULL UNIQUE
@@ -54,9 +61,13 @@ CREATE TABLE IF NOT EXISTS libro (
   id_categoria INTEGER,
   titulo VARCHAR(150) NOT NULL,
   autor VARCHAR(120),
+  ilustrador VARCHAR(120),
   descripcion TEXT,
   portada_url VARCHAR(255),
   archivo_url VARCHAR(255) NOT NULL,
+  paginas INTEGER,
+  minutos_lectura INTEGER,
+  estado VARCHAR(20) NOT NULL DEFAULT 'Borrador',
   id_usuario INTEGER NOT NULL,
   fecha_creacion DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
   fecha_eliminacion DATETIME,
@@ -80,6 +91,7 @@ CREATE TABLE IF NOT EXISTS actividad (
   id_libro INTEGER NOT NULL,
   titulo VARCHAR(150) NOT NULL,
   instrucciones TEXT NOT NULL,
+  minutos INTEGER NOT NULL DEFAULT 8,
   id_usuario_creador INTEGER NOT NULL,
   fecha_creacion DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
   fecha_eliminacion DATETIME,

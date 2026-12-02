@@ -4,16 +4,19 @@
     '#home': {
       template: 'home/home.njk',
       stylesheet: 'views/home/styles.css',
+      controller: 'home',
       loadSharedFonts: true
     },
     '#admin': {
       template: 'admin/home/home.njk',
-      stylesheet: 'views/admin/home/styles.css',
+      stylesheet: 'views/home/styles.css',
+      controller: 'home',
       loadSharedFonts: true
     },
     '#books-admin': {
       template: 'admin/books_admin/books_admin.html',
       stylesheet: 'views/admin/books_admin/styles.css',
+      controller: 'booksAdmin',
       loadSharedFonts: true
     },
     '#activity-form': {
@@ -100,7 +103,8 @@
       hash = '#home';
     }
 
-    const route = routes[hash];
+    const [routeKey, query = ''] = hash.split('?');
+    const route = routes[routeKey];
     if (!route) {
       showError('Ruta no encontrada.');
       return;
@@ -112,7 +116,8 @@
         await window.loadFonts();
       }
 
-      const result = await window.api.templates.render(route.template);
+      const bookId = new URLSearchParams(query).get('bookId');
+      const result = await window.api.templates.render(route.template, bookId);
       if (!result || result.success !== true) {
         showError(result && result.error ? result.error : 'The view could not be rendered.');
         return;
@@ -121,23 +126,26 @@
       if (window.lucide) {
         window.lucide.createIcons();
       }
-      if (route.template === 'home/home.njk') {
+      if (route.controller === 'home') {
         window.HomeController?.initialize(app, navigate);
       }
       if (route.controller === 'bookDetail') {
-        window.BookDetailController?.initialize(app, navigate);
+        window.BookDetailController?.initialize(app, navigate, new URLSearchParams(query));
       }
       if (route.controller === 'activityForm') {
-        window.ActivityFormController?.initialize(app, navigate);
+        window.ActivityFormController?.initialize(app, navigate, new URLSearchParams(query));
+      }
+      if (route.controller === 'booksAdmin') {
+        window.BooksAdminController?.initialize(app, navigate, new URLSearchParams(query));
       }
       if (route.controller === 'projection') {
-        window.ProjectionController?.initialize(app, navigate);
+        window.ProjectionController?.initialize(app, navigate, new URLSearchParams(query));
       }
       if (route.controller === 'readingSession') {
-        window.ReadingSessionController?.initialize(app, navigate);
+        window.ReadingSessionController?.initialize(app, navigate, new URLSearchParams(query));
       }
       if (route.controller === 'activityStudents') {
-        window.ActivityStudentsController?.initialize(app, navigate);
+        window.ActivityStudentsController?.initialize(app, navigate, new URLSearchParams(query));
       }
     } catch (error) {
       showError(error && error.message ? error.message : 'The view could not be rendered.');

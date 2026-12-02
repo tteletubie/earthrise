@@ -11,39 +11,38 @@
                     <div class="portada-y-coleccin">
                         <div class="portada-del-libro">
                             <div class="datos-de-portada">
-                                <b class="ttulo">La semilla de Luna</b>
-                                <div class="descripcin6">Elena Ríos</div>
+                                <b class="ttulo">{{ libro.titulo }}</b>
+                                <div class="descripcin6">{{ libro.autor }}</div>
                             </div>
-                            <img class="ilustracin-del-cuento" alt="" src="views/book_detail/images/tale.jpg">
-
+                            {% if libro.portada_url %}
+                            <img class="ilustracin-del-cuento" alt="Portada de {{ libro.titulo }}" src="{{ libro.portada_url }}">
+                            {% endif %}
                         </div>
-                        <div class="descripcin7">COLECCIÓN · PEQUEÑAS GRANDES HISTORIAS</div>
+                            <div class="descripcin7">{{ libro.categoria or 'Biblioteca escolar' }}</div>
                     </div>
                     <div class="informacin-y-acciones">
                         <div class="ttulo-y-autora">
                             <div class="clasificacin">
                                 <div class="etiqueta9">
-                                    <div class="etiqueta5">2.º grado</div>
+                                    <div class="etiqueta5">{{ libro.grado or 'Sin grado' }}</div>
                                 </div>
                                 <div class="etiqueta11">
-                                    <div class="etiqueta5">Naturaleza</div>
+                                    <div class="etiqueta5">{{ libro.categoria or 'Sin categoría' }}</div>
                                 </div>
                                 <div class="etiqueta13">
-                                    <div class="etiqueta5">Cuento ilustrado</div>
+                                    <div class="etiqueta5">{{ libro.paginas or 'PDF' }}{% if libro.paginas %} páginas{% endif %}</div>
                                 </div>
                             </div>
-                            <div class="ttulo2">La semilla de Luna</div>
-                            <div class="descripcin8">Texto de Elena Ríos · Ilustraciones de Mateo Sol</div>
+                            <div class="ttulo2">{{ libro.titulo }}</div>
+                            <div class="descripcin8">Texto de {{ libro.autor }}{% if libro.ilustrador %} · Ilustraciones de {{ libro.ilustrador }}{% endif %}</div>
                         </div>
-                        <div class="descripcin9">Luna encuentra una pequeña semilla en el patio de su escuela. Con
-                            paciencia, agua y la ayuda de sus amigos, descubre que cuidar algo juntos puede transformar
-                            todo un lugar.</div>
+                        <div class="descripcin9">{{ libro.descripcion or 'Abre el libro para descubrir su historia.' }}</div>
                         <div class="datos-de-la-sesin">
                             <div class="dato-de-lectura">
                                 <i class="school-icon" data-lucide="book-open" aria-hidden="true"></i>
 
                                 <div class="dato">
-                                    <div class="etiqueta5">8 páginas</div>
+                                    <div class="etiqueta5">{{ libro.paginas or 'PDF' }}{% if libro.paginas %} páginas{% endif %}</div>
                                     <div class="descripcin10">Lectura ilustrada</div>
                                 </div>
                             </div>
@@ -51,7 +50,7 @@
                                 <i class="school-icon" data-lucide="clock-3" aria-hidden="true"></i>
 
                                 <div class="dato">
-                                    <div class="etiqueta5">10 minutos</div>
+                                    <div class="etiqueta5">{{ libro.minutos_lectura or '—' }}{% if libro.minutos_lectura %} minutos{% endif %}</div>
                                     <div class="descripcin10">Tiempo de lectura</div>
                                 </div>
                             </div>
@@ -59,13 +58,13 @@
                                 <i class="school-icon" data-lucide="messages-square" aria-hidden="true"></i>
 
                                 <div class="dato">
-                                    <div class="etiqueta5">3 preguntas</div>
-                                    <div class="descripcin10">Actividad · 8 min</div>
+                                    <div class="etiqueta5">{{ libro.activity.preguntas | length if libro.activity else 0 }} preguntas</div>
+                                    <div class="descripcin10">{% if libro.activity %}Actividad · {{ libro.activity.minutos }} min{% else %}Sin actividad asociada{% endif %}</div>
                                 </div>
                             </div>
                         </div>
                         <div class="acciones-de-lectura">
-                            <div class="botn">
+                            <div class="botn" id="bookRead" role="link" tabindex="0">
                                 <i class="log-out-icon" data-lucide="book-open" aria-hidden="true"></i>
 
                                 <div class="etiqueta5">Leer</div>
@@ -85,6 +84,7 @@
                     </div>
                 </div>
                 <div class="preparacin-de-la-sesin">
+                    {% if libro.activity %}
                     <div class="actividad-asociada">
                         <div class="encabezado-de-actividad">
                             <div class="etiqueta5">DESPUÉS DE LA LECTURA</div>
@@ -92,14 +92,20 @@
                                 <div class="etiqueta5">En grupo</div>
                             </div>
                         </div>
-                        <div class="subttulo2">Una semilla, muchas manos</div>
-                        <div class="descripcin14">3 preguntas para recuperar la historia, explicar lo aprendido y
-                            relacionarlo con nuestro salón.</div>
+                        <div class="subttulo2">{{ libro.activity.titulo }}</div>
+                        <div class="descripcin14">{{ libro.activity.instrucciones }}</div>
                         <div class="botn3" id="activitySession">
                             <i class="log-out-icon" data-lucide="arrow-right" aria-hidden="true"></i>
 
                             <div class="etiqueta5">Ver actividad</div>
                         </div>
+                    </div>
+                        {% else %}
+                        <div class="actividad-asociada">
+                            <div class="subttulo2">Sin actividad asociada</div>
+                            <div class="descripcin14">Este libro todavía no tiene una actividad.</div>
+                        </div>
+                        {% endif %}
                     </div>
                     <div class="orientacin-para-el-maestro">
                         <div class="preparacin">
@@ -107,9 +113,8 @@
 
                             <div class="etiqueta2">Antes de abrir el cuento</div>
                         </div>
-                        <div class="descripcin15">Muestra la portada y pregunta: «¿Qué necesita una semilla para
-                            crecer?». Invita al grupo a observar cómo cambia el patio a lo largo de la historia.</div>
-                        <div class="etiqueta24">Valores: paciencia, cuidado y colaboración.</div>
+                        <div class="descripcin15">{{ libro.descripcion or 'Lee el libro con el grupo y conversen sobre la historia.' }}</div>
+                        <div class="etiqueta24">{% if libro.activity %}{{ libro.activity.preguntas | length }} preguntas · {{ libro.activity.minutos }} min{% else %}Sin actividad asociada{% endif %}</div>
                     </div>
                 </div>
                 <div class="descripcin16">Material de lectura para uso en el aula · Primaria Los Encinos</div>

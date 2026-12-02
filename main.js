@@ -3,7 +3,9 @@ const path = require('node:path');
 const fs = require('node:fs');
 const nunjucks = require('nunjucks');
 const registerUserController = require('./controllers/userController');
+const registerCatalogController = require('./controllers/catalogController');
 const UserModel = require('./models/userModel');
+const CatalogModel = require('./models/catalogModel');
 
 Menu.setApplicationMenu(null);
 
@@ -142,7 +144,7 @@ function verifyTemplates() {
   }
 }
 
-ipcMain.handle('templates:render', async (event, templateName) => {
+ipcMain.handle('templates:render', async (event, templateName, bookId) => {
   try {
     if (typeof templateName !== 'string') {
       throw new Error('The template name must be a string.');
@@ -152,9 +154,23 @@ ipcMain.handle('templates:render', async (event, templateName) => {
     }
 
     const activeUser = UserModel.getActiveTeacher();
-    const html = nunjucks.render(templateName, {
+    const context = {
       usuario: activeUser || null,
       shell: templateShells[templateName]
+    };
+    if (templateName === 'home/home.njk' || templateName === 'admin/home/home.njk') {
+      context.libros = CatalogModel.getBooks().filter((book) => book.estado === 'Publicado');
+      context.opcionesCatalogo = CatalogModel.getCatalogOptions();
+    } else if ([
+      'book_detail/book_detail.njk',
+      'projection/projection.html',
+      'reading_session/reading_session.html',
+      'activity_students/activity_students.html'
+    ].includes(templateName)) {
+      context.libro = CatalogModel.getBook(bookId);
+    }
+    const html = nunjucks.render(templateName, {
+      ...context
     });
     return { success: true, html };
   } catch (error) {
@@ -184,6 +200,7 @@ const createWindow = () => {
 app.whenReady().then(() => {
   verifyTemplates();
   registerUserController();
+  registerCatalogController();
   createWindow();
 
   app.on('activate', () => {

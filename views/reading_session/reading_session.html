@@ -5,7 +5,7 @@
         <div class="barra-de-actividad">
             <div class="contexto-de-actividad">
                 <i class="messages-square-icon" data-lucide="messages-square" aria-hidden="true"></i>
-                <div class="etiqueta">Actividad de comprensión</div>
+                <div class="etiqueta">Actividad de comprensión · {{ libro.titulo }}</div>
 
                 <div class="subttulo">Después de la lectura</div>
                 <div class="etiqueta">
@@ -18,115 +18,81 @@
 
                     <div class="subttulo">Volver al libro</div>
                 </div>
+                {% if libro.activity %}
                 <div class="botn2" id="projectActivity" role="link" tabindex="0"
                     aria-label="Proyectar actividad">
                     <i class="arrow-left-icon" data-lucide="projector" aria-hidden="true"></i>
 
                     <div class="subttulo">Proyectar actividad</div>
                 </div>
+                {% endif %}
             </div>
         </div>
+        {% if libro.activity %}
         <div class="actividad-y-gua-docente">
             <div class="preguntas-para-el-grupo">
                 <div class="introduccin-a-la-actividad">
-                    <div class="etiqueta5">LA SEMILLA DE LUNA · PARA CONVERSAR EN GRUPO</div>
-                    <div class="ttulo">Una semilla, muchas manos</div>
-                    <div class="descripcin">Escuchen cada pregunta, compartan sus ideas y construyan una respuesta
-                        juntos.</div>
+                    <div class="etiqueta5">{{ libro.titulo }} · PARA CONVERSAR EN GRUPO</div>
+                    <div class="ttulo">{{ libro.activity.titulo }}</div>
+                    <div class="descripcin">{{ libro.activity.instrucciones }}</div>
                 </div>
-                <div class="pregunta-de-comprensin">
+                {% for pregunta in libro.activity.preguntas %}
+                <article class="pregunta-de-comprensin" data-reading-question="{{ loop.index0 }}">
                     <div class="nmero-de-pregunta">
-                        <div class="subttulo">1</div>
+                        <div class="subttulo">{{ loop.index }}</div>
                     </div>
                     <div class="contenido-de-pregunta">
-                        <div class="etiqueta5">RECORDAR</div>
-                        <div class="subttulo3">¿Qué necesitaba la semilla para crecer?</div>
-                        <div class="respuesta-mostrada">
+                        <div class="etiqueta5">{{ pregunta.tipo | upper }}</div>
+                        <div class="subttulo3">{{ pregunta.enunciado }}</div>
+                        {% if pregunta.respuesta %}
+                        <div class="respuesta-mostrada" data-reading-answer hidden>
                             <div class="etiqueta5">UNA RESPUESTA POSIBLE</div>
-                            <div class="subttulo4">Agua, luz, tiempo y cuidados.</div>
+                            <div class="subttulo4">{{ pregunta.respuesta }}</div>
                         </div>
+                        <button class="botn3" type="button" data-reading-toggle="{{ loop.index0 }}" aria-expanded="false">Mostrar respuesta</button>
+                        {% endif %}
                     </div>
-                </div>
-                <div class="pregunta-de-comprensin">
-                    <div class="nmero-de-pregunta">
-                        <div class="subttulo">2</div>
-                    </div>
-                    <div class="contenido-de-pregunta">
-                        <div class="etiqueta5">COMPRENDER</div>
-                        <div class="subttulo3">¿Por qué Luna y sus amigos se turnaron para cuidar la planta?</div>
-                    </div>
-                </div>
-                <div class="pregunta-de-comprensin">
-                    <div class="nmero-de-pregunta">
-                        <div class="subttulo">3</div>
-                    </div>
-                    <div class="contenido-de-pregunta">
-                        <div class="etiqueta5">CONECTAR CON NUESTRA ESCUELA</div>
-                        <div class="subttulo3">¿Qué podríamos cuidar juntos en nuestra escuela?</div>
-                    </div>
-                </div>
+                </article>
+                {% endfor %}
                 <div class="cierre-de-la-conversacin">
                     <i class="sprout-icon" data-lucide="sprout" aria-hidden="true"></i>
-
-                    <div class="descripcin2">Todas las ideas cuentan. Recuerden explicar el porqué de su respuesta.
-                    </div>
+                    <div class="descripcin2">Todas las ideas cuentan. Recuerden explicar el porqué de su respuesta.</div>
                 </div>
             </div>
             <div class="controles-del-maestro">
                 <div class="respuestas-de-apoyo">
                     <div class="encabezado-docente">
                         <i class="sliders-horizontal-icon" data-lucide="sliders-horizontal" aria-hidden="true"></i>
-
                         <div class="subttulo9">Guía del maestro</div>
                     </div>
-                    <div class="descripcin3">Muestra cada respuesta después de escuchar al grupo. Las preguntas 2 y 3
-                        siguen sin respuesta visible.</div>
-                    <div class="control-de-respuesta">
-                        <div class="estado-de-respuesta">
-                            <div class="subttulo">Pregunta 1 · Recordar</div>
-                            <i class="arrow-left-icon" data-lucide="eye" aria-hidden="true"></i>
-
-                        </div>
-                        <div class="botn3">
-                            <i class="arrow-left-icon" data-lucide="eye-off" aria-hidden="true"></i>
-
-                            <div class="subttulo">Ocultar respuesta</div>
-                        </div>
-                    </div>
+                    <div class="descripcin3">Actividad de {{ libro.activity.minutos }} minutos · {{ libro.activity.preguntas | length }} preguntas.</div>
+                    {% for pregunta in libro.activity.preguntas %}
                     <div class="control-de-respuesta">
                         <div class="estado-de-respuesta2">
-                            <div class="subttulo">Pregunta 2 · Comprender</div>
+                            <div class="subttulo">Pregunta {{ loop.index }} · {{ pregunta.tipo | upper }}</div>
                         </div>
-                        <div class="botn3">
-                            <i class="arrow-left-icon" data-lucide="eye" aria-hidden="true"></i>
-
-                            <div class="subttulo">Mostrar respuesta</div>
-                        </div>
+                        {% if pregunta.respuesta %}
+                        <button class="botn3" type="button" data-reading-toggle="{{ loop.index0 }}" aria-expanded="false">Mostrar respuesta</button>
+                        {% else %}
+                        <div class="descripcin3">Sin respuesta orientativa.</div>
+                        {% endif %}
                     </div>
-                    <div class="control-de-respuesta">
-                        <div class="estado-de-respuesta2">
-                            <div class="subttulo">Pregunta 3 · Conectar</div>
-                        </div>
-                        <div class="botn3">
-                            <i class="arrow-left-icon" data-lucide="eye" aria-hidden="true"></i>
-
-                            <div class="subttulo">Mostrar respuesta</div>
-                        </div>
-                    </div>
-                    <div class="botn6">
-                        <div class="subttulo">Ocultar todas las respuestas</div>
-                    </div>
+                    {% endfor %}
                 </div>
                 <div class="consejo-para-conversar">
                     <div class="tiempo-de-actividad">
                         <i class="clock-3-icon" data-lucide="clock-3" aria-hidden="true"></i>
 
-                        <div class="subttulo9">8 minutos · 2.º grado</div>
+                        <div class="subttulo9">{{ libro.activity.minutos }} minutos · {{ libro.grado or 'Sin grado' }}</div>
                     </div>
                     <div class="etiqueta5">Dales tiempo para pensar</div>
-                    <div class="descripcin4">Invita a participar a distintas voces. En la última pregunta, acuerden una
-                        acción de cuidado para el salón.</div>
+                    <div class="descripcin4">{{ libro.activity.instrucciones }}</div>
                 </div>
+                {% else %}
+                <div class="actividad-y-gua-docente">
+                    <p>Este libro no tiene una actividad asociada.</p>
+                </div>
+                {% endif %}
                 <div class="botn7" id="finishActivity" role="link" tabindex="0"
                     aria-label="Finalizar actividad y volver al libro">
                     <i class="arrow-left-icon" data-lucide="arrow-left" aria-hidden="true"></i>

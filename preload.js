@@ -5,6 +5,14 @@ contextBridge.exposeInMainWorld('api', {
     create: (data) => ipcRenderer.invoke('usuario:create', data),
     getActive: () => ipcRenderer.invoke('usuario:getActive')
   },
+  catalog: {
+    getOptions: () => ipcRenderer.invoke('catalog:options'),
+    list: () => ipcRenderer.invoke('catalog:list'),
+    get: (id) => ipcRenderer.invoke('catalog:get', id),
+    save: (data) => ipcRenderer.invoke('catalog:save', data),
+    delete: (id) => ipcRenderer.invoke('catalog:delete', id),
+    selectAsset: (type) => ipcRenderer.invoke('catalog:select-asset', type)
+  },
   templates: {
     render: (templateName) => ipcRenderer.invoke('templates:render', templateName)
   }

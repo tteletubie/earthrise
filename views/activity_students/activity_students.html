@@ -5,73 +5,73 @@
         <div class="barra-de-proyeccin">
             <div class="libro-y-modo-de-proyeccin">
                 <i class="book-open-icon" data-lucide="book-open" aria-hidden="true"></i>
-
-                <div class="subttulo">La semilla de Luna</div>
-                <div class="etiqueta">
-                    <div class="subttulo">Modo proyección</div>
-                </div>
+                <div class="subttulo">{{ libro.titulo }}</div>
+                <div class="etiqueta"><div class="subttulo">Actividad proyectada</div></div>
             </div>
             <div class="opciones-de-proyeccin">
-                <div class="botn">
-                    <div class="subttulo">A−</div>
-                </div>
-                <div class="botn">
-                    <div class="subttulo">A+</div>
-                </div>
-                <div class="botn3">
+                <div class="botn3" id="exitActivity">
                     <i class="minimize-2-icon" data-lucide="minimize-2" aria-hidden="true"></i>
-
                     <div class="subttulo">Salir de proyección</div>
                 </div>
             </div>
         </div>
+        {% if libro.activity and libro.activity.preguntas | length %}
         <div class="pregunta-para-el-grupo">
             <div class="ttulo-de-la-actividad">
                 <div class="contexto-de-la">DESPUÉS DE LA LECTURA · PARA CONVERSAR EN GRUPO</div>
-                <div class="ttulo">Una semilla, muchas manos</div>
+                <div class="ttulo">{{ libro.activity.titulo }}</div>
             </div>
-            <div class="pregunta-1-recordar">
+            {% for pregunta in libro.activity.preguntas %}
+            <section class="pregunta-1-recordar" data-activity-question data-question-index="{{ loop.index0 }}"
+                {% if not loop.first %}hidden{% endif %}>
                 <div class="progreso-y-habilidad">
-                    <div class="contexto-de-la">PREGUNTA 1 DE 3 · RECORDAR</div>
+                    <div class="contexto-de-la">PREGUNTA {{ loop.index }} DE {{ libro.activity.preguntas | length }} · {{ pregunta.tipo | upper }}</div>
                 </div>
                 <div class="consigna-de-conversacin">
-                    <div class="pregunta-para-proyectar">¿Qué necesitaba la semilla<br>para crecer?</div>
-                    <div class="invitacin-a-participar">Piensen y compartan sus ideas.</div>
+                    <div class="pregunta-para-proyectar">{{ pregunta.enunciado }}</div>
+                    <div class="invitacin-a-participar">{{ libro.activity.instrucciones }}</div>
                 </div>
-                <div class="mostrar-respuesta-de-apoyo">
+                {% if pregunta.respuesta %}
+                <button class="mostrar-respuesta-de-apoyo" type="button" data-answer-toggle
+                    data-question-index="{{ loop.index0 }}" aria-expanded="false">
                     <i class="minimize-2-icon" data-lucide="eye" aria-hidden="true"></i>
-
-                    <div class="subttulo">Mostrar respuesta</div>
-                </div>
-                <div class="respuesta-de-apoyo-oculta-al">
+                    <span class="subttulo">Mostrar respuesta</span>
+                </button>
+                <div class="respuesta-de-apoyo-oculta-al" data-answer hidden>
                     <div class="contexto-de-la">UNA RESPUESTA POSIBLE</div>
-                    <div class="ttulo">Agua, luz, tiempo y cuidados.</div>
+                    <div class="ttulo">{{ pregunta.respuesta }}</div>
                 </div>
-            </div>
+                {% endif %}
+            </section>
+            {% endfor %}
         </div>
         <div class="navegacin-de-actividad">
-            <div class="volver-al-libro" id="detailView">
+            <div class="volver-al-libro" id="detailView" role="link" tabindex="0">
                 <i class="minimize-2-icon" data-lucide="arrow-left" aria-hidden="true"></i>
-
                 <div class="subttulo">Volver al libro</div>
             </div>
             <div class="progreso-de-la-actividad">
-                <div class="contexto-de-la">Pregunta 1 de 3</div>
+                <div class="contexto-de-la" id="activity-progress">Pregunta 1 de {{ libro.activity.preguntas | length }}</div>
                 <div class="indicador-de-preguntas">
-                    <div class="pregunta-1">
-                    </div>
-                    <div class="pregunta-2">
-                    </div>
-                    <div class="pregunta-2">
-                    </div>
+                    {% for pregunta in libro.activity.preguntas %}
+                    <div class="{% if loop.first %}pregunta-1{% else %}pregunta-2{% endif %}" data-progress-index="{{ loop.index0 }}"></div>
+                    {% endfor %}
                 </div>
                 <div class="recordatorio-para-el">Todas las ideas cuentan. Expliquen el porqué.</div>
             </div>
-            <div class="siguiente-pregunta" id="siguientePreguntaContainer">
+            <div class="siguiente-pregunta" id="previousQuestion" role="button" tabindex="0">
+                <i class="minimize-2-icon" data-lucide="arrow-left" aria-hidden="true"></i>
+                <div class="subttulo">Anterior</div>
+            </div>
+            <div class="siguiente-pregunta" id="siguientePreguntaContainer" role="button" tabindex="0">
                 <i class="minimize-2-icon" data-lucide="arrow-right" aria-hidden="true"></i>
-
                 <div class="subttulo">Siguiente pregunta</div>
             </div>
         </div>
+        {% else %}
+        <div class="pregunta-para-el-grupo">
+            <p>Este libro no tiene preguntas de actividad.</p>
+        </div>
+        {% endif %}
     </div>
 {% endblock %}

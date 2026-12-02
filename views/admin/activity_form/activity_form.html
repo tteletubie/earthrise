@@ -2,226 +2,143 @@
 
 {% block content %}
     <div class="edicin-del-material">
-                <div class="encabezado">
-                    <div class="ttulo-y-descripcin">
-                        <div class="ttulo">Editar libro y actividad</div>
-                        <div class="descripcin7">La semilla de Luna · Revisa el material antes de guardar los cambios.
-                        </div>
-                    </div>
-                    <div class="etiqueta8">
-                        <div class="etiqueta5">Publicado</div>
-                    </div>
-                </div>
-                <div class="formulario-completo">
-                    <div class="datos-del-libro">
-                        <div class="subttulo2">Datos del libro</div>
-                        <div class="campo">
-                            <div class="etiqueta3">Título del libro *</div>
-                            <div class="entrada">
-                                <div class="descripcin2">La semilla de Luna</div>
-                            </div>
-                        </div>
-                        <div class="autora">
-                            <div class="campo2">
-                                <div class="etiqueta3">Autor o autora *</div>
-                                <div class="entrada">
-                                    <div class="descripcin2">Elena Ríos</div>
-                                </div>
-                            </div>
-                            <div class="campo2">
-                                <div class="etiqueta3">Ilustrador o ilustradora</div>
-                                <div class="entrada">
-                                    <div class="descripcin2">Mateo Sol</div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="autora">
-                            <div class="campo2">
-                                <div class="etiqueta3">Grado *</div>
-                                <div class="entrada4">
-                                    <div class="descripcin2">2.º grado</div>
-                                    <i class="chevron-down-icon" data-lucide="chevron-down" aria-hidden="true"></i>
-
-                                </div>
-                            </div>
-                            <div class="campo2">
-                                <div class="etiqueta3">Categoría *</div>
-                                <div class="entrada4">
-                                    <div class="descripcin2">Naturaleza</div>
-                                    <i class="chevron-down-icon" data-lucide="chevron-down" aria-hidden="true"></i>
-
-                                </div>
-                            </div>
-                        </div>
-                        <div class="autora">
-                            <div class="campo2">
-                                <div class="etiqueta3">Páginas</div>
-                                <div class="entrada">
-                                    <div class="descripcin2">8</div>
-                                </div>
-                            </div>
-                            <div class="campo2">
-                                <div class="etiqueta3">Lectura estimada (min)</div>
-                                <div class="entrada">
-                                    <div class="descripcin2">10</div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="campo">
-                            <div class="etiqueta3">Archivo del libro *</div>
-                            <div class="archivo-cargado">
-                                <i class="file-text-icon" data-lucide="file-text" aria-hidden="true"></i>
-
-                                <div class="nombre-del-archivo">
-                                    <div class="ttulo">la_semilla_de_luna.pdf</div>
-                                    <div class="descripcin3">PDF · 8 páginas · 2,4 MB</div>
-                                </div>
-                                <div class="botn">
-                                    <div class="etiqueta5">Cambiar</div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="portada-editable">
-                            <div class="portada-del-libro">
-                                <div class="datos-de-portada">
-                                    <b class="etiqueta19">La semilla de Luna</b>
-                                    <div class="descripcin17">Elena Ríos</div>
-                                </div>
-                                <img class="ilustracin-del-cuento" alt="" src="views/admin/activity_form/images/cover.jpg">
-
-                            </div>
-                            <div class="carga-de-portada">
-                                <div class="etiqueta3">Portada del libro</div>
-                                <div class="descripcin18">JPG o PNG · Formato vertical</div>
-                                <div class="botn2">
-                                    <i class="log-out-icon" data-lucide="upload" aria-hidden="true"></i>
-
-                                    <div class="etiqueta5">Cambiar portada</div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="estado-del-libro">
-                            <div class="etiqueta5">Estado de publicación</div>
-                            <div class="campo8">
-                                <div class="entrada8">
-                                    <div class="descripcin2">Publicado</div>
-                                    <i class="chevron-down-icon" data-lucide="chevron-down" aria-hidden="true"></i>
-
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="edicin-de-la-actividad">
-                        <div class="encabezado-de-edicin">
-                            <div class="etiqueta5">Actividad asociada</div>
-                            <div class="eliminar-actividad">
-                                <i class="trash-2-icon" data-lucide="trash-2" aria-hidden="true"></i>
-
-                                <div class="subttulo">Eliminar actividad</div>
-                            </div>
-                        </div>
-                        <div class="autora">
-                            <div class="campo2">
-                                <div class="etiqueta3">Título de la actividad *</div>
-                                <div class="entrada">
-                                    <div class="descripcin2">Una semilla, muchas manos</div>
-                                </div>
-                            </div>
-                            <div class="campo10">
-                                <div class="etiqueta3">Minutos</div>
-                                <div class="entrada">
-                                    <div class="descripcin2">8</div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="etiquetas-de-campos">
-                            <div class="etiqueta2">PREGUNTA PARA EL GRUPO</div>
-                            <div class="etiqueta2">RESPUESTA DE APOYO</div>
-                        </div>
-                        <div class="preguntas-de-comprensin">
-                            <div class="editor-de-pregunta">
-                                <div class="identificacin-y-eliminacin">
-                                    <div class="etiqueta5">Pregunta 1 · Recordar</div>
-                                    <div class="eliminar-actividad">
-                                        <i class="trash-2-icon2" data-lucide="trash-2" aria-hidden="true"></i>
-
-                                        <div class="subttulo">Eliminar</div>
-                                    </div>
-                                </div>
-                                <div class="campos-de-comprensin">
-                                    <div class="texto-de-pregunta">
-                                        <div class="descripcin24">¿Qué necesitaba la semilla para crecer?</div>
-                                    </div>
-                                    <div class="texto-de-pregunta">
-                                        <div class="descripcin24">Agua, luz, tiempo y cuidados.</div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="editor-de-pregunta">
-                                <div class="identificacin-y-eliminacin">
-                                    <div class="etiqueta5">Pregunta 2 · Comprender</div>
-                                    <div class="eliminar-actividad">
-                                        <i class="trash-2-icon2" data-lucide="trash-2" aria-hidden="true"></i>
-
-                                        <div class="subttulo">Eliminar</div>
-                                    </div>
-                                </div>
-                                <div class="campos-de-comprensin">
-                                    <div class="texto-de-pregunta">
-                                        <div class="descripcin24">¿Por qué Luna y sus amigos se turnaron para cuidar la
-                                            planta?</div>
-                                    </div>
-                                    <div class="texto-de-pregunta">
-                                        <div class="descripcin24">Porque compartir el cuidado permite que todos
-                                            colaboren y la planta crezca.</div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="editor-de-pregunta">
-                                <div class="identificacin-y-eliminacin">
-                                    <div class="etiqueta5">Pregunta 3 · Conectar</div>
-                                    <div class="eliminar-actividad">
-                                        <i class="trash-2-icon2" data-lucide="trash-2" aria-hidden="true"></i>
-
-                                        <div class="subttulo">Eliminar</div>
-                                    </div>
-                                </div>
-                                <div class="campos-de-comprensin">
-                                    <div class="texto-de-pregunta">
-                                        <div class="descripcin24">¿Qué podríamos cuidar juntos en nuestra escuela?</div>
-                                    </div>
-                                    <div class="texto-de-pregunta">
-                                        <div class="descripcin24">Respuesta abierta. Por ejemplo, el jardín del patio o
-                                            las plantas del salón.</div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="agregar-preguntas">
-                            <div class="botn3">
-                                <i class="log-out-icon" data-lucide="plus" aria-hidden="true"></i>
-
-                                <div class="etiqueta5">Agregar pregunta</div>
-                            </div>
-                            <div class="descripcin32">3 preguntas</div>
-                        </div>
-                        <div class="descripcin18">El maestro decide cuándo mostrar las respuestas. Los alumnos responden
-                            en grupo.</div>
-                    </div>
-                </div>
-                <div class="guardar-edicin">
-                    <div class="subttulo">* Campos obligatorios · Los cambios se aplican al guardar.</div>
-                    <div class="acciones-del-formulario">
-                        <div class="botn4" id="cancelar-actividad" role="link" tabindex="0"
-                            aria-label="Cancelar y volver a administrar libros">
-                            <div class="etiqueta5">Cancelar</div>
-                        </div>
-                        <div class="botn5">
-                            <i class="log-out-icon" data-lucide="check" aria-hidden="true"></i>
-
-                            <div class="etiqueta5">Guardar cambios</div>
-                        </div>
-                    </div>
-                </div>
+        <div class="encabezado">
+            <div class="ttulo-y-descripcin">
+                <div class="ttulo" id="editor-title">Agregar libro y actividad</div>
+                <div class="descripcin7">Completa los datos del libro y prepara la actividad que lo acompaña.</div>
             </div>
+            <div class="etiqueta8" id="book-state-badge">Borrador</div>
+        </div>
+        <form id="book-form" class="formulario-completo" novalidate>
+            <section class="datos-del-libro" aria-labelledby="book-data-title">
+                <div class="subttulo2" id="book-data-title">Datos del libro</div>
+                <label class="campo">
+                    <span class="etiqueta3">Título del libro *</span>
+                    <input class="entrada" name="titulo" maxlength="150" required>
+                </label>
+                <div class="autora">
+                    <label class="campo2">
+                        <span class="etiqueta3">Autor o autora *</span>
+                        <input class="entrada" name="autor" maxlength="120" required>
+                    </label>
+                    <label class="campo2">
+                        <span class="etiqueta3">Ilustrador o ilustradora</span>
+                        <input class="entrada" name="ilustrador" maxlength="120">
+                    </label>
+                </div>
+                <div class="autora">
+                    <label class="campo2">
+                        <span class="etiqueta3">Grado *</span>
+                        <select class="entrada4" name="id_grado" required></select>
+                    </label>
+                    <label class="campo2">
+                        <span class="etiqueta3">Categoría *</span>
+                        <select class="entrada4" name="id_categoria" required></select>
+                    </label>
+                </div>
+                <div class="autora">
+                    <label class="campo2">
+                        <span class="etiqueta3">Páginas</span>
+                        <input class="entrada" name="paginas" type="number" min="1" step="1">
+                    </label>
+                    <label class="campo2">
+                        <span class="etiqueta3">Lectura estimada (min)</span>
+                        <input class="entrada" name="minutos_lectura" type="number" min="1" step="1">
+                    </label>
+                </div>
+                <label class="campo">
+                    <span class="etiqueta3">Descripción</span>
+                    <textarea class="entrada editor-textarea" name="descripcion" maxlength="5000" rows="3"></textarea>
+                </label>
+                <div class="campo">
+                    <span class="etiqueta3">Archivo del libro (PDF) *</span>
+                    <div class="archivo-cargado">
+                        <i class="file-text-icon" data-lucide="file-text" aria-hidden="true"></i>
+                        <div class="nombre-del-archivo">
+                            <div class="ttulo" id="book-file-name">No hay PDF seleccionado</div>
+                            <div class="descripcin3">PDF · Máximo 50 MB</div>
+                        </div>
+                        <button class="botn" id="choose-book-file" type="button">Seleccionar PDF</button>
+                    </div>
+                    <input type="hidden" name="archivo_url">
+                </div>
+                <div class="portada-editable">
+                    <div class="portada-del-libro" id="cover-preview">
+                        <img class="ilustracin-del-cuento" id="cover-image" alt="Vista previa de portada" hidden>
+                        <span id="cover-placeholder">Sin portada</span>
+                    </div>
+                    <div class="carga-de-portada">
+                        <div class="etiqueta3">Portada del libro</div>
+                        <div class="descripcin18">JPG, PNG o WebP · Máximo 10 MB</div>
+                        <button class="botn2" id="choose-cover-file" type="button">
+                            <i class="log-out-icon" data-lucide="upload" aria-hidden="true"></i>
+                            <span class="etiqueta5">Seleccionar portada</span>
+                        </button>
+                        <button class="cover-clear" id="clear-cover-file" type="button">Quitar portada</button>
+                        <input type="hidden" name="portada_url">
+                    </div>
+                </div>
+                <label class="campo">
+                    <span class="etiqueta5">Estado de publicación *</span>
+                    <select class="entrada8" name="estado" required>
+                        <option value="Borrador">Borrador</option>
+                        <option value="Publicado">Publicado</option>
+                    </select>
+                </label>
+            </section>
+
+            <div class="activity-removed" id="activity-removed" hidden>
+                <span>La actividad se quitará cuando guardes los cambios.</span>
+                <button class="botn3" id="restore-activity" type="button">Deshacer</button>
+            </div>
+            <section class="edicin-de-la-actividad" id="activity-section" aria-labelledby="activity-title">
+                <div class="encabezado-de-edicin">
+                    <div class="etiqueta5" id="activity-title">Actividad asociada</div>
+                    <button class="eliminar-actividad" id="remove-activity" type="button">
+                        <i class="trash-2-icon" data-lucide="trash-2" aria-hidden="true"></i>
+                        <span class="subttulo">Quitar actividad</span>
+                    </button>
+                </div>
+                <div class="autora">
+                    <label class="campo2">
+                        <span class="etiqueta3">Título de la actividad *</span>
+                        <input class="entrada" name="activity-title" maxlength="150" required>
+                    </label>
+                    <label class="campo10">
+                        <span class="etiqueta3">Minutos</span>
+                        <input class="entrada" name="activity-minutes" type="number" min="1" step="1" value="8">
+                    </label>
+                </div>
+                <label class="campo">
+                    <span class="etiqueta3">Instrucciones para el maestro *</span>
+                    <textarea class="entrada editor-textarea" name="activity-instructions" maxlength="5000" rows="2" required></textarea>
+                </label>
+                <div class="etiquetas-de-campos">
+                    <div class="etiqueta2">PREGUNTA PARA EL GRUPO</div>
+                    <div class="etiqueta2">RESPUESTA DE APOYO</div>
+                </div>
+                <div class="preguntas-de-comprensin" id="question-list"></div>
+                <div class="agregar-preguntas">
+                    <button class="botn3" id="add-question" type="button">
+                        <i class="log-out-icon" data-lucide="plus" aria-hidden="true"></i>
+                        <span class="etiqueta5">Agregar pregunta</span>
+                    </button>
+                    <div class="descripcin32" id="question-count">0 preguntas</div>
+                </div>
+                <div class="descripcin18">El maestro decide cuándo mostrar las respuestas. Las respuestas de apoyo son orientativas.</div>
+            </section>
+        </form>
+
+        <p id="editor-message" class="editor-message" role="alert" hidden></p>
+        <div class="guardar-edicin">
+            <div class="subttulo">* Campos obligatorios · Los cambios se aplican al guardar.</div>
+            <div class="acciones-del-formulario">
+                <button class="botn4" id="cancelar-actividad" type="button">Cancelar</button>
+                <button class="botn5" id="save-book" type="submit" form="book-form">
+                    <i class="log-out-icon" data-lucide="check" aria-hidden="true"></i>
+                    <span class="etiqueta5">Guardar cambios</span>
+                </button>
+            </div>
+        </div>
+    </div>
 {% endblock %}

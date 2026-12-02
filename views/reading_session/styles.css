@@ -418,6 +418,21 @@
     color: #285344;
 }
 
+.actividad-de-comprensin .respuesta-mostrada[hidden]{
+    display: none;
+}
+
+.actividad-de-comprensin .preguntas-para-el-grupo{
+    overflow-y: auto;
+    min-height: 0;
+}
+
+.actividad-de-comprensin [data-reading-toggle]{
+    align-self: flex-start;
+    cursor: pointer;
+    font: inherit;
+}
+
 .actividad-de-comprensin .botn7{
     align-self: stretch;
     height: 42px;

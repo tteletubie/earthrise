@@ -2,7 +2,7 @@ const Database = require('better-sqlite3');
 const path = require('path');
 const fs = require('fs');
 
-const dbPath = path.join(__dirname, '..', 'db.db');
+const dbPath = process.env.EARTHRISE_DATABASE_PATH || path.join(__dirname, '..', 'db.db');
 const db = new Database(dbPath);
 
 // Enable foreign keys and Write-Ahead Logging
@@ -22,5 +22,18 @@ if (!fs.existsSync(schemaPath)) {
     console.error(`[Database] Failed to execute schema: ${schemaPath}`, error);
   }
 }
+
+function addColumnIfMissing(table, column, definition) {
+  const columns = db.prepare(`PRAGMA table_info(${table})`).all();
+  if (!columns.some((entry) => entry.name === column)) {
+    db.exec(`ALTER TABLE ${table} ADD COLUMN ${column} ${definition}`);
+  }
+}
+
+addColumnIfMissing('libro', 'ilustrador', 'VARCHAR(120)');
+addColumnIfMissing('libro', 'paginas', 'INTEGER');
+addColumnIfMissing('libro', 'minutos_lectura', 'INTEGER');
+addColumnIfMissing('libro', 'estado', "VARCHAR(20) NOT NULL DEFAULT 'Borrador'");
+addColumnIfMissing('actividad', 'minutos', 'INTEGER NOT NULL DEFAULT 8');
 
 module.exports = db;

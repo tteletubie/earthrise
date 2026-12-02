@@ -23,6 +23,42 @@
         bindRoute(app, navigate, ".icono-maestro:not(.cap-home)", "#admin");
         bindRoute(app, navigate, ".cap-home", "#home");
 
+        const search = app.querySelector("#catalog-search");
+        const grade = app.querySelector("#catalog-grade");
+        const category = app.querySelector("#catalog-category");
+        const cards = [...app.querySelectorAll("[data-book-card]")];
+        const count = app.querySelector("#catalog-count");
+        const emptyState = app.querySelector("#catalog-empty");
+        const normalize = (value) => value
+            .toLocaleLowerCase()
+            .normalize("NFD")
+            .replace(/[\u0300-\u036f]/g, "");
+        const filterCatalog = () => {
+            const query = normalize(search?.value.trim() || "");
+            const visible = cards.filter((card) => {
+                const matchesText = normalize(`${card.dataset.title} ${card.dataset.author}`).includes(query);
+                const matchesGrade = !grade?.value || card.dataset.grade === grade.value;
+                const matchesCategory = !category?.value || card.dataset.category === category.value;
+                const matches = matchesText && matchesGrade && matchesCategory;
+                card.hidden = !matches;
+                return matches;
+            }).length;
+
+            if (count) {
+                count.textContent = `${visible} ${visible === 1 ? "libro disponible" : "libros disponibles"}`;
+            }
+            if (emptyState) {
+                emptyState.hidden = visible > 0;
+                emptyState.textContent = cards.length
+                    ? "No hay libros que coincidan con los filtros."
+                    : "Todavía no hay libros publicados.";
+            }
+        };
+        search?.addEventListener("input", filterCatalog);
+        grade?.addEventListener("change", filterCatalog);
+        category?.addEventListener("change", filterCatalog);
+        filterCatalog();
+
         app.querySelectorAll("[data-route]").forEach((element) => {
             element.addEventListener("click", () => navigate(element.dataset.route));
         });

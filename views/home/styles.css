@@ -19,20 +19,20 @@
     src: url("../fonts/source-sans-3-700.ttf") format("truetype");
 }
 
-* {
+.catlogo-de-lecturas *{
     box-sizing: border-box;
 }
 
-body {
+.catlogo-de-lecturas{
     margin: 0;
     font-family: "Source Sans 3";
 }
 
-body:has(.registro-del-maestro) {
+.catlogo-de-lecturas:has(.registro-del-maestro){
     overflow: hidden;
 }
 
-.biblioteca-del-maestro {
+.catlogo-de-lecturas .biblioteca-del-maestro{
     width: 100vw;
     height: 100vh;
     min-height: 100vh;
@@ -47,7 +47,7 @@ body:has(.registro-del-maestro) {
     font-family: "Source Sans 3";
 }
 
-.registro-del-maestro {
+.catlogo-de-lecturas .registro-del-maestro{
     position: fixed;
     inset: 0;
     z-index: 10;
@@ -61,7 +61,7 @@ body:has(.registro-del-maestro) {
     text-align: left;
 }
 
-.ventana-de-datos-del-maestro {
+.catlogo-de-lecturas .ventana-de-datos-del-maestro{
     width: min(600px, 100%);
     max-height: calc(100vh - 48px);
     overflow-y: auto;
@@ -77,7 +77,7 @@ body:has(.registro-del-maestro) {
     padding: 32px 36px;
 }
 
-.ventana-de-datos-del-maestro .presentacin {
+.catlogo-de-lecturas .ventana-de-datos-del-maestro .presentacin{
     align-self: stretch;
     display: flex;
     flex-direction: column;
@@ -89,28 +89,28 @@ body:has(.registro-del-maestro) {
     font-size: 13px;
 }
 
-.ventana-de-datos-del-maestro .espacio-del-maestro {
+.catlogo-de-lecturas .ventana-de-datos-del-maestro .espacio-del-maestro{
     align-self: stretch;
     line-height: 135%;
     font-weight: 600;
 }
 
-.ventana-de-datos-del-maestro .completa-tu-perfil {
+.catlogo-de-lecturas .ventana-de-datos-del-maestro .completa-tu-perfil{
     align-self: stretch;
     color: #263d34;
     font-size: 32px;
     line-height: 135%;
 }
 
-.ventana-de-datos-del-maestro .ingresa-tus-datos {
+.catlogo-de-lecturas .ventana-de-datos-del-maestro .ingresa-tus-datos{
     align-self: stretch;
     font-size: 16px;
     line-height: 135%;
     color: #728078;
 }
 
-.ventana-de-datos-del-maestro .nombre-del-maestro,
-.ventana-de-datos-del-maestro .grado {
+.catlogo-de-lecturas .ventana-de-datos-del-maestro .nombre-del-maestro,
+.catlogo-de-lecturas .ventana-de-datos-del-maestro .grado{
     align-self: stretch;
     display: flex;
     flex-direction: column;
@@ -120,15 +120,15 @@ body:has(.registro-del-maestro) {
     overflow: hidden;
 }
 
-.ventana-de-datos-del-maestro .nombre-del-maestro2,
-.ventana-de-datos-del-maestro .grado2 {
+.catlogo-de-lecturas .ventana-de-datos-del-maestro .nombre-del-maestro2,
+.catlogo-de-lecturas .ventana-de-datos-del-maestro .grado2{
     align-self: stretch;
     line-height: 135%;
     font-weight: 600;
 }
 
-.entrada-de-nombre-del-maestro,
-.entrada-de-grado {
+.catlogo-de-lecturas .entrada-de-nombre-del-maestro,
+.catlogo-de-lecturas .entrada-de-grado{
     font-family: "Source Sans 3";
     width: 100%;
     height: 46px;
@@ -140,14 +140,14 @@ body:has(.registro-del-maestro) {
     font-size: 16px;
 }
 
-.entrada-de-nombre-del-maestro {
+.catlogo-de-lecturas .entrada-de-nombre-del-maestro{
     display: flex;
     align-items: center;
     overflow: hidden;
     padding: 0 14px;
 }
 
-.escribe-tu-nombre {
+.catlogo-de-lecturas .escribe-tu-nombre{
     width: 100%;
     flex: 1;
     border: 0;
@@ -158,16 +158,16 @@ body:has(.registro-del-maestro) {
     line-height: 135%;
 }
 
-.escribe-tu-nombre::placeholder {
+.catlogo-de-lecturas .escribe-tu-nombre::placeholder{
     color: #728078;
 }
 
-.entrada-de-grado {
+.catlogo-de-lecturas .entrada-de-grado{
     padding: 0 14px;
     color: #728078;
 }
 
-.acciones {
+.catlogo-de-lecturas .acciones{
     align-self: stretch;
     display: flex;
     flex-direction: column;
@@ -177,15 +177,15 @@ body:has(.registro-del-maestro) {
     color: #285344;
 }
 
-.botones {
+.catlogo-de-lecturas .botones{
     align-self: stretch;
     display: flex;
     align-items: flex-start;
     gap: 12px;
 }
 
-.cancelar,
-.guardar-y-continuar {
+.catlogo-de-lecturas .cancelar,
+.catlogo-de-lecturas .guardar-y-continuar{
     font-family: "Source Sans 3";
     height: 44px;
     flex: 1;
@@ -199,26 +199,26 @@ body:has(.registro-del-maestro) {
     padding: 0 16px;
 }
 
-.cancelar {
+.catlogo-de-lecturas .cancelar{
     background-color: #fffefa;
     color: #285344;
 }
 
-.guardar-y-continuar {
+.catlogo-de-lecturas .guardar-y-continuar{
     border-color: #285344;
     background-color: #285344;
     color: #fffefa;
 }
 
-.cancelar:hover {
+.catlogo-de-lecturas .cancelar:hover{
     background-color: #e6ede3;
 }
 
-.guardar-y-continuar:hover {
+.catlogo-de-lecturas .guardar-y-continuar:hover{
     background-color: #1f4336;
 }
 
-.todos-los-campos {
+.catlogo-de-lecturas .todos-los-campos{
     align-self: stretch;
     color: #728078;
     font-size: 13px;
@@ -226,25 +226,25 @@ body:has(.registro-del-maestro) {
 }
 
 @media (max-width: 640px) {
-    .registro-del-maestro {
+    .catlogo-de-lecturas .registro-del-maestro{
         padding: 16px;
     }
 
-    .ventana-de-datos-del-maestro {
+    .catlogo-de-lecturas .ventana-de-datos-del-maestro{
         gap: 16px;
         padding: 24px;
     }
 
-    .ventana-de-datos-del-maestro .completa-tu-perfil {
+    .catlogo-de-lecturas .ventana-de-datos-del-maestro .completa-tu-perfil{
         font-size: 26px;
     }
 
-    .ventana-de-datos-del-maestro .ingresa-tus-datos {
+    .catlogo-de-lecturas .ventana-de-datos-del-maestro .ingresa-tus-datos{
         font-size: 14px;
     }
 }
 
-.navegacin-lateral {
+.catlogo-de-lecturas .navegacin-lateral{
     align-self: stretch;
     width: 224px;
     background-color: #fffefa;
@@ -260,7 +260,7 @@ body:has(.registro-del-maestro) {
     gap: 0px;
 }
 
-.accesos {
+.catlogo-de-lecturas .accesos{
     align-self: stretch;
     display: flex;
     flex-direction: column;
@@ -268,7 +268,7 @@ body:has(.registro-del-maestro) {
     gap: 38px;
 }
 
-.identidad-escolar {
+.catlogo-de-lecturas .identidad-escolar{
     overflow: hidden;
     display: flex;
     align-items: center;
@@ -276,7 +276,7 @@ body:has(.registro-del-maestro) {
     flex-shrink: 0;
 }
 
-.smbolo {
+.catlogo-de-lecturas .smbolo{
     height: 42px;
     width: 39px;
     border-radius: 6px;
@@ -289,13 +289,13 @@ body:has(.registro-del-maestro) {
     justify-content: center;
 }
 
-.book-open-icon {
+.catlogo-de-lecturas .book-open-icon{
     width: 25px;
     height: 25px;
     position: relative;
 }
 
-.nombre {
+.catlogo-de-lecturas .nombre{
     overflow: hidden;
     display: flex;
     flex-direction: column;
@@ -303,19 +303,19 @@ body:has(.registro-del-maestro) {
     gap: 1px;
 }
 
-.subttulo {
+.catlogo-de-lecturas .subttulo{
     position: relative;
     line-height: 135%;
 }
 
-.descripcin {
+.catlogo-de-lecturas .descripcin{
     position: relative;
     font-size: 12px;
     line-height: 135%;
     color: #728078;
 }
 
-.men {
+.catlogo-de-lecturas .men{
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -327,14 +327,14 @@ body:has(.registro-del-maestro) {
     color: #728078;
 }
 
-.etiqueta {
+.catlogo-de-lecturas .etiqueta{
     align-self: stretch;
     position: relative;
     line-height: 135%;
     font-weight: 600;
 }
 
-.opcin-de-navegacin {
+.catlogo-de-lecturas .opcin-de-navegacin{
     align-self: stretch;
     height: 46px;
     border-radius: 6px;
@@ -350,20 +350,20 @@ body:has(.registro-del-maestro) {
     color: #263d34;
 }
 
-.library-icon {
+.catlogo-de-lecturas .library-icon{
     height: 20px;
     width: 20px;
     position: relative;
 }
 
-.etiqueta2 {
+.catlogo-de-lecturas .etiqueta2{
     flex: 1;
     position: relative;
     line-height: 135%;
     font-weight: 600;
 }
 
-.sesin {
+.catlogo-de-lecturas .sesin{
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -374,7 +374,7 @@ body:has(.registro-del-maestro) {
     color: #263d34;
 }
 
-.informacin-de-la-escuela {
+.catlogo-de-lecturas .informacin-de-la-escuela{
     align-self: stretch;
     border-radius: 6px;
     background-color: #f6f4ed;
@@ -386,13 +386,13 @@ body:has(.registro-del-maestro) {
     gap: 6px;
 }
 
-.school-icon {
+.catlogo-de-lecturas .school-icon{
     width: 22px;
     height: 22px;
     position: relative;
 }
 
-.descripcin2 {
+.catlogo-de-lecturas .descripcin2{
     align-self: stretch;
     position: relative;
     font-size: 12px;
@@ -400,7 +400,7 @@ body:has(.registro-del-maestro) {
     color: #728078;
 }
 
-.usuario {
+.catlogo-de-lecturas .usuario{
     overflow: hidden;
     display: flex;
     align-items: center;
@@ -408,7 +408,7 @@ body:has(.registro-del-maestro) {
     font-size: 13px;
 }
 
-.iniciales {
+.catlogo-de-lecturas .iniciales{
     height: 36px;
     width: 36px;
     border-radius: 18px;
@@ -421,7 +421,7 @@ body:has(.registro-del-maestro) {
     justify-content: center;
 }
 
-.cuenta {
+.catlogo-de-lecturas .cuenta{
     overflow: hidden;
     display: flex;
     flex-direction: column;
@@ -430,13 +430,13 @@ body:has(.registro-del-maestro) {
     font-size: 14px;
 }
 
-.etiqueta5 {
+.catlogo-de-lecturas .etiqueta5{
     position: relative;
     line-height: 135%;
     font-weight: 600;
 }
 
-.graduation-cap {
+.catlogo-de-lecturas .graduation-cap{
     display: inline-flex;
     width: 14px;
     height: 14px;
@@ -444,7 +444,7 @@ body:has(.registro-del-maestro) {
     vertical-align: -2px;
 }
 
-.icono-maestro {
+.catlogo-de-lecturas .icono-maestro{
     display: inline-flex;
     width: 27px;
     height: 27px;
@@ -456,12 +456,12 @@ body:has(.registro-del-maestro) {
     cursor: pointer;
 }
 
-.icono-maestro .log-out-icon {
+.catlogo-de-lecturas .icono-maestro .log-out-icon{
     width: 13px;
     height: 13px;
 }
 
-.cerrar-sesin {
+.catlogo-de-lecturas .cerrar-sesin{
     overflow: hidden;
     display: flex;
     align-items: center;
@@ -469,13 +469,13 @@ body:has(.registro-del-maestro) {
     color: #728078;
 }
 
-.log-out-icon {
+.catlogo-de-lecturas .log-out-icon{
     height: 17px;
     width: 17px;
     position: relative;
 }
 
-.rea-de-trabajo {
+.catlogo-de-lecturas .rea-de-trabajo{
     align-self: stretch;
     flex: 1;
     overflow: hidden;
@@ -486,7 +486,7 @@ body:has(.registro-del-maestro) {
     color: #728078;
 }
 
-.barra-superior {
+.catlogo-de-lecturas .barra-superior{
     align-self: stretch;
     min-height: 74px;
     border-bottom: 1px solid #dddcd1;
@@ -501,7 +501,7 @@ body:has(.registro-del-maestro) {
     gap: 20px;
 }
 
-.pruebas-de-tamano {
+.catlogo-de-lecturas .pruebas-de-tamano{
     display: flex;
     align-items: center;
     flex-wrap: wrap;
@@ -511,11 +511,11 @@ body:has(.registro-del-maestro) {
     font-size: 12px;
 }
 
-.etiqueta-de-prueba {
+.catlogo-de-lecturas .etiqueta-de-prueba{
     margin-right: 2px;
 }
 
-.boton-de-tamano {
+.catlogo-de-lecturas .boton-de-tamano{
     border: 1px solid #dddcd1;
     border-radius: 5px;
     background-color: #fffefa;
@@ -525,17 +525,17 @@ body:has(.registro-del-maestro) {
     padding: 5px 7px;
 }
 
-.boton-de-tamano:hover {
+.catlogo-de-lecturas .boton-de-tamano:hover{
     background-color: #e6ede3;
 }
 
-.descripcin5 {
+.catlogo-de-lecturas .descripcin5{
     position: relative;
     line-height: 135%;
     white-space: pre-wrap;
 }
 
-.etiqueta6 {
+.catlogo-de-lecturas .etiqueta6{
     border-radius: 5px;
     background-color: #eeeadb;
     overflow: hidden;
@@ -546,13 +546,13 @@ body:has(.registro-del-maestro) {
     color: #285344;
 }
 
-.maestro-con-verificacion {
+.catlogo-de-lecturas .maestro-con-verificacion{
     display: flex;
     align-items: center;
     gap: 6px;
 }
 
-.catlogo-de-lecturas {
+.catlogo-de-lecturas{
     align-self: stretch;
     flex: 1;
     overflow: hidden;
@@ -565,14 +565,14 @@ body:has(.registro-del-maestro) {
     color: #263d34;
 }
 
-.encabezado {
+.catlogo-de-lecturas .encabezado{
     align-self: stretch;
     overflow: hidden;
     display: flex;
     align-items: center;
 }
 
-.ttulo-y-descripcin {
+.catlogo-de-lecturas .ttulo-y-descripcin{
     flex: 1;
     overflow: hidden;
     display: flex;
@@ -581,13 +581,13 @@ body:has(.registro-del-maestro) {
     gap: 6px;
 }
 
-.ttulo {
+.catlogo-de-lecturas .ttulo{
     align-self: stretch;
     position: relative;
     line-height: 135%;
 }
 
-.descripcin6 {
+.catlogo-de-lecturas .descripcin6{
     align-self: stretch;
     position: relative;
     font-size: 16px;
@@ -595,7 +595,7 @@ body:has(.registro-del-maestro) {
     color: #728078;
 }
 
-.bsqueda-y-filtros {
+.catlogo-de-lecturas .bsqueda-y-filtros{
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -604,7 +604,7 @@ body:has(.registro-del-maestro) {
     font-size: 15px;
 }
 
-.campo {
+.catlogo-de-lecturas .campo{
     flex: 1;
     overflow: hidden;
     display: flex;
@@ -613,7 +613,7 @@ body:has(.registro-del-maestro) {
     color: #728078;
 }
 
-.entrada {
+.catlogo-de-lecturas .entrada{
     align-self: stretch;
     border-radius: 6px;
     background-color: #fffefa;
@@ -627,19 +627,19 @@ body:has(.registro-del-maestro) {
     min-height: 42px;
 }
 
-.search-icon {
+.catlogo-de-lecturas .search-icon{
     height: 18px;
     width: 18px;
     position: relative;
 }
 
-.descripcin7 {
+.catlogo-de-lecturas .descripcin7{
     flex: 1;
     position: relative;
     line-height: 135%;
 }
 
-.campo2 {
+.catlogo-de-lecturas .campo2{
     width: 208px;
     overflow: hidden;
     flex-shrink: 0;
@@ -648,13 +648,13 @@ body:has(.registro-del-maestro) {
     align-items: flex-start;
 }
 
-.chevron-down-icon {
+.catlogo-de-lecturas .chevron-down-icon{
     height: 16px;
     width: 16px;
     position: relative;
 }
 
-.campo3 {
+.catlogo-de-lecturas .campo3{
     width: 240px;
     overflow: hidden;
     flex-shrink: 0;
@@ -663,7 +663,7 @@ body:has(.registro-del-maestro) {
     align-items: flex-start;
 }
 
-.resumen-del-catlogo {
+.catlogo-de-lecturas .resumen-del-catlogo{
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -673,21 +673,21 @@ body:has(.registro-del-maestro) {
     font-size: 16px;
 }
 
-.cantidad-y-disponibilidad {
+.catlogo-de-lecturas .cantidad-y-disponibilidad{
     overflow: hidden;
     display: flex;
     align-items: center;
     gap: 12px;
 }
 
-.descripcin10 {
+.catlogo-de-lecturas .descripcin10{
     position: relative;
     font-size: 14px;
     line-height: 135%;
     color: #728078;
 }
 
-.orden-del-catlogo {
+.catlogo-de-lecturas .orden-del-catlogo{
     overflow: hidden;
     display: flex;
     align-items: center;
@@ -696,7 +696,7 @@ body:has(.registro-del-maestro) {
     color: #728078;
 }
 
-.libros-del-catlogo {
+.catlogo-de-lecturas .libros-del-catlogo{
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -705,7 +705,7 @@ body:has(.registro-del-maestro) {
     font-size: 18px;
 }
 
-.libro-disponible {
+.catlogo-de-lecturas .libro-disponible{
     flex: 1;
     border-radius: 10px;
     background-color: #fffefa;
@@ -718,7 +718,7 @@ body:has(.registro-del-maestro) {
     gap: 11px;
 }
 
-.presentacin-de-portada {
+.catlogo-de-lecturas .presentacin-de-portada{
     align-self: stretch;
     height: 250px;
     border-radius: 5px;
@@ -733,7 +733,7 @@ body:has(.registro-del-maestro) {
     box-sizing: border-box;
 }
 
-.portada-del-libro {
+.catlogo-de-lecturas .portada-del-libro{
     width: 160px;
     height: 230px;
     border-radius: 5px;
@@ -745,7 +745,7 @@ body:has(.registro-del-maestro) {
     align-items: flex-start;
 }
 
-.datos-de-portada {
+.catlogo-de-lecturas .datos-de-portada{
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -755,13 +755,13 @@ body:has(.registro-del-maestro) {
     gap: 5px;
 }
 
-.etiqueta9 {
+.catlogo-de-lecturas .etiqueta9{
     align-self: stretch;
     position: relative;
     line-height: 108%;
 }
 
-.descripcin12 {
+.catlogo-de-lecturas .descripcin12{
     align-self: stretch;
     position: relative;
     font-size: 11px;
@@ -769,7 +769,7 @@ body:has(.registro-del-maestro) {
     color: #285344;
 }
 
-.ilustracin-del-cuento {
+.catlogo-de-lecturas .ilustracin-del-cuento{
     align-self: stretch;
     flex: 1;
     position: relative;
@@ -779,7 +779,7 @@ body:has(.registro-del-maestro) {
     object-fit: cover;
 }
 
-.ficha-breve {
+.catlogo-de-lecturas .ficha-breve{
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -789,7 +789,7 @@ body:has(.registro-del-maestro) {
     font-size: 19px;
 }
 
-.descripcin13 {
+.catlogo-de-lecturas .descripcin13{
     align-self: stretch;
     position: relative;
     font-size: 14px;
@@ -797,7 +797,7 @@ body:has(.registro-del-maestro) {
     color: #728078;
 }
 
-.clasificacin {
+.catlogo-de-lecturas .clasificacin{
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -807,7 +807,7 @@ body:has(.registro-del-maestro) {
     color: #285344;
 }
 
-.etiqueta11 {
+.catlogo-de-lecturas .etiqueta11{
     border-radius: 5px;
     background-color: #e6ede3;
     overflow: hidden;
@@ -816,7 +816,7 @@ body:has(.registro-del-maestro) {
     padding: 4px 10px;
 }
 
-.etiqueta13 {
+.catlogo-de-lecturas .etiqueta13{
     border-radius: 5px;
     background-color: #eeeadb;
     overflow: hidden;
@@ -825,7 +825,7 @@ body:has(.registro-del-maestro) {
     padding: 4px 10px;
 }
 
-.botn {
+.catlogo-de-lecturas .botn{
     align-self: stretch;
     height: 34px;
     border-radius: 6px;
@@ -844,7 +844,7 @@ body:has(.registro-del-maestro) {
     text-decoration: none;
 }
 
-.portada-del-libro2 {
+.catlogo-de-lecturas .portada-del-libro2{
     width: 160px;
     height: 230px;
     border-radius: 5px;
@@ -856,7 +856,7 @@ body:has(.registro-del-maestro) {
     align-items: flex-start;
 }
 
-.portada-del-libro3 {
+.catlogo-de-lecturas .portada-del-libro3{
     width: 160px;
     height: 230px;
     border-radius: 5px;
@@ -868,7 +868,7 @@ body:has(.registro-del-maestro) {
     align-items: flex-start;
 }
 
-.portada-del-libro4 {
+.catlogo-de-lecturas .portada-del-libro4{
     width: 160px;
     height: 230px;
     border-radius: 5px;
@@ -880,7 +880,7 @@ body:has(.registro-del-maestro) {
     align-items: flex-start;
 }
 
-.paginacin {
+.catlogo-de-lecturas .paginacin{
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -891,7 +891,7 @@ body:has(.registro-del-maestro) {
     color: #728078;
 }
 
-.pginas-del-catlogo {
+.catlogo-de-lecturas .pginas-del-catlogo{
     overflow: hidden;
     display: flex;
     align-items: flex-start;
@@ -900,7 +900,7 @@ body:has(.registro-del-maestro) {
     color: #285344;
 }
 
-.botn5 {
+.catlogo-de-lecturas .botn5{
     height: 34px;
     border-radius: 6px;
     background-color: #f6f4ed;
@@ -912,7 +912,7 @@ body:has(.registro-del-maestro) {
     box-sizing: border-box;
 }
 
-.botn6 {
+.catlogo-de-lecturas .botn6{
     height: 34px;
     border-radius: 6px;
     background-color: #285344;
@@ -925,7 +925,7 @@ body:has(.registro-del-maestro) {
     color: #fff;
 }
 
-.botn7 {
+.catlogo-de-lecturas .botn7{
     height: 34px;
     border-radius: 6px;
     background-color: #fffefa;
@@ -938,7 +938,7 @@ body:has(.registro-del-maestro) {
     padding: 0px 12px;
 }
 
-.gua-para-el-maestro {
+.catlogo-de-lecturas .gua-para-el-maestro{
     align-self: stretch;
     border-radius: 10px;
     background-color: #e6ede3;
@@ -950,13 +950,13 @@ body:has(.registro-del-maestro) {
     font-size: 21px;
 }
 
-.messages-square-icon {
+.catlogo-de-lecturas .messages-square-icon{
     height: 30px;
     width: 30px;
     position: relative;
 }
 
-.lectura-en-grupo {
+.catlogo-de-lecturas .lectura-en-grupo{
     flex: 1;
     overflow: hidden;
     display: flex;
@@ -965,7 +965,7 @@ body:has(.registro-del-maestro) {
     gap: 4px;
 }
 
-.descripcin21 {
+.catlogo-de-lecturas .descripcin21{
     align-self: stretch;
     position: relative;
     font-size: 15px;
@@ -973,7 +973,7 @@ body:has(.registro-del-maestro) {
     color: #285344;
 }
 
-.etiqueta42 {
+.catlogo-de-lecturas .etiqueta42{
     position: relative;
     font-size: 15px;
     line-height: 135%;
@@ -981,100 +981,151 @@ body:has(.registro-del-maestro) {
     white-space: pre-wrap;
 }
 
-/* LESLY DISPLAY SIZE*/
-.biblioteca-del-maestro,
-.biblioteca-del-maestro * {
+/*.catlogo-de-lecturas LESLY DISPLAY SIZE*/
+.catlogo-de-lecturas .biblioteca-del-maestro,
+.catlogo-de-lecturas .biblioteca-del-maestro *{
     box-sizing: border-box;
 }
 
-/* Permite que los contenedores flex se reduzcan correctamente */
-.rea-de-trabajo,
+/*.catlogo-de-lecturas Permite que los contenedores flex se reduzcan correctamente */
+.catlogo-de-lecturas .rea-de-trabajo,
 .catlogo-de-lecturas,
-.campo,
-.libro-disponible,
-.lectura-en-grupo {
+.catlogo-de-lecturas .campo,
+.catlogo-de-lecturas .libro-disponible,
+.catlogo-de-lecturas .lectura-en-grupo{
     min-width: 0;
     min-height: 0;
 }
 
-/* Mantiene accesible el contenido si el área visible es menor */
-.catlogo-de-lecturas {
+/*.catlogo-de-lecturas Mantiene accesible el contenido si el área visible es menor */
+.catlogo-de-lecturas{
     overflow-y: auto;
     overflow-x: hidden;
 }
 
-.catlogo-de-lecturas>* {
+.catlogo-de-lecturas>*{
     flex-shrink: 0;
 }
 
 /* Escritorio compacto: incluye 1366 × 768 */
 @media (max-width: 1366px),
 (max-height: 768px) {
-    .navegacin-lateral {
+    .catlogo-de-lecturas .navegacin-lateral{
         padding: 20px;
     }
 
-    .catlogo-de-lecturas {
+    .catlogo-de-lecturas{
         padding: 24px;
         gap: 8px;
     }
 
-    .bsqueda-y-filtros {
+    .catlogo-de-lecturas .bsqueda-y-filtros{
         gap: 10px;
     }
 
-    .campo2,
-    .campo3 {
+    .catlogo-de-lecturas .campo2,
+.catlogo-de-lecturas .campo3{
         width: 180px;
     }
 
-    .libros-del-catlogo {
+    .catlogo-de-lecturas .libros-del-catlogo{
         gap: 16px;
     }
 
-    .libro-disponible {
+    .catlogo-de-lecturas .libro-disponible{
         padding: 12px;
         gap: 10px;
     }
 
-    .presentacin-de-portada {
+    .catlogo-de-lecturas .presentacin-de-portada{
         height: 190px;
         padding: 8px;
     }
 
-    .portada-del-libro,
-    .portada-del-libro2,
-    .portada-del-libro3,
-    .portada-del-libro4 {
+    .catlogo-de-lecturas .portada-del-libro,
+.catlogo-de-lecturas .portada-del-libro2,
+.catlogo-de-lecturas .portada-del-libro3,
+.catlogo-de-lecturas .portada-del-libro4{
         width: 120px;
         height: 170px;
     }
 
-    .ficha-breve {
+    .catlogo-de-lecturas .ficha-breve{
         gap: 2px;
     }
 
-    .clasificacin {
+    .catlogo-de-lecturas .clasificacin{
         gap: 6px;
     }
 
-    .botn {
+    .catlogo-de-lecturas .botn{
         padding: 0 10px;
         gap: 6px;
     }
 
-    .pginas-del-catlogo {
+    .catlogo-de-lecturas .pginas-del-catlogo{
         gap: 6px;
     }
 
-    .botn5,
-    .botn6,
-    .botn7 {
+    .catlogo-de-lecturas .botn5,
+.catlogo-de-lecturas .botn6,
+.catlogo-de-lecturas .botn7{
         padding: 0 10px;
     }
 
-    .gua-para-el-maestro {
+    .catlogo-de-lecturas .gua-para-el-maestro{
         padding: 12px 18px;
         gap: 16px;
     }
+}
+
+.catlogo-de-lecturas .bsqueda-y-filtros .entrada{
+    width: 100%;
+}
+
+.catlogo-de-lecturas #catalog-search,
+.catlogo-de-lecturas .catalog-filter{
+    min-width: 0;
+    width: 100%;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    color: #285344;
+    font: inherit;
+}
+
+.catlogo-de-lecturas #catalog-search{
+    padding: 0 10px;
+}
+
+.catlogo-de-lecturas .catalog-filter{
+    appearance: none;
+    padding: 0 10px;
+}
+
+.catlogo-de-lecturas .libros-del-catlogo{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+    overflow: visible;
+    align-items: stretch;
+}
+
+.catlogo-de-lecturas .libro-disponible{
+    width: 100%;
+}
+
+.catlogo-de-lecturas .catalog-empty{
+    align-self: stretch;
+    padding: 24px;
+    border: 1px dashed #b6c3b9;
+    border-radius: 8px;
+    color: #52685c;
+}
+
+.catlogo-de-lecturas .catalog-empty[hidden]{
+    display: none;
+}
+
+.catlogo-de-lecturas [hidden]{
+    display: none !important;
 }

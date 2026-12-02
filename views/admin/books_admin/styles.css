@@ -22,12 +22,11 @@
     font-display: swap;
 }
 
-* {
+.gestin-del-catlogo *{
     box-sizing: border-box;
 }
 
-html,
-body {
+.gestin-del-catlogo{
     width: 100%;
     height: 100%;
     margin: 0;
@@ -35,7 +34,7 @@ body {
     font-family: "Source Sans 3", sans-serif;
 }
 
-.administracin-de-libros {
+.gestin-del-catlogo .administracin-de-libros{
     width: 100vw;
     height: 100vh;
     position: relative;
@@ -49,7 +48,7 @@ body {
     font-family: "Source Sans 3", sans-serif;
 }
 
-.navegacin-lateral {
+.gestin-del-catlogo .navegacin-lateral{
     align-self: stretch;
     flex: 0 0 224px;
     width: 224px;
@@ -67,7 +66,7 @@ body {
     gap: 0px;
 }
 
-.accesos {
+.gestin-del-catlogo .accesos{
     align-self: stretch;
     display: flex;
     flex-direction: column;
@@ -75,7 +74,7 @@ body {
     gap: 38px;
 }
 
-.identidad-escolar {
+.gestin-del-catlogo .identidad-escolar{
     overflow: hidden;
     display: flex;
     align-items: center;
@@ -83,7 +82,7 @@ body {
     flex-shrink: 0;
 }
 
-.smbolo {
+.gestin-del-catlogo .smbolo{
     height: 42px;
     width: 39px;
     border-radius: 6px;
@@ -96,13 +95,13 @@ body {
     justify-content: center;
 }
 
-.book-open-icon {
+.gestin-del-catlogo .book-open-icon{
     width: 25px;
     height: 25px;
     position: relative;
 }
 
-.nombre {
+.gestin-del-catlogo .nombre{
     overflow: hidden;
     display: flex;
     flex-direction: column;
@@ -110,19 +109,19 @@ body {
     gap: 1px;
 }
 
-.subttulo {
+.gestin-del-catlogo .subttulo{
     position: relative;
     line-height: 135%;
 }
 
-.descripcin {
+.gestin-del-catlogo .descripcin{
     position: relative;
     font-size: 12px;
     line-height: 135%;
     color: #728078;
 }
 
-.men {
+.gestin-del-catlogo .men{
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -134,7 +133,7 @@ body {
     color: #263d34;
 }
 
-.etiqueta {
+.gestin-del-catlogo .etiqueta{
     align-self: stretch;
     position: relative;
     font-size: 12px;
@@ -143,7 +142,7 @@ body {
     color: #728078;
 }
 
-.opcin-de-navegacin {
+.gestin-del-catlogo .opcin-de-navegacin{
     align-self: stretch;
     height: 46px;
     border-radius: 6px;
@@ -159,19 +158,19 @@ body {
     text-decoration: none;
 }
 
-.library-icon {
+.gestin-del-catlogo .library-icon{
     height: 20px;
     width: 20px;
     position: relative;
 }
 
-.descripcin2 {
+.gestin-del-catlogo .descripcin2{
     flex: 1;
     position: relative;
     line-height: 135%;
 }
 
-.opcin-de-navegacin2 {
+.gestin-del-catlogo .opcin-de-navegacin2{
     align-self: stretch;
     height: 46px;
     border-radius: 6px;
@@ -185,14 +184,14 @@ body {
     gap: 10px;
 }
 
-.etiqueta2 {
+.gestin-del-catlogo .etiqueta2{
     flex: 1;
     position: relative;
     line-height: 135%;
     font-weight: 600;
 }
 
-.sesin {
+.gestin-del-catlogo .sesin{
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -203,7 +202,7 @@ body {
     color: #263d34;
 }
 
-.informacin-de-la-escuela {
+.gestin-del-catlogo .informacin-de-la-escuela{
     align-self: stretch;
     border-radius: 6px;
     background-color: #f6f4ed;
@@ -215,20 +214,20 @@ body {
     gap: 6px;
 }
 
-.school-icon {
+.gestin-del-catlogo .school-icon{
     width: 22px;
     height: 22px;
     position: relative;
 }
 
-.etiqueta3 {
+.gestin-del-catlogo .etiqueta3{
     align-self: stretch;
     position: relative;
     line-height: 135%;
     font-weight: 600;
 }
 
-.descripcin3 {
+.gestin-del-catlogo .descripcin3{
     align-self: stretch;
     position: relative;
     font-size: 12px;
@@ -236,7 +235,7 @@ body {
     color: #728078;
 }
 
-.usuario {
+.gestin-del-catlogo .usuario{
     overflow: hidden;
     display: flex;
     align-items: center;
@@ -244,7 +243,7 @@ body {
     font-size: 13px;
 }
 
-.iniciales {
+.gestin-del-catlogo .iniciales{
     height: 36px;
     width: 36px;
     border-radius: 18px;
@@ -257,7 +256,7 @@ body {
     justify-content: center;
 }
 
-.cuenta {
+.gestin-del-catlogo .cuenta{
     overflow: hidden;
     display: flex;
     flex-direction: column;
@@ -266,13 +265,13 @@ body {
     font-size: 14px;
 }
 
-.etiqueta5 {
+.gestin-del-catlogo .etiqueta5{
     position: relative;
     line-height: 135%;
     font-weight: 600;
 }
 
-.cerrar-sesin {
+.gestin-del-catlogo .cerrar-sesin{
     overflow: hidden;
     display: flex;
     align-items: center;
@@ -280,13 +279,13 @@ body {
     color: #728078;
 }
 
-.log-out-icon {
+.gestin-del-catlogo .log-out-icon{
     height: 17px;
     width: 17px;
     position: relative;
 }
 
-.rea-de-trabajo {
+.gestin-del-catlogo .rea-de-trabajo{
     align-self: stretch;
     flex: 1;
     min-width: 0;
@@ -300,7 +299,7 @@ body {
     color: #728078;
 }
 
-.barra-superior {
+.gestin-del-catlogo .barra-superior{
     align-self: stretch;
     height: 74px;
     border-bottom: 1px solid #dddcd1;
@@ -314,7 +313,7 @@ body {
     gap: 20px;
 }
 
-.etiqueta6 {
+.gestin-del-catlogo .etiqueta6{
     border-radius: 5px;
     background-color: #eeeadb;
     overflow: hidden;
@@ -325,7 +324,7 @@ body {
     color: #285344;
 }
 
-.gestin-del-catlogo {
+.gestin-del-catlogo{
     align-self: stretch;
     flex: 0 0 auto;
     min-height: min-content;
@@ -338,7 +337,7 @@ body {
     color: #263d34;
 }
 
-.encabezado {
+.gestin-del-catlogo .encabezado{
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -347,7 +346,7 @@ body {
     font-size: 32px;
 }
 
-.ttulo-y-descripcin {
+.gestin-del-catlogo .ttulo-y-descripcin{
     flex: 1;
     overflow: hidden;
     display: flex;
@@ -356,13 +355,13 @@ body {
     gap: 6px;
 }
 
-.ttulo {
+.gestin-del-catlogo .ttulo{
     align-self: stretch;
     position: relative;
     line-height: 135%;
 }
 
-.descripcin7 {
+.gestin-del-catlogo .descripcin7{
     align-self: stretch;
     position: relative;
     font-size: 16px;
@@ -370,7 +369,7 @@ body {
     color: #728078;
 }
 
-.botn {
+.gestin-del-catlogo .botn{
     height: 42px;
     border-radius: 6px;
     background-color: #285344;
@@ -385,7 +384,7 @@ body {
     color: #fff;
 }
 
-.resumen-de-publicacin {
+.gestin-del-catlogo .resumen-de-publicacin{
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -394,7 +393,7 @@ body {
     font-size: 30px;
 }
 
-.resumen-del-catlogo {
+.gestin-del-catlogo .resumen-del-catlogo{
     flex: 1;
     border-radius: 6px;
     background-color: #fffefa;
@@ -406,7 +405,7 @@ body {
     gap: 14px;
 }
 
-.descripcin8 {
+.gestin-del-catlogo .descripcin8{
     flex: 1;
     position: relative;
     font-size: 15px;
@@ -414,7 +413,7 @@ body {
     color: #728078;
 }
 
-.buscar-y-filtrar-libros {
+.gestin-del-catlogo .buscar-y-filtrar-libros{
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -422,7 +421,7 @@ body {
     gap: 14px;
 }
 
-.campo {
+.gestin-del-catlogo .campo{
     flex: 1;
     overflow: hidden;
     display: flex;
@@ -431,7 +430,7 @@ body {
     color: #728078;
 }
 
-.entrada {
+.gestin-del-catlogo .entrada{
     align-self: stretch;
     border-radius: 6px;
     background-color: #fffefa;
@@ -445,13 +444,13 @@ body {
     min-height: 42px;
 }
 
-.search-icon {
+.gestin-del-catlogo .search-icon{
     height: 18px;
     width: 18px;
     position: relative;
 }
 
-.campo2 {
+.gestin-del-catlogo .campo2{
     width: 204px;
     overflow: hidden;
     flex-shrink: 0;
@@ -460,13 +459,13 @@ body {
     align-items: flex-start;
 }
 
-.chevron-down-icon {
+.gestin-del-catlogo .chevron-down-icon{
     height: 16px;
     width: 16px;
     position: relative;
 }
 
-.campo3 {
+.gestin-del-catlogo .campo3{
     width: 220px;
     overflow: hidden;
     flex-shrink: 0;
@@ -475,7 +474,7 @@ body {
     align-items: flex-start;
 }
 
-.tabla-de-libros {
+.gestin-del-catlogo .tabla-de-libros{
     align-self: stretch;
     border-radius: 10px;
     background-color: #fffefa;
@@ -487,7 +486,7 @@ body {
     align-items: flex-start;
 }
 
-.encabezados-de-tabla {
+.gestin-del-catlogo .encabezados-de-tabla{
     align-self: stretch;
     height: 43px;
     background-color: #eeeadb;
@@ -501,7 +500,7 @@ body {
     font-size: 13px;
 }
 
-.etiqueta10 {
+.gestin-del-catlogo .etiqueta10{
     width: 66px;
     position: relative;
     line-height: 135%;
@@ -510,7 +509,7 @@ body {
     flex-shrink: 0;
 }
 
-.etiqueta11 {
+.gestin-del-catlogo .etiqueta11{
     width: 104px;
     position: relative;
     line-height: 135%;
@@ -519,7 +518,7 @@ body {
     flex-shrink: 0;
 }
 
-.etiqueta12 {
+.gestin-del-catlogo .etiqueta12{
     width: 96px;
     position: relative;
     line-height: 135%;
@@ -528,7 +527,7 @@ body {
     flex-shrink: 0;
 }
 
-.etiqueta13 {
+.gestin-del-catlogo .etiqueta13{
     width: 88px;
     position: relative;
     line-height: 135%;
@@ -537,7 +536,7 @@ body {
     flex-shrink: 0;
 }
 
-.etiqueta14 {
+.gestin-del-catlogo .etiqueta14{
     width: 226px;
     position: relative;
     line-height: 135%;
@@ -546,7 +545,7 @@ body {
     flex-shrink: 0;
 }
 
-.fila-de-libro {
+.gestin-del-catlogo .fila-de-libro{
     align-self: stretch;
     height: 72px;
     background-color: #f0f4ec;
@@ -560,7 +559,7 @@ body {
     gap: 14px;
 }
 
-.identificacin-del-libro {
+.gestin-del-catlogo .identificacin-del-libro{
     flex: 1;
     overflow: hidden;
     display: flex;
@@ -569,7 +568,7 @@ body {
     font-size: 17px;
 }
 
-.portada-abreviada {
+.gestin-del-catlogo .portada-abreviada{
     height: 51px;
     width: 39px;
     border-radius: 3px;
@@ -582,13 +581,13 @@ body {
     justify-content: center;
 }
 
-.sprout-icon {
+.gestin-del-catlogo .sprout-icon{
     width: 23px;
     height: 23px;
     position: relative;
 }
 
-.ttulo-y-autor {
+.gestin-del-catlogo .ttulo-y-autor{
     flex: 1;
     overflow: hidden;
     display: flex;
@@ -597,7 +596,7 @@ body {
     gap: 3px;
 }
 
-.descripcin14 {
+.gestin-del-catlogo .descripcin14{
     align-self: stretch;
     position: relative;
     font-size: 13px;
@@ -605,7 +604,7 @@ body {
     color: #728078;
 }
 
-.descripcin15 {
+.gestin-del-catlogo .descripcin15{
     width: 66px;
     position: relative;
     line-height: 135%;
@@ -613,7 +612,7 @@ body {
     flex-shrink: 0;
 }
 
-.descripcin16 {
+.gestin-del-catlogo .descripcin16{
     width: 104px;
     position: relative;
     line-height: 135%;
@@ -621,7 +620,7 @@ body {
     flex-shrink: 0;
 }
 
-.descripcin17 {
+.gestin-del-catlogo .descripcin17{
     width: 96px;
     position: relative;
     font-size: 14px;
@@ -631,7 +630,7 @@ body {
     flex-shrink: 0;
 }
 
-.estado-de-publicacin {
+.gestin-del-catlogo .estado-de-publicacin{
     width: 88px;
     overflow: hidden;
     flex-shrink: 0;
@@ -642,7 +641,7 @@ body {
     color: #285344;
 }
 
-.etiqueta16 {
+.gestin-del-catlogo .etiqueta16{
     border-radius: 5px;
     background-color: #e6ede3;
     overflow: hidden;
@@ -651,7 +650,7 @@ body {
     padding: 4px 10px;
 }
 
-.acciones-del-libro {
+.gestin-del-catlogo .acciones-del-libro{
     width: 226px;
     overflow: hidden;
     flex-shrink: 0;
@@ -661,7 +660,7 @@ body {
     color: #285344;
 }
 
-.botn2 {
+.gestin-del-catlogo .botn2{
     height: 34px;
     border-radius: 6px;
     background-color: #fffefa;
@@ -675,7 +674,7 @@ body {
     gap: 8px;
 }
 
-.botn3 {
+.gestin-del-catlogo .botn3{
     height: 34px;
     border-radius: 6px;
     background-color: #f6f4ed;
@@ -687,13 +686,13 @@ body {
     box-sizing: border-box;
 }
 
-.trash-2-icon {
+.gestin-del-catlogo .trash-2-icon{
     height: 19px;
     width: 19px;
     position: relative;
 }
 
-.fila-de-libro2 {
+.gestin-del-catlogo .fila-de-libro2{
     align-self: stretch;
     height: 72px;
     background-color: #fffefa;
@@ -707,7 +706,7 @@ body {
     gap: 14px;
 }
 
-.portada-abreviada5 {
+.gestin-del-catlogo .portada-abreviada5{
     height: 51px;
     width: 39px;
     border-radius: 3px;
@@ -720,7 +719,7 @@ body {
     justify-content: center;
 }
 
-.etiqueta36 {
+.gestin-del-catlogo .etiqueta36{
     border-radius: 5px;
     background-color: #f5ebd4;
     overflow: hidden;
@@ -729,7 +728,7 @@ body {
     padding: 4px 10px;
 }
 
-.paginacin-de-la-tabla {
+.gestin-del-catlogo .paginacin-de-la-tabla{
     align-self: stretch;
     height: 58px;
     overflow: hidden;
@@ -744,7 +743,7 @@ body {
     color: #728078;
 }
 
-.pginas {
+.gestin-del-catlogo .pginas{
     overflow: hidden;
     display: flex;
     align-items: flex-start;
@@ -753,7 +752,7 @@ body {
     color: #285344;
 }
 
-.botn15 {
+.gestin-del-catlogo .botn15{
     height: 34px;
     border-radius: 6px;
     background-color: #285344;
@@ -766,7 +765,7 @@ body {
     color: #fff;
 }
 
-.botn16 {
+.gestin-del-catlogo .botn16{
     height: 34px;
     border-radius: 6px;
     background-color: #fffefa;
@@ -779,7 +778,7 @@ body {
     padding: 0px 12px;
 }
 
-.permisos-de-administracin {
+.gestin-del-catlogo .permisos-de-administracin{
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -787,4 +786,103 @@ body {
     gap: 10px;
     font-size: 14px;
     color: #728078;
+}
+
+.gestin-del-catlogo .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+.gestin-del-catlogo .catalog-filter {
+    width: 100%;
+    min-width: 0;
+    color: #263d34;
+    font: inherit;
+}
+
+.gestin-del-catlogo select.catalog-filter {
+    appearance: auto;
+}
+
+.gestin-del-catlogo .catalog-message,
+.gestin-del-catlogo .catalog-empty {
+    align-self: stretch;
+    margin: 0;
+    padding: 12px 16px;
+    border-radius: 6px;
+    background: #e6ede3;
+    color: #285344;
+    font-size: 15px;
+}
+
+.gestin-del-catlogo .catalog-message.is-error {
+    background: #f8e8e4;
+    color: #8d3f32;
+}
+
+.gestin-del-catlogo #book-rows {
+    align-self: stretch;
+}
+
+.gestin-del-catlogo .catalog-cover {
+    width: 39px;
+    height: 51px;
+    flex: 0 0 39px;
+    border-radius: 3px;
+    object-fit: cover;
+}
+
+.gestin-del-catlogo .catalog-delete {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    padding: 0;
+    border: 0;
+    border-radius: 6px;
+    background: transparent;
+    color: #ae6550;
+    cursor: pointer;
+}
+
+.gestin-del-catlogo .catalog-delete:disabled {
+    cursor: wait;
+    opacity: 0.6;
+}
+
+.gestin-del-catlogo .acciones-del-libro > a {
+    color: inherit;
+    text-decoration: none;
+}
+
+@media (max-width: 800px) {
+    .gestin-del-catlogo {
+        padding: 20px 16px;
+    }
+
+    .gestin-del-catlogo .resumen-de-publicacin {
+        flex-wrap: wrap;
+    }
+
+    .gestin-del-catlogo .resumen-del-catlogo {
+        min-width: 180px;
+    }
+
+    .gestin-del-catlogo .buscar-y-filtrar-libros {
+        flex-wrap: wrap;
+    }
+
+    .gestin-del-catlogo .campo2,
+    .gestin-del-catlogo .campo3 {
+        flex: 1 1 160px;
+        width: auto;
+    }
 }

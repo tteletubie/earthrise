@@ -19,15 +19,14 @@
     src: url("../fonts/source-sans-3-700.ttf") format("truetype");
 }
 
-html,
-body {
+.ficha-de-lectura{
     height: 100%;
     margin: 0;
     overflow: hidden;
     line-height: normal;
 }
 
-.detalle-del-libro {
+.ficha-de-lectura .detalle-del-libro{
     width: 100%;
     min-height: 100vh;
     height: 100vh;
@@ -42,7 +41,7 @@ body {
     font-family: 'Source Sans 3';
 }
 
-.navegacin-lateral {
+.ficha-de-lectura .navegacin-lateral{
     align-self: stretch;
     width: 224px;
     background-color: #fffefa;
@@ -58,7 +57,7 @@ body {
     gap: 0px;
 }
 
-.accesos {
+.ficha-de-lectura .accesos{
     align-self: stretch;
     display: flex;
     flex-direction: column;
@@ -66,7 +65,7 @@ body {
     gap: 38px;
 }
 
-.identidad-escolar {
+.ficha-de-lectura .identidad-escolar{
     overflow: hidden;
     display: flex;
     align-items: center;
@@ -74,7 +73,7 @@ body {
     flex-shrink: 0;
 }
 
-.smbolo {
+.ficha-de-lectura .smbolo{
     height: 42px;
     width: 39px;
     border-radius: 6px;
@@ -87,13 +86,13 @@ body {
     justify-content: center;
 }
 
-.book-open-icon {
+.ficha-de-lectura .book-open-icon{
     width: 25px;
     height: 25px;
     position: relative;
 }
 
-.nombre {
+.ficha-de-lectura .nombre{
     overflow: hidden;
     display: flex;
     flex-direction: column;
@@ -101,19 +100,19 @@ body {
     gap: 1px;
 }
 
-.subttulo {
+.ficha-de-lectura .subttulo{
     position: relative;
     line-height: 135%;
 }
 
-.descripcin {
+.ficha-de-lectura .descripcin{
     position: relative;
     font-size: 12px;
     line-height: 135%;
     color: #728078;
 }
 
-.men {
+.ficha-de-lectura .men{
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -125,14 +124,14 @@ body {
     color: #728078;
 }
 
-.etiqueta {
+.ficha-de-lectura .etiqueta{
     align-self: stretch;
     position: relative;
     line-height: 135%;
     font-weight: 600;
 }
 
-.opcin-de-navegacin {
+.ficha-de-lectura .opcin-de-navegacin{
     align-self: stretch;
     height: 46px;
     border-radius: 6px;
@@ -149,20 +148,20 @@ body {
     color: #263d34;
 }
 
-.library-icon {
+.ficha-de-lectura .library-icon{
     height: 20px;
     width: 20px;
     position: relative;
 }
 
-.etiqueta2 {
+.ficha-de-lectura .etiqueta2{
     flex: 1;
     position: relative;
     line-height: 135%;
     font-weight: 600;
 }
 
-.sesin {
+.ficha-de-lectura .sesin{
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -173,7 +172,7 @@ body {
     color: #263d34;
 }
 
-.informacin-de-la-escuela {
+.ficha-de-lectura .informacin-de-la-escuela{
     align-self: stretch;
     border-radius: 6px;
     background-color: #f6f4ed;
@@ -185,13 +184,13 @@ body {
     gap: 6px;
 }
 
-.school-icon {
+.ficha-de-lectura .school-icon{
     width: 22px;
     height: 22px;
     position: relative;
 }
 
-.descripcin2 {
+.ficha-de-lectura .descripcin2{
     align-self: stretch;
     position: relative;
     font-size: 12px;
@@ -199,7 +198,7 @@ body {
     color: #728078;
 }
 
-.usuario {
+.ficha-de-lectura .usuario{
     overflow: hidden;
     display: flex;
     align-items: center;
@@ -207,7 +206,7 @@ body {
     font-size: 13px;
 }
 
-.iniciales {
+.ficha-de-lectura .iniciales{
     height: 36px;
     width: 36px;
     border-radius: 18px;
@@ -220,7 +219,7 @@ body {
     justify-content: center;
 }
 
-.cuenta {
+.ficha-de-lectura .cuenta{
     overflow: hidden;
     display: flex;
     flex-direction: column;
@@ -229,13 +228,13 @@ body {
     font-size: 14px;
 }
 
-.etiqueta5 {
+.ficha-de-lectura .etiqueta5{
     position: relative;
     line-height: 135%;
     font-weight: 600;
 }
 
-.cerrar-sesin {
+.ficha-de-lectura .cerrar-sesin{
     overflow: hidden;
     display: flex;
     align-items: center;
@@ -243,13 +242,13 @@ body {
     color: #728078;
 }
 
-.log-out-icon {
+.ficha-de-lectura .log-out-icon{
     height: 17px;
     width: 17px;
     position: relative;
 }
 
-.rea-de-trabajo {
+.ficha-de-lectura .rea-de-trabajo{
     align-self: stretch;
     flex: 1;
     overflow: hidden;
@@ -260,7 +259,7 @@ body {
     color: #728078;
 }
 
-.barra-superior {
+.ficha-de-lectura .barra-superior{
     align-self: stretch;
     height: 74px;
     border-bottom: 1px solid #dddcd1;
@@ -274,13 +273,13 @@ body {
     gap: 20px;
 }
 
-.descripcin5 {
+.ficha-de-lectura .descripcin5{
     position: relative;
     line-height: 135%;
     white-space: pre-wrap;
 }
 
-.etiqueta6 {
+.ficha-de-lectura .etiqueta6{
     border-radius: 5px;
     background-color: #eeeadb;
     overflow: hidden;
@@ -291,7 +290,7 @@ body {
     color: #285344;
 }
 
-.ficha-de-lectura {
+.ficha-de-lectura{
     align-self: stretch;
     flex: 1;
     overflow: hidden;
@@ -303,7 +302,7 @@ body {
     color: #285344;
 }
 
-.volver-al-catlogo {
+.ficha-de-lectura .volver-al-catlogo{
     overflow: hidden;
     display: flex;
     align-items: center;
@@ -311,7 +310,7 @@ body {
     cursor: pointer;
 }
 
-.presentacin-del-libro {
+.ficha-de-lectura .presentacin-del-libro{
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -321,7 +320,7 @@ body {
     color: #263d34;
 }
 
-.portada-y-coleccin {
+.ficha-de-lectura .portada-y-coleccin{
     width: 294px;
     overflow: hidden;
     flex-shrink: 0;
@@ -331,7 +330,7 @@ body {
     gap: 14px;
 }
 
-.portada-del-libro {
+.ficha-de-lectura .portada-del-libro{
     width: 294px;
     height: 414px;
     border-radius: 5px;
@@ -343,7 +342,7 @@ body {
     align-items: flex-start;
 }
 
-.datos-de-portada {
+.ficha-de-lectura .datos-de-portada{
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -353,13 +352,13 @@ body {
     gap: 5px;
 }
 
-.ttulo {
+.ficha-de-lectura .ttulo{
     align-self: stretch;
     position: relative;
     line-height: 108%;
 }
 
-.descripcin6 {
+.ficha-de-lectura .descripcin6{
     align-self: stretch;
     position: relative;
     font-size: 13px;
@@ -367,7 +366,7 @@ body {
     color: #285344;
 }
 
-.ilustracin-del-cuento {
+.ficha-de-lectura .ilustracin-del-cuento{
     align-self: stretch;
     flex: 1;
     position: relative;
@@ -377,7 +376,7 @@ body {
     object-fit: cover;
 }
 
-.descripcin7 {
+.ficha-de-lectura .descripcin7{
     align-self: stretch;
     position: relative;
     font-size: 13px;
@@ -386,7 +385,7 @@ body {
     text-align: center;
 }
 
-.informacin-y-acciones {
+.ficha-de-lectura .informacin-y-acciones{
     flex: 1;
     overflow: hidden;
     display: flex;
@@ -397,7 +396,7 @@ body {
     color: #285344;
 }
 
-.ttulo-y-autora {
+.ficha-de-lectura .ttulo-y-autora{
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -406,14 +405,14 @@ body {
     gap: 10px;
 }
 
-.clasificacin {
+.ficha-de-lectura .clasificacin{
     overflow: hidden;
     display: flex;
     align-items: flex-start;
     gap: 8px;
 }
 
-.etiqueta9 {
+.ficha-de-lectura .etiqueta9{
     border-radius: 5px;
     background-color: #e6ede3;
     overflow: hidden;
@@ -422,7 +421,7 @@ body {
     padding: 4px 10px;
 }
 
-.etiqueta11 {
+.ficha-de-lectura .etiqueta11{
     border-radius: 5px;
     background-color: #eeeadb;
     overflow: hidden;
@@ -431,7 +430,7 @@ body {
     padding: 4px 10px;
 }
 
-.etiqueta13 {
+.ficha-de-lectura .etiqueta13{
     border-radius: 5px;
     background-color: #f5ebd4;
     overflow: hidden;
@@ -440,7 +439,7 @@ body {
     padding: 4px 10px;
 }
 
-.ttulo2 {
+.ficha-de-lectura .ttulo2{
     align-self: stretch;
     position: relative;
     font-size: 43px;
@@ -448,7 +447,7 @@ body {
     color: #263d34;
 }
 
-.descripcin8 {
+.ficha-de-lectura .descripcin8{
     align-self: stretch;
     position: relative;
     font-size: 17px;
@@ -456,7 +455,7 @@ body {
     color: #728078;
 }
 
-.descripcin9 {
+.ficha-de-lectura .descripcin9{
     align-self: stretch;
     position: relative;
     font-size: 18px;
@@ -464,7 +463,7 @@ body {
     color: #263d34;
 }
 
-.datos-de-la-sesin {
+.ficha-de-lectura .datos-de-la-sesin{
     align-self: stretch;
     border-radius: 6px;
     background-color: #fffefa;
@@ -478,7 +477,7 @@ body {
     color: #263d34;
 }
 
-.dato-de-lectura {
+.ficha-de-lectura .dato-de-lectura{
     flex: 1;
     overflow: hidden;
     display: flex;
@@ -486,7 +485,7 @@ body {
     gap: 10px;
 }
 
-.dato {
+.ficha-de-lectura .dato{
     overflow: hidden;
     display: flex;
     flex-direction: column;
@@ -494,14 +493,14 @@ body {
     gap: 2px;
 }
 
-.descripcin10 {
+.ficha-de-lectura .descripcin10{
     position: relative;
     font-size: 13px;
     line-height: 135%;
     color: #728078;
 }
 
-.acciones-de-lectura {
+.ficha-de-lectura .acciones-de-lectura{
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -510,7 +509,7 @@ body {
     font-size: 15px;
 }
 
-.botn {
+.ficha-de-lectura .botn{
     height: 42px;
     border-radius: 6px;
     background-color: #fffefa;
@@ -524,7 +523,7 @@ body {
     gap: 8px;
 }
 
-.botn2 {
+.ficha-de-lectura .botn2{
     height: 42px;
     border-radius: 6px;
     background-color: #285344;
@@ -539,7 +538,7 @@ body {
     color: #fff;
 }
 
-.informacin-de-proyeccin {
+.ficha-de-lectura .informacin-de-proyeccin{
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -549,19 +548,19 @@ body {
     color: #728078;
 }
 
-.monitor-icon {
+.ficha-de-lectura .monitor-icon{
     height: 16px;
     width: 16px;
     position: relative;
 }
 
-.descripcin13 {
+.ficha-de-lectura .descripcin13{
     flex: 1;
     position: relative;
     line-height: 135%;
 }
 
-.preparacin-de-la-sesin {
+.ficha-de-lectura .preparacin-de-la-sesin{
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -570,7 +569,7 @@ body {
     font-size: 14px;
 }
 
-.actividad-asociada {
+.ficha-de-lectura .actividad-asociada{
     flex: 1;
     border-radius: 10px;
     background-color: #fffefa;
@@ -583,7 +582,7 @@ body {
     gap: 15px;
 }
 
-.encabezado-de-actividad {
+.ficha-de-lectura .encabezado-de-actividad{
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -592,7 +591,7 @@ body {
     gap: 20px;
 }
 
-.etiqueta21 {
+.ficha-de-lectura .etiqueta21{
     border-radius: 5px;
     background-color: #e6ede3;
     overflow: hidden;
@@ -602,7 +601,7 @@ body {
     font-size: 13px;
 }
 
-.subttulo2 {
+.ficha-de-lectura .subttulo2{
     align-self: stretch;
     position: relative;
     font-size: 25px;
@@ -611,7 +610,7 @@ body {
     color: #263d34;
 }
 
-.descripcin14 {
+.ficha-de-lectura .descripcin14{
     align-self: stretch;
     position: relative;
     font-size: 16px;
@@ -619,7 +618,7 @@ body {
     color: #728078;
 }
 
-.botn3 {
+.ficha-de-lectura .botn3{
     height: 34px;
     border-radius: 6px;
     background-color: #fffefa;
@@ -635,7 +634,7 @@ body {
     font-size: 15px;
 }
 
-.orientacin-para-el-maestro {
+.ficha-de-lectura .orientacin-para-el-maestro{
     flex: 1;
     border-radius: 10px;
     background-color: #e6ede3;
@@ -649,7 +648,7 @@ body {
     color: #263d34;
 }
 
-.preparacin {
+.ficha-de-lectura .preparacin{
     align-self: stretch;
     overflow: hidden;
     display: flex;
@@ -657,14 +656,14 @@ body {
     gap: 10px;
 }
 
-.descripcin15 {
+.ficha-de-lectura .descripcin15{
     align-self: stretch;
     position: relative;
     font-size: 17px;
     line-height: 150%;
 }
 
-.etiqueta24 {
+.ficha-de-lectura .etiqueta24{
     align-self: stretch;
     position: relative;
     font-size: 14px;
@@ -673,7 +672,7 @@ body {
     color: #285344;
 }
 
-.descripcin16 {
+.ficha-de-lectura .descripcin16{
     align-self: stretch;
     position: relative;
     font-size: 13px;
@@ -684,178 +683,178 @@ body {
 /* Laptop screens: 1025px a 1440px (also 1366×768) */
 @media (min-width: 1025px) and (max-width: 1440px) {
 
-    /* --- Navegación lateral más compacta --- */
-    .navegacin-lateral {
+    /* ---.ficha-de-lectura Navegación lateral más compacta --- */
+    .ficha-de-lectura .navegacin-lateral{
         width: 200px;
         padding: 20px 16px 18px;
     }
 
-    .accesos {
+    .ficha-de-lectura .accesos{
         gap: 24px;
     }
 
-    .identidad-escolar {
+    .ficha-de-lectura .identidad-escolar{
         gap: 9px;
     }
 
-    .smbolo {
+    .ficha-de-lectura .smbolo{
         height: 38px;
         width: 35px;
     }
 
-    .subttulo {
+    .ficha-de-lectura .subttulo{
         font-size: 18px;
     }
 
-    .opcin-de-navegacin {
+    .ficha-de-lectura .opcin-de-navegacin{
         height: 40px;
     }
 
-    .informacin-de-la-escuela {
+    .ficha-de-lectura .informacin-de-la-escuela{
         padding: 11px;
     }
 
-    .sesin {
+    .ficha-de-lectura .sesin{
         gap: 14px;
     }
 
-    .rea-de-trabajo {
+    .ficha-de-lectura .rea-de-trabajo{
         min-width: 0;
         height: 100%;
         overflow-x: hidden;
         overflow-y: auto;
     }
 
-    .barra-superior {
+    .ficha-de-lectura .barra-superior{
         height: 58px;
         padding: 0 28px;
         font-size: 14px;
     }
 
-    .ficha-de-lectura {
+    .ficha-de-lectura{
         flex: none;
         overflow: visible;
         padding: 20px 28px 28px;
         gap: 16px;
     }
 
-    .presentacin-del-libro {
+    .ficha-de-lectura .presentacin-del-libro{
         gap: 28px;
         min-width: 0;
     }
 
-    .portada-y-coleccin {
+    .ficha-de-lectura .portada-y-coleccin{
         width: 230px;
         gap: 10px;
     }
 
-    .portada-del-libro {
+    .ficha-de-lectura .portada-del-libro{
         width: 230px;
         height: 324px;
     }
 
-    .datos-de-portada {
+    .ficha-de-lectura .datos-de-portada{
         padding: 14px 16px 8px;
         gap: 4px;
     }
 
-    .ttulo {
+    .ficha-de-lectura .ttulo{
         font-size: 24px;
     }
 
-    .descripcin6 {
+    .ficha-de-lectura .descripcin6{
         font-size: 12px;
     }
 
-    .descripcin7 {
+    .ficha-de-lectura .descripcin7{
         font-size: 12px;
     }
 
-    .informacin-y-acciones {
+    .ficha-de-lectura .informacin-y-acciones{
         min-width: 0;
         gap: 14px;
     }
 
-    .ttulo-y-autora {
+    .ficha-de-lectura .ttulo-y-autora{
         gap: 8px;
     }
 
-    .ttulo2 {
+    .ficha-de-lectura .ttulo2{
         font-size: 34px;
     }
 
-    .descripcin8 {
+    .ficha-de-lectura .descripcin8{
         font-size: 15px;
     }
 
-    .descripcin9 {
+    .ficha-de-lectura .descripcin9{
         font-size: 16px;
         line-height: 145%;
     }
 
-    .datos-de-la-sesin {
+    .ficha-de-lectura .datos-de-la-sesin{
         padding: 14px;
         gap: 14px;
         font-size: 17px;
     }
 
-    .dato-de-lectura {
+    .ficha-de-lectura .dato-de-lectura{
         min-width: 0;
         gap: 8px;
     }
 
-    .descripcin10 {
+    .ficha-de-lectura .descripcin10{
         font-size: 12px;
     }
 
-    .acciones-de-lectura {
+    .ficha-de-lectura .acciones-de-lectura{
         gap: 10px;
     }
 
-    .botn,
-    .botn2 {
+    .ficha-de-lectura .botn,
+.ficha-de-lectura .botn2{
         height: 38px;
         padding: 0 14px;
     }
 
-    .informacin-de-proyeccin {
+    .ficha-de-lectura .informacin-de-proyeccin{
         font-size: 13px;
     }
 
-    .preparacin-de-la-sesin {
+    .ficha-de-lectura .preparacin-de-la-sesin{
         gap: 16px;
         min-width: 0;
     }
 
-    .actividad-asociada,
-    .orientacin-para-el-maestro {
+    .ficha-de-lectura .actividad-asociada,
+.ficha-de-lectura .orientacin-para-el-maestro{
         min-width: 0;
         padding: 18px;
         gap: 12px;
     }
 
-    .subttulo2 {
+    .ficha-de-lectura .subttulo2{
         font-size: 21px;
     }
 
-    .descripcin14 {
+    .ficha-de-lectura .descripcin14{
         font-size: 14px;
     }
 
-    .orientacin-para-el-maestro {
+    .ficha-de-lectura .orientacin-para-el-maestro{
         font-size: 19px;
     }
 
-    .descripcin15 {
+    .ficha-de-lectura .descripcin15{
         font-size: 15px;
         line-height: 145%;
     }
 
-    .descripcin16 {
+    .ficha-de-lectura .descripcin16{
         font-size: 12px;
     }
 
-    .botn3 {
+    .ficha-de-lectura .botn3{
         height: 32px;
         font-size: 14px;
     }
@@ -863,29 +862,29 @@ body {
 
 /* Shorter screens (like 768px with navigation bar) */
 @media (max-height: 800px) and (min-width: 1025px) {
-    .barra-superior {
+    .ficha-de-lectura .barra-superior{
         height: 52px;
     }
 
-    .ficha-de-lectura {
+    .ficha-de-lectura{
         padding-top: 16px;
         gap: 14px;
     }
 
-    .portada-y-coleccin,
-    .portada-del-libro {
+    .ficha-de-lectura .portada-y-coleccin,
+.ficha-de-lectura .portada-del-libro{
         width: 210px;
     }
 
-    .portada-del-libro {
+    .ficha-de-lectura .portada-del-libro{
         height: 296px;
     }
 
-    .ttulo2 {
+    .ficha-de-lectura .ttulo2{
         font-size: 30px;
     }
 
-    .descripcin9 {
+    .ficha-de-lectura .descripcin9{
         font-size: 15px;
     }
 }

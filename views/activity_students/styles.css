@@ -534,3 +534,21 @@
 .actividad-en-proyeccin .siguiente-pregunta .subttulo{
     font-size: 15px;
 }
+
+.actividad-en-proyeccin [hidden]{
+    display: none !important;
+}
+
+.actividad-en-proyeccin .mostrar-respuesta-de-apoyo{
+    cursor: pointer;
+    font: inherit;
+}
+
+.actividad-en-proyeccin .respuesta-de-apoyo-oculta-al:not([hidden]){
+    display: flex;
+}
+
+.actividad-en-proyeccin .siguiente-pregunta[aria-disabled="true"]{
+    opacity: 0.55;
+    cursor: default;
+}
