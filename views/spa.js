@@ -14,7 +14,7 @@
       loadSharedFonts: true
     },
     '#books-admin': {
-      template: 'admin/books_admin/books_admin.html',
+      template: 'admin/books_admin/books_admin.njk',
       stylesheet: 'views/admin/books_admin/styles.css',
       controller: 'booksAdmin',
       loadSharedFonts: true
