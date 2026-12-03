@@ -69,9 +69,67 @@
         const readingMessage = app.querySelector('#reading-message');
         const readingView = app.querySelector('.lectura-en-proyeccin');
         let currentPage = 0;
+        let pageTurnAudioContext;
+
+        const playPageTurnSound = () => {
+            if (!window.AudioContext) return;
+
+            pageTurnAudioContext ??= new window.AudioContext();
+            if (pageTurnAudioContext.state === 'suspended') {
+                pageTurnAudioContext.resume().catch((error) => {
+                    console.warn('No se pudo reproducir el sonido de cambio de página.', error);
+                });
+            }
+
+            const duration = 0.48;
+            const startTime = pageTurnAudioContext.currentTime;
+            const buffer = pageTurnAudioContext.createBuffer(
+                1,
+                Math.ceil(pageTurnAudioContext.sampleRate * duration),
+                pageTurnAudioContext.sampleRate,
+            );
+            const samples = buffer.getChannelData(0);
+            let lowNoise = 0;
+            let midNoise = 0;
+            for (let sample = 0; sample < samples.length; sample += 1) {
+                const whiteNoise = Math.random() * 2 - 1;
+                lowNoise += 0.025 * (whiteNoise - lowNoise);
+                midNoise += 0.16 * (whiteNoise - midNoise);
+                samples[sample] = lowNoise * 0.7 + (midNoise - lowNoise) * 0.8
+                    + (whiteNoise - midNoise) * 0.25;
+            }
+
+            const addRustle = (offset, length, volumeLevel, highPass) => {
+                const source = pageTurnAudioContext.createBufferSource();
+                const filter = pageTurnAudioContext.createBiquadFilter();
+                const volume = pageTurnAudioContext.createGain();
+                const layerStart = startTime + offset;
+                source.buffer = buffer;
+                filter.type = highPass ? 'highpass' : 'bandpass';
+                filter.frequency.setValueAtTime(highPass ? 2600 : 1500, layerStart);
+                filter.frequency.linearRampToValueAtTime(highPass ? 1100 : 550, layerStart + length);
+                filter.Q.value = 0.55;
+                volume.gain.setValueAtTime(0.0001, layerStart);
+                volume.gain.linearRampToValueAtTime(volumeLevel, layerStart + length * 0.1);
+                volume.gain.linearRampToValueAtTime(volumeLevel * 0.4, layerStart + length * 0.55);
+                volume.gain.exponentialRampToValueAtTime(0.0001, layerStart + length);
+                source.connect(filter);
+                filter.connect(volume);
+                volume.connect(pageTurnAudioContext.destination);
+                source.start(layerStart);
+                source.stop(layerStart + length);
+            };
+
+            addRustle(0, duration, 0.18, false);
+            addRustle(0.11, 0.3, 0.09, true);
+        };
 
         const showPage = (index) => {
+            const previousPage = currentPage;
             currentPage = Math.max(0, Math.min(manualPages.length - 1, index));
+            if (currentPage !== previousPage) {
+                playPageTurnSound();
+            }
             manualPages.forEach((page, pageIndex) => {
                 page.hidden = pageIndex !== currentPage;
             });
