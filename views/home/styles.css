@@ -718,11 +718,31 @@
     gap: 11px;
 }
 
+.catlogo-de-lecturas .libro-disponible:nth-child(4n + 1) {
+    --book-accent-background: #e6ede3;
+    --book-accent-foreground: #285344;
+}
+
+.catlogo-de-lecturas .libro-disponible:nth-child(4n + 2) {
+    --book-accent-background: #f5ebd4;
+    --book-accent-foreground: #6b5422;
+}
+
+.catlogo-de-lecturas .libro-disponible:nth-child(4n + 3) {
+    --book-accent-background: #f5e8e0;
+    --book-accent-foreground: #754b48;
+}
+
+.catlogo-de-lecturas .libro-disponible:nth-child(4n) {
+    --book-accent-background: #e5edef;
+    --book-accent-foreground: #385760;
+}
+
 .catlogo-de-lecturas .presentacin-de-portada {
     align-self: stretch;
     height: 250px;
     border-radius: 5px;
-    background-color: #f6f4ed;
+    background-color: var(--book-accent-background, #f6f4ed);
     overflow: hidden;
     flex-shrink: 0;
     display: flex;
@@ -737,7 +757,7 @@
     width: 160px;
     height: 230px;
     border-radius: 5px;
-    background-color: #e6ede3;
+    background-color: var(--book-accent-background, #e6ede3);
     overflow: hidden;
     flex-shrink: 0;
     display: flex;
@@ -759,6 +779,7 @@
     align-self: stretch;
     position: relative;
     line-height: 108%;
+    color: var(--book-accent-foreground, #285344);
 }
 
 .catlogo-de-lecturas .descripcin12 {
@@ -766,7 +787,7 @@
     position: relative;
     font-size: 11px;
     line-height: 135%;
-    color: #285344;
+    color: var(--book-accent-foreground, #285344);
 }
 
 .catlogo-de-lecturas .ilustracin-del-cuento {
