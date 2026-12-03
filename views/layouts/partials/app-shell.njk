@@ -12,7 +12,7 @@
         </div>
         <nav class="men" aria-label="Navegación principal">
             <div class="etiqueta">ESPACIO ESCOLAR</div>
-            {% if shell.activeNav == "books" %}
+            {% if shell.activeNav == "books" or shell.activeNav == "activities" %}
             <a class="opcin-de-navegacin" href="#admin" aria-label="Volver a la biblioteca">
                 <i class="library-icon" data-lucide="library" aria-hidden="true"></i>
                 <div class="etiqueta2">Biblioteca</div>
@@ -33,6 +33,19 @@
             <a class="opcin-de-navegacin-admin" href="#books-admin" aria-label="Administrar libros">
                 <i class="library-icon" data-lucide="book-open" aria-hidden="true"></i>
                 <div class="etiqueta2">Administrar libros</div>
+            </a>
+                {% endif %}
+            {% endif %}
+            {% if shell.showBooksLink %}
+                {% if shell.activeNav == "activities" %}
+            <div class="opcin-de-navegacin2" aria-current="page">
+                <i class="library-icon" data-lucide="list-checks" aria-hidden="true"></i>
+                <div class="etiqueta2">Administrar actividades</div>
+            </div>
+                {% else %}
+            <a class="opcin-de-navegacin-admin" href="#activities-admin" aria-label="Administrar actividades">
+                <i class="library-icon" data-lucide="list-checks" aria-hidden="true"></i>
+                <div class="etiqueta2">Administrar actividades</div>
             </a>
                 {% endif %}
             {% endif %}

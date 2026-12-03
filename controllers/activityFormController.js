@@ -244,14 +244,17 @@
         const form = app.querySelector('#book-form');
         const activitySection = app.querySelector('#activity-section');
         const activityRemoved = app.querySelector('#activity-removed');
+        const bookFields = app.querySelector('[data-book-fields]');
         const saveButton = app.querySelector('#save-book');
         const pagesField = form.elements.namedItem('paginas');
         const pdfSource = app.querySelector('#book-pdf-source');
         const manualPagesEditor = app.querySelector('#manual-pages-editor');
         const manualModeRadios = [...app.querySelectorAll('[name="book-source-mode"]')];
         const bookId = params.get('bookId');
+        const activityMode = params.get('mode') === 'activity';
         let activityEnabled = true;
         let manualPages = [];
+        app.classList.toggle('activity-only-editor', activityMode);
         saveButton.disabled = true;
         saveButton.querySelector('.etiqueta5').textContent = 'Cargando…';
 
@@ -277,16 +280,27 @@
         const setActivityEnabled = (enabled) => {
             activityEnabled = enabled;
             activitySection.hidden = !enabled;
-            activityRemoved.hidden = enabled;
+            activityRemoved.hidden = !activityMode || enabled;
             activitySection.querySelectorAll('input, textarea, select, button').forEach((field) => {
                 field.disabled = !enabled;
             });
         };
 
-        const load = async () => {
-            const optionsResult = await window.api.catalog.getOptions();
-            if (!optionsResult.success) throw new Error(optionsResult.error);
+        if (activityMode) {
+            bookFields.hidden = true;
+            bookFields.querySelectorAll('input, textarea, select, button').forEach((field) => {
+                field.disabled = true;
+            });
+            app.querySelector('#book-state-badge').hidden = true;
+            setActivityEnabled(true);
+            saveButton.querySelector('.etiqueta5').textContent = 'Cargando…';
+        } else {
+            bookFields.hidden = false;
+            app.querySelector('#book-state-badge').hidden = false;
+            setActivityEnabled(false);
+        }
 
+        const load = async () => {
             let book = null;
             if (bookId) {
                 const bookResult = await window.api.catalog.get(bookId);
@@ -294,20 +308,68 @@
                 book = bookResult.data;
             }
 
-            fillOptions(form.elements.namedItem('id_grado'), optionsResult.data.grades,
-                'Selecciona un grado', book?.id_grado);
-            fillOptions(form.elements.namedItem('id_categoria'), optionsResult.data.categories,
-                'Selecciona una categoría', book?.id_categoria);
+            if (activityMode && !book) {
+                throw new Error('Selecciona un libro para administrar su actividad.');
+            }
+
+            if (!activityMode) {
+                const optionsResult = await window.api.catalog.getOptions();
+                if (!optionsResult.success) throw new Error(optionsResult.error);
+                fillOptions(form.elements.namedItem('id_grado'), optionsResult.data.grades,
+                    'Selecciona un grado', book?.id_grado);
+                fillOptions(form.elements.namedItem('id_categoria'), optionsResult.data.categories,
+                    'Selecciona una categoría', book?.id_categoria);
+            }
 
             if (!book) {
-                app.querySelector('#editor-title').textContent = 'Agregar libro y actividad';
+                app.querySelector('#editor-title').textContent = 'Agregar libro';
+                app.querySelector('#editor-subtitle').textContent = 'Completa los datos del libro.';
                 saveButton.querySelector('.etiqueta5').textContent = 'Guardar libro';
-                addQuestion(app);
+                bookFields.hidden = false;
+                bookFields.querySelectorAll('input, textarea, select, button').forEach((field) => {
+                    field.disabled = false;
+                });
+                app.querySelector('#book-state-badge').hidden = false;
+                setActivityEnabled(false);
                 updateSourceMode();
                 return;
             }
 
-            app.querySelector('#editor-title').textContent = 'Editar libro y actividad';
+            app.querySelector('#editor-title').textContent = activityMode ? 'Administrar actividad' : 'Editar libro';
+            app.querySelector('#editor-subtitle').textContent = activityMode
+                ? `Actividad del libro: ${book.titulo}`
+                : 'Actualiza los datos y la publicación de este libro.';
+            if (activityMode) {
+                bookFields.hidden = true;
+                bookFields.querySelectorAll('input, textarea, select, button').forEach((field) => {
+                    field.disabled = true;
+                });
+                app.querySelector('#book-state-badge').hidden = true;
+                setActivityEnabled(true);
+                saveButton.querySelector('.etiqueta5').textContent = 'Guardar actividad';
+            } else {
+                bookFields.hidden = false;
+                bookFields.querySelectorAll('input, textarea, select, button').forEach((field) => {
+                    field.disabled = false;
+                });
+                app.querySelector('#book-state-badge').hidden = false;
+                activityRemoved.hidden = true;
+                setActivityEnabled(false);
+                saveButton.querySelector('.etiqueta5').textContent = 'Guardar cambios';
+            }
+
+            if (activityMode) {
+                if (book.activity) {
+                    setField(form, 'activity-title', book.activity.titulo);
+                    setField(form, 'activity-minutes', book.activity.minutos);
+                    setField(form, 'activity-instructions', book.activity.instrucciones);
+                    book.activity.preguntas.forEach((question) => addQuestion(app, question));
+                } else {
+                    addQuestion(app);
+                }
+                return;
+            }
+
             setField(form, 'titulo', book.titulo);
             setField(form, 'autor', book.autor);
             setField(form, 'ilustrador', book.ilustrador);
@@ -331,15 +393,6 @@
             });
             renderManualPages(app, manualPages.length, manualPages);
             updateSourceMode();
-
-            if (book.activity) {
-                setField(form, 'activity-title', book.activity.titulo);
-                setField(form, 'activity-minutes', book.activity.minutos);
-                setField(form, 'activity-instructions', book.activity.instrucciones);
-                book.activity.preguntas.forEach((question) => addQuestion(app, question));
-            } else {
-                addQuestion(app);
-            }
         };
 
         form.elements.namedItem('estado').addEventListener('change', (event) => {
@@ -357,7 +410,9 @@
             setActivityEnabled(false);
         });
         app.querySelector('#restore-activity').addEventListener('click', () => setActivityEnabled(true));
-        app.querySelector('#cancelar-actividad').addEventListener('click', () => navigate('#books-admin'));
+        app.querySelector('#cancelar-actividad').addEventListener('click', () => {
+            navigate(activityMode ? '#activities-admin' : '#books-admin');
+        });
         manualModeRadios.forEach((radio) => radio.addEventListener('change', updateSourceMode));
         pagesField.addEventListener('change', () => {
             if (!isManualMode()) return;
@@ -380,6 +435,37 @@
             if (!form.reportValidity()) return;
 
             const fields = new FormData(form);
+            if (activityMode) {
+                const questions = [...app.querySelectorAll('#question-list .editor-de-pregunta')].map((card) => ({
+                    enunciado: card.querySelector('.question-prompt').value,
+                    respuesta: card.querySelector('.question-answer').value,
+                    tipo: card.querySelector('.question-type').value
+                }));
+                const activity = activityEnabled ? {
+                    titulo: fields.get('activity-title'),
+                    instrucciones: fields.get('activity-instructions'),
+                    minutos: fields.get('activity-minutes'),
+                    preguntas: questions
+                } : null;
+                saveButton.disabled = true;
+                const originalText = saveButton.querySelector('.etiqueta5').textContent;
+                saveButton.querySelector('.etiqueta5').textContent = 'Guardando…';
+                try {
+                    const result = await window.api.catalog.saveActivity(bookId, activity);
+                    if (!result.success) {
+                        showMessage(app, result.error || 'No se pudo guardar la actividad.');
+                        return;
+                    }
+                    navigate('#activities-admin?saved=1');
+                } catch (error) {
+                    showMessage(app, error.message || 'No se pudo guardar la actividad.');
+                } finally {
+                    saveButton.disabled = false;
+                    saveButton.querySelector('.etiqueta5').textContent = originalText;
+                }
+                return;
+            }
+
             const contentType = fields.get('book-source-mode');
             const pages = contentType === 'manual' ? collectManualPages(app) : [];
             if (contentType === 'manual') {
@@ -398,17 +484,6 @@
                 showMessage(app, 'Selecciona el archivo PDF del libro.');
                 return;
             }
-            const questions = [...app.querySelectorAll('#question-list .editor-de-pregunta')].map((card) => ({
-                enunciado: card.querySelector('.question-prompt').value,
-                respuesta: card.querySelector('.question-answer').value,
-                tipo: card.querySelector('.question-type').value
-            }));
-            const activity = activityEnabled ? {
-                titulo: fields.get('activity-title'),
-                instrucciones: fields.get('activity-instructions'),
-                minutos: fields.get('activity-minutes'),
-                preguntas: questions
-            } : null;
             const payload = {
                 id_libro: bookId,
                 titulo: fields.get('titulo'),
@@ -423,8 +498,7 @@
                 tipo_contenido: contentType,
                 archivo_url: contentType === 'pdf' ? fields.get('archivo_url') : '',
                 paginas_contenido: pages,
-                portada_url: fields.get('portada_url'),
-                activity
+                portada_url: fields.get('portada_url')
             };
 
             saveButton.disabled = true;
@@ -447,9 +521,6 @@
 
         load().then(() => {
             saveButton.disabled = false;
-            if (params.get('focus') === 'activity') {
-                activitySection.scrollIntoView({ behavior: 'smooth', block: 'start' });
-            }
         }).catch((error) => {
             showMessage(app, error.message || 'No se pudo cargar el formulario.');
             saveButton.disabled = true;

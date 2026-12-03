@@ -20,10 +20,11 @@ contextBridge.exposeInMainWorld('api', {
     list: () => ipcRenderer.invoke('catalog:list'),
     get: (id) => ipcRenderer.invoke('catalog:get', id),
     save: (data) => ipcRenderer.invoke('catalog:save', data),
+    saveActivity: (bookId, data) => ipcRenderer.invoke('catalog:activity-save', bookId, data),
     delete: (id) => ipcRenderer.invoke('catalog:delete', id),
     selectAsset: (type) => ipcRenderer.invoke('catalog:select-asset', type)
   },
   templates: {
-    render: (templateName, bookId) => ipcRenderer.invoke('templates:render', templateName, bookId)
+    render: (templateName, bookId, mode) => ipcRenderer.invoke('templates:render', templateName, bookId, mode)
   }
 });

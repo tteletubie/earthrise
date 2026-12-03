@@ -49,6 +49,16 @@ function registerCatalogController() {
     }
   });
 
+  ipcMain.handle('catalog:activity-save', async (event, bookId, payload) => {
+    try {
+      const activeUser = UserModel.getActiveTeacher();
+      const data = CatalogModel.saveActivity(bookId, payload, activeUser);
+      return { success: true, data };
+    } catch (error) {
+      return { success: false, error: error.message || 'No se pudo guardar la actividad.' };
+    }
+  });
+
   ipcMain.handle('catalog:delete', async (event, id) => {
     try {
       CatalogModel.deleteBook(id);

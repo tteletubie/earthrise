@@ -31,6 +31,10 @@
     font-family: "Source Sans 3";
 }
 
+.edicin-del-material [hidden] {
+    display: none !important;
+}
+
 .edicin-del-material .formulario-de-libro-y-activida {
     width: 100%;
     height: 1080px;
@@ -855,6 +859,10 @@
     align-items: flex-start;
     padding: 18px;
     gap: 12px;
+}
+
+.activity-only-editor .edicin-del-material .edicin-de-la-actividad {
+    width: 100%;
 }
 
 .edicin-del-material .encabezado-de-edicin {

@@ -668,6 +668,16 @@ input {
     color: #285344;
 }
 
+.books-admin-page .etiqueta14,
+.books-admin-page .acciones-del-libro {
+    width: 134px;
+}
+
+.activities-admin-page .etiqueta14,
+.activities-admin-page .acciones-del-libro {
+    width: 168px;
+}
+
 .gestin-del-catlogo .botn2 {
     height: 34px;
     border-radius: 6px;

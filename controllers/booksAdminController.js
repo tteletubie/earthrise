@@ -68,9 +68,6 @@
                 row.append(identity);
                 row.append(element('div', 'descripcin15', book.grado || '—'));
                 row.append(element('div', 'descripcin16', book.categoria || '—'));
-                row.append(element('div', 'descripcin17',
-                    book.id_actividad ? `${book.cantidad_preguntas} preguntas` : 'Sin actividad'));
-
                 const stateWrap = element('div', 'estado-de-publicacin');
                 const stateBadge = element('div', book.estado === 'Publicado' ? 'etiqueta16' : 'etiqueta36');
                 stateBadge.append(element('span', 'etiqueta5', book.estado));
@@ -79,8 +76,6 @@
 
                 const actions = element('div', 'acciones-del-libro');
                 actions.append(actionLink('Editar', 'pencil', `#activity-form?bookId=${book.id_libro}`, 'botn2'));
-                actions.append(actionLink('Actividad', 'list-checks',
-                    `#activity-form?bookId=${book.id_libro}&focus=activity`, 'botn3'));
                 const deleteButton = element('button', 'catalog-delete');
                 deleteButton.type = 'button';
                 deleteButton.setAttribute('aria-label', `Eliminar ${book.titulo}`);

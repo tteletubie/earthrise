@@ -19,6 +19,12 @@
       controller: 'booksAdmin',
       loadSharedFonts: true
     },
+    '#activities-admin': {
+      template: 'admin/activities_admin/activities_admin.njk',
+      stylesheet: 'views/admin/books_admin/styles.css',
+      controller: 'activitiesAdmin',
+      loadSharedFonts: true
+    },
     '#activity-form': {
       template: 'admin/activity_form/activity_form.html',
       stylesheet: 'views/admin/activity_form/styles.css',
@@ -212,7 +218,8 @@
       }
 
       const bookId = new URLSearchParams(query).get('bookId');
-      const result = await window.api.templates.render(route.template, bookId);
+      const mode = new URLSearchParams(query).get('mode');
+      const result = await window.api.templates.render(route.template, bookId, mode);
       if (renderId !== latestRender) return;
       if (!result || result.success !== true) {
         discardViewStylesheet(stylesheetRequest);
@@ -238,6 +245,9 @@
       }
       if (route.controller === 'booksAdmin') {
         window.BooksAdminController?.initialize(app, navigate, new URLSearchParams(query));
+      }
+      if (route.controller === 'activitiesAdmin') {
+        window.ActivitiesAdminController?.initialize(app, navigate, new URLSearchParams(query));
       }
       if (route.controller === 'projection') {
         window.ProjectionController?.initialize(app, navigate, new URLSearchParams(query));

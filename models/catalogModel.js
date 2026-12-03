@@ -189,6 +189,7 @@ function saveBook(payload, activeUser) {
       text: requiredText(page?.texto, `El texto de la página ${index + 1}`, 10000)
     }));
   }
+  const hasActivityPayload = Object.hasOwn(payload, 'activity');
   const activityPayload = payload.activity;
 
   if (!db.prepare('SELECT 1 FROM categoria WHERE id_categoria = ?').get(categoryId)) {
@@ -255,6 +256,10 @@ function saveBook(payload, activeUser) {
       ORDER BY id_actividad DESC LIMIT 1
     `).get(savedBookId);
 
+    if (!hasActivityPayload) {
+      return savedBookId;
+    }
+
     if (activityPayload == null) {
       if (currentActivity) {
         db.prepare('UPDATE actividad SET fecha_eliminacion = CURRENT_TIMESTAMP WHERE id_actividad = ?')
@@ -314,6 +319,80 @@ function saveBook(payload, activeUser) {
   return getBook(savedId);
 }
 
+function saveActivity(bookId, payload, activeUser) {
+  const id = requiredId(bookId, 'El libro');
+  const book = db.prepare(`
+    SELECT id_libro FROM libro
+    WHERE id_libro = ? AND fecha_eliminacion IS NULL
+  `).get(id);
+  if (!book) throw new Error('No se encontró el libro para esta actividad.');
+
+  const ownerId = activeUser?.id_usuario
+    || db.prepare('SELECT id_usuario FROM usuario WHERE es_sistema = 1 ORDER BY id_usuario LIMIT 1').get()?.id_usuario;
+  if (!ownerId) throw new Error('Primero debes registrar un perfil de maestro.');
+
+  const currentActivity = db.prepare(`
+    SELECT id_actividad FROM actividad
+    WHERE id_libro = ? AND fecha_eliminacion IS NULL
+    ORDER BY id_actividad DESC LIMIT 1
+  `).get(id);
+
+  if (payload == null) {
+    if (!currentActivity) return getBook(id);
+    db.prepare('UPDATE actividad SET fecha_eliminacion = CURRENT_TIMESTAMP WHERE id_actividad = ?')
+      .run(currentActivity.id_actividad);
+    return getBook(id);
+  }
+  if (typeof payload !== 'object') throw new Error('Los datos de la actividad no son válidos.');
+
+  const title = requiredText(payload.titulo, 'El título de la actividad', 150);
+  const instructions = requiredText(payload.instrucciones, 'Las instrucciones', 5000);
+  const minutes = optionalPositiveInteger(payload.minutos, 'La duración de la actividad') || 8;
+  if (!Array.isArray(payload.preguntas) || payload.preguntas.length < 1 || payload.preguntas.length > 20) {
+    throw new Error('La actividad debe tener entre 1 y 20 preguntas.');
+  }
+  const questions = payload.preguntas.map((question, index) => {
+    const prompt = requiredText(question?.enunciado, `La pregunta ${index + 1}`, 2000);
+    const answer = optionalText(question?.respuesta, `La respuesta ${index + 1}`, 2000);
+    const type = question?.tipo || 'recordar';
+    if (!questionTypes.has(type)) throw new Error(`El tipo de la pregunta ${index + 1} no es válido.`);
+    return { prompt, answer, type };
+  });
+
+  const save = db.transaction(() => {
+    let activityId;
+    if (currentActivity) {
+      activityId = currentActivity.id_actividad;
+      db.prepare(`
+        UPDATE actividad SET titulo = ?, instrucciones = ?, minutos = ?
+        WHERE id_actividad = ?
+      `).run(title, instructions, minutes, activityId);
+      db.prepare('DELETE FROM pregunta WHERE id_actividad = ?').run(activityId);
+    } else {
+      const result = db.prepare(`
+        INSERT INTO actividad (id_libro, titulo, instrucciones, minutos, id_usuario_creador)
+        VALUES (?, ?, ?, ?, ?)
+      `).run(id, title, instructions, minutes, ownerId);
+      activityId = Number(result.lastInsertRowid);
+    }
+
+    const insertQuestion = db.prepare(`
+      INSERT INTO pregunta (id_actividad, enunciado, tipo, orden)
+      VALUES (?, ?, ?, ?)
+    `);
+    const insertAnswer = db.prepare(`
+      INSERT INTO opcion (id_pregunta, texto, es_correcta, orden)
+      VALUES (?, ?, 0, 1)
+    `);
+    questions.forEach((question, index) => {
+      const result = insertQuestion.run(activityId, question.prompt, question.type, index + 1);
+      if (question.answer) insertAnswer.run(Number(result.lastInsertRowid), question.answer);
+    });
+  });
+  save();
+  return getBook(id);
+}
+
 function deleteBook(id) {
   const bookId = requiredId(id, 'El libro');
   const remove = db.transaction(() => {
@@ -329,4 +408,4 @@ function deleteBook(id) {
   remove();
 }
 
-module.exports = { getBooks, getBook, getCatalogOptions, saveBook, deleteBook };
+module.exports = { getBooks, getBook, getCatalogOptions, saveBook, saveActivity, deleteBook };

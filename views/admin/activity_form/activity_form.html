@@ -4,13 +4,13 @@
     <div class="edicin-del-material">
         <div class="encabezado">
             <div class="ttulo-y-descripcin">
-                <div class="ttulo" id="editor-title">Agregar libro y actividad</div>
-                <div class="descripcin7">Completa los datos del libro y prepara la actividad que lo acompaña.</div>
+                <div class="ttulo" id="editor-title">Agregar libro</div>
+                <div class="descripcin7" id="editor-subtitle">Completa los datos del libro.</div>
             </div>
             <div class="etiqueta8" id="book-state-badge">Borrador</div>
         </div>
         <form id="book-form" class="formulario-completo" novalidate>
-            <section class="datos-del-libro" aria-labelledby="book-data-title">
+            <section class="datos-del-libro" data-book-fields aria-labelledby="book-data-title">
                 <div class="subttulo2" id="book-data-title">Datos del libro</div>
                 <label class="campo">
                     <span class="etiqueta3">Título del libro *</span>
@@ -125,7 +125,8 @@
                 <span>La actividad se quitará cuando guardes los cambios.</span>
                 <button class="botn3" id="restore-activity" type="button">Deshacer</button>
             </div>
-            <section class="edicin-de-la-actividad" id="activity-section" aria-labelledby="activity-title">
+            <section class="edicin-de-la-actividad" id="activity-section" data-activity-fields hidden
+                aria-labelledby="activity-title">
                 <div class="encabezado-de-edicin">
                     <div class="etiqueta5" id="activity-title">Actividad asociada</div>
                     <button class="eliminar-actividad" id="remove-activity" type="button">

@@ -1,11 +1,11 @@
 {% extends "layouts/app.njk" %}
 
 {% block content %}
-    <section class="gestin-del-catlogo">
+    <section class="gestin-del-catlogo books-admin-page">
         <div class="encabezado">
             <div class="ttulo-y-descripcin">
                 <div class="ttulo">Administrar libros</div>
-                <div class="descripcin7">Organiza las lecturas y sus actividades para toda la escuela.</div>
+                <div class="descripcin7">Organiza los libros, sus archivos y su publicación para toda la escuela.</div>
             </div>
             <a class="botn" href="#activity-form" aria-label="Agregar libro">
                 <i class="log-out-icon" data-lucide="plus" aria-hidden="true"></i>
@@ -61,7 +61,6 @@
                 <div class="etiqueta2">LIBRO Y AUTOR</div>
                 <div class="etiqueta10">GRADO</div>
                 <div class="etiqueta11">CATEGORÍA</div>
-                <div class="etiqueta12">ACTIVIDAD</div>
                 <div class="etiqueta13">ESTADO</div>
                 <div class="etiqueta14">ACCIONES</div>
             </div>
@@ -73,7 +72,7 @@
 
         <div class="permisos-de-administracin">
             <i class="search-icon" data-lucide="info" aria-hidden="true"></i>
-            <div class="descripcin2">Los libros y sus actividades se guardan en este equipo. Eliminar un libro también elimina su actividad asociada.</div>
+            <div class="descripcin2">Aquí administras los libros. Sus actividades se crean y editan por separado desde Administrar actividades. Eliminar un libro también retira la actividad asociada.</div>
         </div>
     </section>
 {% endblock %}

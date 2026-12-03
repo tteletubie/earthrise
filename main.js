@@ -21,6 +21,7 @@ const allowedTemplates = new Set([
   'home/home.njk',
   'admin/home/home.njk',
   'admin/books_admin/books_admin.njk',
+  'admin/activities_admin/activities_admin.njk',
   'book_detail/book_detail.njk',
   'admin/activity_form/activity_form.html',
   'projection/projection.njk',
@@ -63,6 +64,16 @@ const templateShells = {
   'admin/books_admin/books_admin.njk': {
     rootClass: 'administracin-de-libros',
     activeNav: 'books',
+    showBooksLink: true,
+    profileType: 'admin',
+    profileRole: 'Administrador',
+    headerMode: 'admin',
+    breadcrumb: 'Espacio de administración',
+    roleLabel: 'Administrador'
+  },
+  'admin/activities_admin/activities_admin.njk': {
+    rootClass: 'administracin-de-actividades',
+    activeNav: 'activities',
     showBooksLink: true,
     profileType: 'admin',
     profileRole: 'Administrador',
@@ -153,7 +164,7 @@ function verifyTemplates() {
   }
 }
 
-ipcMain.handle('templates:render', async (event, templateName, bookId) => {
+ipcMain.handle('templates:render', async (event, templateName, bookId, mode) => {
   try {
     if (typeof templateName !== 'string') {
       throw new Error('The template name must be a string.');
@@ -163,11 +174,15 @@ ipcMain.handle('templates:render', async (event, templateName, bookId) => {
     }
 
     const activeUser = UserModel.getActiveTeacher();
+    const shell = { ...templateShells[templateName] };
+    if (templateName === 'admin/activity_form/activity_form.html' && mode === 'activity') {
+      shell.activeNav = 'activities';
+    }
     const context = {
       usuario: activeUser || null,
       configuracion: SettingsModel.getSchool(),
       grados: UserModel.getGrades(),
-      shell: templateShells[templateName]
+      shell
     };
     if (templateName === 'home/home.njk' || templateName === 'admin/home/home.njk') {
       context.libros = CatalogModel.getBooks().filter((book) => book.estado === 'Publicado');

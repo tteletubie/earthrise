@@ -1,0 +1,69 @@
+{% extends "layouts/app.njk" %}
+
+{% block content %}
+    <section class="gestin-del-catlogo activities-admin-page">
+        <div class="encabezado">
+            <div class="ttulo-y-descripcin">
+                <div class="ttulo">Administrar actividades</div>
+                <div class="descripcin7">Crea y edita preguntas e instrucciones para cada lectura.</div>
+            </div>
+        </div>
+
+        <div class="resumen-de-publicacin" aria-live="polite">
+            <div class="resumen-del-catlogo">
+                <i class="book-open-icon" data-lucide="list-checks" aria-hidden="true"></i>
+                <div class="etiqueta5" id="activity-count">0</div>
+                <div class="descripcin8">Actividades creadas</div>
+            </div>
+            <div class="resumen-del-catlogo">
+                <i class="book-open-icon" data-lucide="circle-help" aria-hidden="true"></i>
+                <div class="etiqueta5" id="activity-question-count">0</div>
+                <div class="descripcin8">Preguntas preparadas</div>
+            </div>
+            <div class="resumen-del-catlogo">
+                <i class="book-open-icon" data-lucide="book-plus" aria-hidden="true"></i>
+                <div class="etiqueta5" id="books-without-activity-count">0</div>
+                <div class="descripcin8">Libros sin actividad</div>
+            </div>
+        </div>
+
+        <div class="buscar-y-filtrar-libros">
+            <label class="campo">
+                <span class="sr-only">Buscar actividades</span>
+                <span class="entrada">
+                    <i class="search-icon" data-lucide="search" aria-hidden="true"></i>
+                    <input id="activity-search" class="catalog-filter" type="search"
+                        placeholder="Buscar por libro o actividad">
+                </span>
+            </label>
+            <label class="campo2">
+                <span class="sr-only">Filtrar actividades</span>
+                <select id="activity-filter" class="entrada catalog-filter">
+                    <option value="">Todos los libros</option>
+                    <option value="with-activity">Con actividad</option>
+                    <option value="without-activity">Sin actividad</option>
+                </select>
+            </label>
+        </div>
+        <p id="activities-message" class="catalog-message" role="status" hidden></p>
+
+        <div class="tabla-de-libros">
+            <div class="encabezados-de-tabla activity-table-header">
+                <div class="etiqueta2">LIBRO Y ACTIVIDAD</div>
+                <div class="etiqueta10">GRADO</div>
+                <div class="etiqueta12">PREGUNTAS</div>
+                <div class="etiqueta13">ESTADO</div>
+                <div class="etiqueta14">ACCIONES</div>
+            </div>
+            <div id="activity-rows" aria-live="polite"></div>
+            <div id="activities-empty" class="catalog-empty" hidden>
+                No hay libros que coincidan con la búsqueda.
+            </div>
+        </div>
+
+        <div class="permisos-de-administracin">
+            <i class="search-icon" data-lucide="info" aria-hidden="true"></i>
+            <div class="descripcin2">Las actividades se editan por separado y siguen vinculadas a su libro. Al eliminar un libro desde Administración de libros, también se retira su actividad.</div>
+        </div>
+    </section>
+{% endblock %}
