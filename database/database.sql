@@ -121,6 +121,8 @@ CREATE TABLE IF NOT EXISTS actividad (
   titulo VARCHAR(150) NOT NULL,
   instrucciones TEXT NOT NULL,
   minutos INTEGER NOT NULL DEFAULT 8,
+  tipo VARCHAR(30) NOT NULL DEFAULT 'conversacion',
+  contenido TEXT NOT NULL DEFAULT '[]',
   id_usuario_creador INTEGER NOT NULL,
   fecha_creacion DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
   fecha_eliminacion DATETIME,

@@ -3,6 +3,27 @@ const db = require('../database/connection');
 const questionTypes = new Set(['recordar', 'comprender', 'conectar']);
 const publicationStates = new Set(['Publicado', 'Borrador']);
 const contentTypes = new Set(['pdf', 'manual']);
+const activityTypes = new Set([
+  'conversacion',
+  'prediccion',
+  'pausa',
+  'busca-pista',
+  'ordena-historia',
+  'vocabulario',
+  'perspectivas',
+  'final-alternativo',
+  'ticket-salida',
+  'memorama'
+]);
+const questionActivityTypes = new Set([
+  'conversacion',
+  'prediccion',
+  'pausa',
+  'busca-pista',
+  'perspectivas',
+  'final-alternativo',
+  'ticket-salida'
+]);
 
 function requiredText(value, label, maxLength) {
   if (typeof value !== 'string') {
@@ -49,6 +70,88 @@ function assetValue(value, label, required) {
   return value;
 }
 
+function normalizeActivity(payload) {
+  const type = payload.tipo || 'conversacion';
+  if (!activityTypes.has(type)) throw new Error('El tipo de actividad no es válido.');
+
+  if (questionActivityTypes.has(type)) {
+    if (!Array.isArray(payload.preguntas) || payload.preguntas.length < 1 || payload.preguntas.length > 20) {
+      throw new Error('La actividad debe tener entre 1 y 20 preguntas.');
+    }
+    return {
+      titulo: requiredText(payload.titulo, 'El título de la actividad', 150),
+      instrucciones: requiredText(payload.instrucciones, 'Las instrucciones', 5000),
+      minutos: optionalPositiveInteger(payload.minutos, 'La duración de la actividad') || 8,
+      tipo: type,
+      contenido: [],
+      preguntas: payload.preguntas.map((question, index) => {
+        const prompt = requiredText(question?.enunciado, `La consigna ${index + 1}`, 2000);
+        const answer = optionalText(question?.respuesta, `La respuesta ${index + 1}`, 2000);
+        const questionType = question?.tipo || 'recordar';
+        if (!questionTypes.has(questionType)) throw new Error(`El tipo de la pregunta ${index + 1} no es válido.`);
+        return { prompt, answer, type: questionType };
+      })
+    };
+  }
+
+  const rawItems = payload.contenido;
+  const minimumItems = type === 'ordena-historia' ? 3 : 2;
+  if (!Array.isArray(rawItems) || rawItems.length < minimumItems || rawItems.length > 20) {
+    throw new Error(`La actividad debe tener entre ${minimumItems} y 20 elementos.`);
+  }
+  const content = rawItems.map((item, index) => {
+    if (type === 'ordena-historia') {
+      return requiredText(item, `La escena ${index + 1}`, 255);
+    }
+    return {
+      frente: requiredText(item?.frente, `El elemento ${index + 1}`, 255),
+      reverso: requiredText(item?.reverso, `La pareja ${index + 1}`, 255)
+    };
+  });
+
+  return {
+    titulo: requiredText(payload.titulo, 'El título de la actividad', 150),
+    instrucciones: requiredText(payload.instrucciones, 'Las instrucciones', 5000),
+    minutos: optionalPositiveInteger(payload.minutos, 'La duración de la actividad') || 8,
+    tipo: type,
+    contenido: content,
+    preguntas: []
+  };
+}
+
+function persistActivity(bookId, activity, ownerId, currentActivity) {
+  let activityId;
+  const content = JSON.stringify(activity.contenido);
+  if (currentActivity) {
+    activityId = currentActivity.id_actividad;
+    db.prepare(`
+      UPDATE actividad SET titulo = ?, instrucciones = ?, minutos = ?, tipo = ?, contenido = ?
+      WHERE id_actividad = ?
+    `).run(activity.titulo, activity.instrucciones, activity.minutos, activity.tipo, content, activityId);
+    db.prepare('DELETE FROM pregunta WHERE id_actividad = ?').run(activityId);
+  } else {
+    const result = db.prepare(`
+      INSERT INTO actividad (id_libro, titulo, instrucciones, minutos, tipo, contenido, id_usuario_creador)
+      VALUES (?, ?, ?, ?, ?, ?, ?)
+    `).run(bookId, activity.titulo, activity.instrucciones, activity.minutos,
+      activity.tipo, content, ownerId);
+    activityId = Number(result.lastInsertRowid);
+  }
+
+  const insertQuestion = db.prepare(`
+    INSERT INTO pregunta (id_actividad, enunciado, tipo, orden)
+    VALUES (?, ?, ?, ?)
+  `);
+  const insertAnswer = db.prepare(`
+    INSERT INTO opcion (id_pregunta, texto, es_correcta, orden)
+    VALUES (?, ?, 0, 1)
+  `);
+  activity.preguntas.forEach((question, index) => {
+    const result = insertQuestion.run(activityId, question.prompt, question.type, index + 1);
+    if (question.answer) insertAnswer.run(Number(result.lastInsertRowid), question.answer);
+  });
+}
+
 function getCatalogOptions() {
   return {
     categories: db.prepare('SELECT id_categoria AS id, nombre FROM categoria ORDER BY nombre').all(),
@@ -74,6 +177,8 @@ function getBooks() {
       g.nombre AS grado,
       lg.id_grado,
       a.id_actividad,
+      a.tipo AS actividad_tipo,
+      a.contenido AS actividad_contenido,
       a.titulo AS actividad_titulo,
       a.minutos AS actividad_minutos,
       (SELECT COUNT(*) FROM pregunta p WHERE p.id_actividad = a.id_actividad) AS cantidad_preguntas
@@ -125,7 +230,7 @@ function getBook(id) {
   `).all(bookId);
 
   const activity = db.prepare(`
-    SELECT id_actividad, titulo, instrucciones, minutos
+    SELECT id_actividad, titulo, instrucciones, minutos, tipo, contenido
     FROM actividad
     WHERE id_libro = ? AND fecha_eliminacion IS NULL
     ORDER BY id_actividad DESC
@@ -150,7 +255,15 @@ function getBook(id) {
     ORDER BY p.orden
   `).all(activity.id_actividad);
 
-  return { ...book, paginas_contenido: pages, activity: { ...activity, preguntas: questions } };
+  return {
+    ...book,
+    paginas_contenido: pages,
+    activity: {
+      ...activity,
+      contenido: JSON.parse(activity.contenido || '[]'),
+      preguntas: questions
+    }
+  };
 }
 
 function saveBook(payload, activeUser) {
@@ -266,50 +379,12 @@ function saveBook(payload, activeUser) {
           .run(currentActivity.id_actividad);
       }
     } else {
-      const activityTitle = requiredText(activityPayload.titulo, 'El título de la actividad', 150);
-      const instructions = requiredText(activityPayload.instrucciones, 'Las instrucciones', 5000);
-      const minutes = optionalPositiveInteger(activityPayload.minutos, 'La duración de la actividad') || 8;
-      const questions = activityPayload.preguntas;
-      if (!Array.isArray(questions) || questions.length < 1 || questions.length > 20) {
-        throw new Error('La actividad debe tener entre 1 y 20 preguntas.');
-      }
-
-      const normalizedQuestions = questions.map((question, index) => {
-        const prompt = requiredText(question?.enunciado, `La pregunta ${index + 1}`, 2000);
-        const answer = optionalText(question?.respuesta, `La respuesta ${index + 1}`, 2000);
-        const type = question?.tipo || 'recordar';
-        if (!questionTypes.has(type)) throw new Error(`El tipo de la pregunta ${index + 1} no es válido.`);
-        return { prompt, answer, type };
-      });
-
-      let activityId;
-      if (currentActivity) {
-        activityId = currentActivity.id_actividad;
-        db.prepare(`
-          UPDATE actividad SET titulo = ?, instrucciones = ?, minutos = ?
-          WHERE id_actividad = ?
-        `).run(activityTitle, instructions, minutes, activityId);
-        db.prepare('DELETE FROM pregunta WHERE id_actividad = ?').run(activityId);
-      } else {
-        const result = db.prepare(`
-          INSERT INTO actividad (id_libro, titulo, instrucciones, minutos, id_usuario_creador)
-          VALUES (?, ?, ?, ?, ?)
-        `).run(savedBookId, activityTitle, instructions, minutes, activeUser.id_usuario);
-        activityId = Number(result.lastInsertRowid);
-      }
-
-      const insertQuestion = db.prepare(`
-        INSERT INTO pregunta (id_actividad, enunciado, tipo, orden)
-        VALUES (?, ?, ?, ?)
-      `);
-      const insertAnswer = db.prepare(`
-        INSERT INTO opcion (id_pregunta, texto, es_correcta, orden)
-        VALUES (?, ?, 0, 1)
-      `);
-      normalizedQuestions.forEach((question, index) => {
-        const result = insertQuestion.run(activityId, question.prompt, question.type, index + 1);
-        if (question.answer) insertAnswer.run(Number(result.lastInsertRowid), question.answer);
-      });
+      persistActivity(
+        savedBookId,
+        normalizeActivity(activityPayload),
+        activeUser.id_usuario,
+        currentActivity
+      );
     }
 
     return savedBookId;
@@ -345,49 +420,10 @@ function saveActivity(bookId, payload, activeUser) {
   }
   if (typeof payload !== 'object') throw new Error('Los datos de la actividad no son válidos.');
 
-  const title = requiredText(payload.titulo, 'El título de la actividad', 150);
-  const instructions = requiredText(payload.instrucciones, 'Las instrucciones', 5000);
-  const minutes = optionalPositiveInteger(payload.minutos, 'La duración de la actividad') || 8;
-  if (!Array.isArray(payload.preguntas) || payload.preguntas.length < 1 || payload.preguntas.length > 20) {
-    throw new Error('La actividad debe tener entre 1 y 20 preguntas.');
-  }
-  const questions = payload.preguntas.map((question, index) => {
-    const prompt = requiredText(question?.enunciado, `La pregunta ${index + 1}`, 2000);
-    const answer = optionalText(question?.respuesta, `La respuesta ${index + 1}`, 2000);
-    const type = question?.tipo || 'recordar';
-    if (!questionTypes.has(type)) throw new Error(`El tipo de la pregunta ${index + 1} no es válido.`);
-    return { prompt, answer, type };
-  });
+  const activity = normalizeActivity(payload);
 
   const save = db.transaction(() => {
-    let activityId;
-    if (currentActivity) {
-      activityId = currentActivity.id_actividad;
-      db.prepare(`
-        UPDATE actividad SET titulo = ?, instrucciones = ?, minutos = ?
-        WHERE id_actividad = ?
-      `).run(title, instructions, minutes, activityId);
-      db.prepare('DELETE FROM pregunta WHERE id_actividad = ?').run(activityId);
-    } else {
-      const result = db.prepare(`
-        INSERT INTO actividad (id_libro, titulo, instrucciones, minutos, id_usuario_creador)
-        VALUES (?, ?, ?, ?, ?)
-      `).run(id, title, instructions, minutes, ownerId);
-      activityId = Number(result.lastInsertRowid);
-    }
-
-    const insertQuestion = db.prepare(`
-      INSERT INTO pregunta (id_actividad, enunciado, tipo, orden)
-      VALUES (?, ?, ?, ?)
-    `);
-    const insertAnswer = db.prepare(`
-      INSERT INTO opcion (id_pregunta, texto, es_correcta, orden)
-      VALUES (?, ?, 0, 1)
-    `);
-    questions.forEach((question, index) => {
-      const result = insertQuestion.run(activityId, question.prompt, question.type, index + 1);
-      if (question.answer) insertAnswer.run(Number(result.lastInsertRowid), question.answer);
-    });
+    persistActivity(id, activity, ownerId, currentActivity);
   });
   save();
   return getBook(id);

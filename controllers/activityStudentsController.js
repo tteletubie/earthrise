@@ -1,5 +1,6 @@
 (() => {
     function initialize(app, navigate, params) {
+        window.ProjectionController?.initializeSidebar(app);
         const returnToBook = () => navigate(`#book?bookId=${encodeURIComponent(params.get('bookId'))}`);
         const backToBook = app.querySelector('#detailView');
         backToBook?.addEventListener('click', returnToBook);
@@ -11,6 +12,154 @@
         });
 
         app.querySelector('#exitActivity')?.addEventListener('click', returnToBook);
+
+        const matchingGame = app.querySelector('[data-matching-game]');
+        if (matchingGame) {
+            const board = matchingGame.querySelector('.memory-board');
+            const cards = [...board.querySelectorAll('[data-memory-card]')];
+            const feedback = app.querySelector('#game-feedback');
+            const progress = app.querySelector('#game-progress');
+            const movesLabel = app.querySelector('#game-moves');
+            let firstCard = null;
+            let flipBackTimer;
+            let locked = false;
+            let moves = 0;
+            let matches = 0;
+
+            const shuffleCards = () => {
+                for (let index = cards.length - 1; index > 0; index -= 1) {
+                    const otherIndex = Math.floor(Math.random() * (index + 1));
+                    [cards[index], cards[otherIndex]] = [cards[otherIndex], cards[index]];
+                }
+                board.replaceChildren(...cards);
+            };
+            const updateGameStatus = () => {
+                progress.textContent = `${matches} de ${cards.length / 2} parejas`;
+                movesLabel.textContent = `${moves} ${moves === 1 ? 'intento' : 'intentos'}`;
+            };
+            const resetGame = () => {
+                window.clearTimeout(flipBackTimer);
+                flipBackTimer = undefined;
+                firstCard = null;
+                locked = false;
+                moves = 0;
+                matches = 0;
+                cards.forEach((card) => {
+                    card.classList.remove('is-revealed', 'is-matched');
+                    card.disabled = false;
+                });
+                shuffleCards();
+                cards.forEach((card, index) => card.setAttribute('aria-label', `Voltear tarjeta ${index + 1}`));
+                feedback.textContent = 'Volteen dos tarjetas para encontrar una pareja.';
+                updateGameStatus();
+            };
+
+            cards.forEach((card) => card.addEventListener('click', () => {
+                if (locked || card.disabled || card === firstCard) return;
+                card.classList.add('is-revealed');
+                card.setAttribute('aria-label', card.querySelector('.memory-card-value').textContent);
+                if (!firstCard) {
+                    firstCard = card;
+                    return;
+                }
+
+                moves += 1;
+                const secondCard = card;
+                const isMatch = firstCard.dataset.pair === secondCard.dataset.pair;
+                if (isMatch) {
+                    firstCard.classList.add('is-matched');
+                    secondCard.classList.add('is-matched');
+                    firstCard.disabled = true;
+                    secondCard.disabled = true;
+                    firstCard = null;
+                    matches += 1;
+                    feedback.textContent = matches === cards.length / 2
+                        ? `¡Memorama completo en ${moves} ${moves === 1 ? 'intento' : 'intentos'}!`
+                        : '¡Encontraron una pareja! Busquen la siguiente.';
+                    updateGameStatus();
+                    return;
+                }
+
+                locked = true;
+                feedback.textContent = 'No forman pareja. Prueben con otras tarjetas.';
+                updateGameStatus();
+                const firstSelected = firstCard;
+                flipBackTimer = window.setTimeout(() => {
+                    [firstSelected, secondCard].forEach((selected) => {
+                        selected.classList.remove('is-revealed');
+                        selected.setAttribute('aria-label', 'Voltear tarjeta');
+                    });
+                    firstCard = null;
+                    locked = false;
+                    flipBackTimer = undefined;
+                }, 850);
+            }));
+            app.querySelector('#reset-matching-game').addEventListener('click', resetGame);
+            resetGame();
+        }
+
+        const sequenceGame = app.querySelector('[data-sequence-game]');
+        if (sequenceGame) {
+            const options = sequenceGame.querySelector('#sequence-options');
+            const items = [...options.querySelectorAll('[data-sequence-item]')];
+            const answer = sequenceGame.querySelector('#sequence-answer');
+            const feedback = sequenceGame.querySelector('#sequence-feedback');
+            const undoButton = sequenceGame.querySelector('#undo-sequence-item');
+            const checkButton = sequenceGame.querySelector('#check-sequence');
+            let selectedItems = [];
+
+            const shuffleItems = () => {
+                for (let index = items.length - 1; index > 0; index -= 1) {
+                    const otherIndex = Math.floor(Math.random() * (index + 1));
+                    [items[index], items[otherIndex]] = [items[otherIndex], items[index]];
+                }
+                options.replaceChildren(...items);
+            };
+            const updateSequence = () => {
+                answer.replaceChildren(...selectedItems.map((item, index) => {
+                    const entry = document.createElement('li');
+                    entry.textContent = item.textContent;
+                    entry.dataset.order = item.dataset.order;
+                    entry.value = index + 1;
+                    return entry;
+                }));
+                undoButton.disabled = selectedItems.length === 0;
+                checkButton.disabled = selectedItems.length !== items.length;
+            };
+            const resetSequence = () => {
+                selectedItems = [];
+                items.forEach((item) => {
+                    item.disabled = false;
+                    item.classList.remove('is-correct', 'is-incorrect');
+                });
+                feedback.textContent = 'Seleccionen los momentos en el orden que creen correcto.';
+                shuffleItems();
+                updateSequence();
+            };
+
+            items.forEach((item) => item.addEventListener('click', () => {
+                item.disabled = true;
+                selectedItems.push(item);
+                item.classList.remove('is-correct', 'is-incorrect');
+                updateSequence();
+            }));
+            undoButton.addEventListener('click', () => {
+                const item = selectedItems.pop();
+                if (!item) return;
+                item.disabled = false;
+                updateSequence();
+            });
+            sequenceGame.querySelector('#reset-sequence-game').addEventListener('click', resetSequence);
+            checkButton.addEventListener('click', () => {
+                const isCorrect = selectedItems.every((item, index) => Number(item.dataset.order) === index);
+                selectedItems.forEach((item) => item.classList.toggle('is-correct', isCorrect));
+                selectedItems.forEach((item) => item.classList.toggle('is-incorrect', !isCorrect));
+                feedback.textContent = isCorrect
+                    ? '¡Muy bien! Ordenaron la historia correctamente.'
+                    : 'Ese orden no coincide todavía. Conversen y vuelvan a intentarlo.';
+            });
+            resetSequence();
+        }
 
         const questions = [...app.querySelectorAll('[data-activity-question]')];
         const progress = app.querySelector('#activity-progress');
@@ -29,8 +178,8 @@
             if (progress) progress.textContent = `Pregunta ${currentIndex + 1} de ${questions.length}`;
             const previous = app.querySelector('#previousQuestion');
             const next = app.querySelector('#siguientePreguntaContainer');
-            if (previous) previous.setAttribute('aria-disabled', String(currentIndex === 0));
-            if (next) next.setAttribute('aria-disabled', String(currentIndex === questions.length - 1));
+            if (previous) previous.disabled = currentIndex === 0;
+            if (next) next.disabled = currentIndex === questions.length - 1;
         };
         const bindActivation = (element, action) => {
             if (!element) return;

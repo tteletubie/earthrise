@@ -1186,6 +1186,45 @@
     gap: 12px;
 }
 
+.edicin-del-material #activity-type-description {
+    font-size: 13px;
+}
+
+.edicin-del-material #question-activity-fields,
+.edicin-del-material #game-activity-fields {
+    align-self: stretch;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.edicin-del-material #question-activity-fields[hidden],
+.edicin-del-material #game-activity-fields[hidden] {
+    display: none !important;
+}
+
+.edicin-del-material .activity-content-item .campos-de-comprensin {
+    width: 100%;
+}
+
+.edicin-del-material .activity-content-item .texto-de-pregunta {
+    min-width: 0;
+}
+
+.edicin-del-material .activity-content-move {
+    border: 0;
+    padding: 2px 6px;
+    background: transparent;
+    color: #285344;
+    font: 600 12px/1.2 "Source Sans 3", sans-serif;
+    cursor: pointer;
+}
+
+.edicin-del-material .activity-content-move:disabled {
+    cursor: default;
+    opacity: 0.45;
+}
+
 .edicin-del-material .editor-message {
     background: #f8e8e4;
     color: #8d3f32;

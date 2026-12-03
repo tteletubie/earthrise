@@ -36,6 +36,8 @@ addColumnIfMissing('libro', 'tipo_contenido', "VARCHAR(10) NOT NULL DEFAULT 'pdf
 addColumnIfMissing('libro', 'minutos_lectura', 'INTEGER');
 addColumnIfMissing('libro', 'estado', "VARCHAR(20) NOT NULL DEFAULT 'Borrador'");
 addColumnIfMissing('actividad', 'minutos', 'INTEGER NOT NULL DEFAULT 8');
+addColumnIfMissing('actividad', 'tipo', "VARCHAR(30) NOT NULL DEFAULT 'conversacion'");
+addColumnIfMissing('actividad', 'contenido', "TEXT NOT NULL DEFAULT '[]'");
 addColumnIfMissing('usuario', 'es_sistema', 'INTEGER NOT NULL DEFAULT 0');
 
 require('./seedBooks')(db);

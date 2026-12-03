@@ -1,7 +1,5 @@
 (() => {
-    function initialize(app, navigate, params) {
-        const bookId = encodeURIComponent(params.get('bookId'));
-        const bookRoute = (route) => `${route}?bookId=${bookId}`;
+    function initializeSidebar(app) {
         const layout = app.querySelector('.projection-layout');
         const sidebar = app.querySelector('#projection-sidebar');
         const sidebarTrigger = app.querySelector('#projection-sidebar-trigger');
@@ -52,6 +50,12 @@
             });
             sidebarTrigger.addEventListener('blur', scheduleSidebarHide);
         }
+    }
+
+    function initialize(app, navigate, params) {
+        const bookId = encodeURIComponent(params.get('bookId'));
+        const bookRoute = (route) => `${route}?bookId=${bookId}`;
+        initializeSidebar(app);
 
         app.querySelector('#salirProyeccion')?.addEventListener('click', () => {
             navigate(bookRoute('#book'));
@@ -163,5 +167,5 @@
         }
     }
 
-    window.ProjectionController = { initialize };
+    window.ProjectionController = { initialize, initializeSidebar };
 })();

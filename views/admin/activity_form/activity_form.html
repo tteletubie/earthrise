@@ -148,9 +148,26 @@
                     <span class="etiqueta3">Instrucciones para el maestro *</span>
                     <textarea class="entrada editor-textarea" name="activity-instructions" maxlength="5000" rows="2" required></textarea>
                 </label>
+                <label class="campo">
+                    <span class="etiqueta3">Tipo de actividad *</span>
+                    <select class="entrada4" id="activity-type" name="activity-type" required>
+                        <option value="conversacion">Preguntas para conversar</option>
+                        <option value="prediccion">Predicción antes de leer</option>
+                        <option value="pausa">Pausa para pensar</option>
+                        <option value="busca-pista">Busca la pista</option>
+                        <option value="ordena-historia">Ordena la historia</option>
+                        <option value="vocabulario">Vocabulario en parejas</option>
+                        <option value="perspectivas">Dos puntos de vista</option>
+                        <option value="final-alternativo">Final alternativo</option>
+                        <option value="ticket-salida">Ticket de salida</option>
+                        <option value="memorama">Memorama del cuento</option>
+                    </select>
+                    <span class="descripcin18" id="activity-type-description"></span>
+                </label>
+                <div id="question-activity-fields">
                 <div class="etiquetas-de-campos">
-                    <div class="etiqueta2">PREGUNTA PARA EL GRUPO</div>
-                    <div class="etiqueta2">RESPUESTA DE APOYO</div>
+                    <div class="etiqueta2" id="question-prompt-heading">PREGUNTA PARA EL GRUPO</div>
+                    <div class="etiqueta2" id="question-answer-heading">RESPUESTA DE APOYO</div>
                 </div>
                 <div class="preguntas-de-comprensin" id="question-list"></div>
                 <div class="agregar-preguntas">
@@ -160,7 +177,18 @@
                     </button>
                     <div class="descripcin32" id="question-count">0 preguntas</div>
                 </div>
-                <div class="descripcin18">El maestro decide cuándo mostrar las respuestas. Las respuestas de apoyo son orientativas.</div>
+                <div class="descripcin18" id="question-activity-help">El maestro decide cuándo mostrar las respuestas. Las respuestas de apoyo son orientativas.</div>
+                </div>
+                <div id="game-activity-fields" hidden>
+                    <div class="preguntas-de-comprensin" id="activity-content-list"></div>
+                    <div class="agregar-preguntas">
+                        <button class="botn3" id="add-activity-content" type="button">
+                            <i class="log-out-icon" data-lucide="plus" aria-hidden="true"></i>
+                            <span class="etiqueta5" id="add-activity-content-label">Agregar elemento</span>
+                        </button>
+                        <div class="descripcin32" id="activity-content-count">0 elementos</div>
+                    </div>
+                </div>
             </section>
         </form>
 

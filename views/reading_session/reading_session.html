@@ -32,10 +32,42 @@
         <div class="actividad-y-gua-docente">
             <div class="preguntas-para-el-grupo">
                 <div class="introduccin-a-la-actividad">
-                    <div class="etiqueta5">{{ libro.titulo }} · PARA CONVERSAR EN GRUPO</div>
+                    <div class="etiqueta5">{{ libro.titulo }} ·
+                        {% if libro.activity.tipo == 'memorama' %}MEMORAMA
+                        {% elif libro.activity.tipo == 'vocabulario' %}VOCABULARIO
+                        {% elif libro.activity.tipo == 'ordena-historia' %}ORDENA LA HISTORIA
+                        {% elif libro.activity.tipo == 'prediccion' %}PREDICCIÓN
+                        {% elif libro.activity.tipo == 'pausa' %}PAUSA PARA PENSAR
+                        {% elif libro.activity.tipo == 'busca-pista' %}BUSCA LA PISTA
+                        {% elif libro.activity.tipo == 'perspectivas' %}DOS PUNTOS DE VISTA
+                        {% elif libro.activity.tipo == 'final-alternativo' %}FINAL ALTERNATIVO
+                        {% elif libro.activity.tipo == 'ticket-salida' %}TICKET DE SALIDA
+                        {% else %}PARA CONVERSAR EN GRUPO{% endif %}
+                    </div>
                     <div class="ttulo">{{ libro.activity.titulo }}</div>
                     <div class="descripcin">{{ libro.activity.instrucciones }}</div>
                 </div>
+                {% if libro.activity.tipo == 'memorama' or libro.activity.tipo == 'vocabulario' %}
+                {% for item in libro.activity.contenido %}
+                <article class="pregunta-de-comprensin">
+                    <div class="nmero-de-pregunta"><div class="subttulo">{{ loop.index }}</div></div>
+                    <div class="contenido-de-pregunta">
+                        <div class="etiqueta5">PAREJA {{ loop.index }}</div>
+                        <div class="subttulo3">{{ item.frente }} ↔ {{ item.reverso }}</div>
+                    </div>
+                </article>
+                {% endfor %}
+                {% elif libro.activity.tipo == 'ordena-historia' %}
+                {% for item in libro.activity.contenido %}
+                <article class="pregunta-de-comprensin">
+                    <div class="nmero-de-pregunta"><div class="subttulo">{{ loop.index }}</div></div>
+                    <div class="contenido-de-pregunta">
+                        <div class="etiqueta5">ESCENA {{ loop.index }}</div>
+                        <div class="subttulo3">{{ item }}</div>
+                    </div>
+                </article>
+                {% endfor %}
+                {% else %}
                 {% for pregunta in libro.activity.preguntas %}
                 <article class="pregunta-de-comprensin" data-reading-question="{{ loop.index0 }}">
                     <div class="nmero-de-pregunta">
@@ -54,9 +86,10 @@
                     </div>
                 </article>
                 {% endfor %}
+                {% endif %}
                 <div class="cierre-de-la-conversacin">
                     <i class="sprout-icon" data-lucide="sprout" aria-hidden="true"></i>
-                    <div class="descripcin2">Todas las ideas cuentan. Recuerden explicar el porqué de su respuesta.</div>
+                    <div class="descripcin2">Todas las ideas cuentan. Recuerden explicar el porqué de sus respuestas.</div>
                 </div>
             </div>
             <div class="controles-del-maestro">
@@ -65,7 +98,25 @@
                         <i class="sliders-horizontal-icon" data-lucide="sliders-horizontal" aria-hidden="true"></i>
                         <div class="subttulo9">Guía del maestro</div>
                     </div>
-                    <div class="descripcin3">Actividad de {{ libro.activity.minutos }} minutos · {{ libro.activity.preguntas | length }} preguntas.</div>
+                    <div class="descripcin3">Actividad de {{ libro.activity.minutos }} minutos ·
+                        {% if libro.activity.preguntas | length %}{{ libro.activity.preguntas | length }} preguntas.
+                        {% else %}{{ libro.activity.contenido | length }} elementos para jugar.{% endif %}
+                    </div>
+                    {% if libro.activity.tipo == 'memorama' or libro.activity.tipo == 'vocabulario' %}
+                    {% for item in libro.activity.contenido %}
+                    <div class="control-de-respuesta">
+                        <div class="subttulo">Pareja {{ loop.index }}</div>
+                        <div class="descripcin3">{{ item.frente }} ↔ {{ item.reverso }}</div>
+                    </div>
+                    {% endfor %}
+                    {% elif libro.activity.tipo == 'ordena-historia' %}
+                    {% for item in libro.activity.contenido %}
+                    <div class="control-de-respuesta">
+                        <div class="subttulo">Escena {{ loop.index }}</div>
+                        <div class="descripcin3">{{ item }}</div>
+                    </div>
+                    {% endfor %}
+                    {% else %}
                     {% for pregunta in libro.activity.preguntas %}
                     <div class="control-de-respuesta">
                         <div class="estado-de-respuesta2">
@@ -78,6 +129,7 @@
                         {% endif %}
                     </div>
                     {% endfor %}
+                    {% endif %}
                 </div>
                 <div class="consejo-para-conversar">
                     <div class="tiempo-de-actividad">

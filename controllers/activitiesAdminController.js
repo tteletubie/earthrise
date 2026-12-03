@@ -16,6 +16,29 @@
         return link;
     }
 
+    function activitySummary(book) {
+        const type = book.actividad_tipo || 'conversacion';
+        const itemCount = ['memorama', 'vocabulario', 'ordena-historia'].includes(type)
+            ? JSON.parse(book.actividad_contenido || '[]').length
+            : book.cantidad_preguntas;
+        const itemName = type === 'ordena-historia'
+            ? 'escenas'
+            : ['memorama', 'vocabulario'].includes(type) ? 'parejas' : 'preguntas';
+        const typeName = {
+            conversacion: 'Preguntas para conversar',
+            prediccion: 'Predicción',
+            pausa: 'Pausa para pensar',
+            'busca-pista': 'Busca la pista',
+            'ordena-historia': 'Ordena la historia',
+            vocabulario: 'Vocabulario',
+            perspectivas: 'Dos puntos de vista',
+            'final-alternativo': 'Final alternativo',
+            'ticket-salida': 'Ticket de salida',
+            memorama: 'Memorama'
+        }[type] || 'Actividad';
+        return { type, typeName, itemCount, itemName };
+    }
+
     function initialize(app, navigate, params = new URLSearchParams()) {
         const rows = app.querySelector('#activity-rows');
         const search = app.querySelector('#activity-search');
@@ -60,11 +83,14 @@
                 }
                 identity.append(cover);
                 const title = element('div', 'ttulo-y-autor');
+                const activity = book.id_actividad ? activitySummary(book) : null;
                 title.append(element('div', 'etiqueta3', book.titulo));
                 title.append(element(
                     'div',
                     'descripcin14',
-                    book.actividad_titulo || book.autor || 'Sin actividad asociada'
+                    book.actividad_titulo && activity
+                        ? `${book.actividad_titulo} · ${activity.typeName}`
+                        : book.autor || 'Sin actividad asociada'
                 ));
                 identity.append(title);
                 row.append(identity);
@@ -72,7 +98,9 @@
                 row.append(element(
                     'div',
                     'descripcin17',
-                    book.id_actividad ? `${book.cantidad_preguntas} preguntas` : '—'
+                    activity
+                        ? `${activity.itemCount} ${activity.itemName}`
+                        : '—'
                 ));
 
                 const stateWrap = element('div', 'estado-de-publicacin');
@@ -111,7 +139,7 @@
                 const activityBooks = books.filter((book) => book.id_actividad);
                 app.querySelector('#activity-count').textContent = String(activityBooks.length);
                 app.querySelector('#activity-question-count').textContent = String(
-                    activityBooks.reduce((total, book) => total + book.cantidad_preguntas, 0)
+                    activityBooks.reduce((total, book) => total + activitySummary(book).itemCount, 0)
                 );
                 app.querySelector('#books-without-activity-count').textContent = String(
                     books.length - activityBooks.length

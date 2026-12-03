@@ -17,6 +17,14 @@ const MAX_UNCOMPRESSED_BYTES = 1024 * 1024 * 1024;
 const MAX_ENTRY_BYTES = 50 * 1024 * 1024;
 const MAX_ARCHIVE_ENTRIES = 30000;
 const imageExtensions = new Set(['.jpg', '.jpeg', '.png', '.webp']);
+const activityTypes = new Set([
+  'conversacion', 'prediccion', 'pausa', 'busca-pista', 'ordena-historia',
+  'vocabulario', 'perspectivas', 'final-alternativo', 'ticket-salida', 'memorama'
+]);
+const questionActivityTypes = new Set([
+  'conversacion', 'prediccion', 'pausa', 'busca-pista',
+  'perspectivas', 'final-alternativo', 'ticket-salida'
+]);
 
 function assertText(value, label, maxLength, optional = false) {
   if (optional && (value == null || value === '')) return null;
@@ -95,10 +103,12 @@ function getExportBooks() {
   return books.map((book, bookIndex) => {
     const grades = db.prepare(`SELECT g.nombre FROM libro_grado lg JOIN grado g ON g.id_grado = lg.id_grado WHERE lg.id_libro = ? ORDER BY g.id_grado`).all(book.id_libro).map(({ nombre }) => nombre);
     const pages = db.prepare(`SELECT orden, imagen_url, texto FROM pagina_libro WHERE id_libro = ? ORDER BY orden`).all(book.id_libro);
-    const activities = db.prepare(`SELECT id_actividad, titulo, instrucciones, minutos FROM actividad WHERE id_libro = ? AND fecha_eliminacion IS NULL ORDER BY id_actividad `).all(book.id_libro).map((activity) => ({
+    const activities = db.prepare(`SELECT id_actividad, titulo, instrucciones, minutos, tipo, contenido FROM actividad WHERE id_libro = ? AND fecha_eliminacion IS NULL ORDER BY id_actividad `).all(book.id_libro).map((activity) => ({
       titulo: activity.titulo,
       instrucciones: activity.instrucciones,
       minutos: activity.minutos,
+      tipo: activity.tipo || 'conversacion',
+      contenido: JSON.parse(activity.contenido || '[]'),
       preguntas: db.prepare(`SELECT id_pregunta, enunciado, tipo, orden FROM pregunta WHERE id_actividad = ? ORDER BY orden`).all(activity.id_actividad).map((question) => ({
         enunciado: question.enunciado,
         tipo: question.tipo,
@@ -343,14 +353,40 @@ function validateManifest(manifest, files) {
     }
     const normalizedActivities = activities.map((activity, activityIndex) => {
       const activityLabel = `${label}, actividad ${activityIndex + 1}`;
-      if (!activity || typeof activity !== 'object' || !Array.isArray(activity.preguntas)
-        || activity.preguntas.length > 20) {
+      const type = activity?.tipo || 'conversacion';
+      const content = activity?.contenido || [];
+      if (!activity || typeof activity !== 'object' || !activityTypes.has(type)
+        || !Array.isArray(activity.preguntas) || activity.preguntas.length > 20
+        || !Array.isArray(content) || content.length > 20) {
         throw new Error(`${activityLabel} no es válida.`);
+      }
+      if (questionActivityTypes.has(type) && (activity.preguntas.length < 1 || content.length > 0)) {
+        throw new Error(`${activityLabel} no tiene preguntas válidas.`);
+      }
+      if (type === 'ordena-historia' && (activity.preguntas.length > 0 || content.length < 3)) {
+        throw new Error(`${activityLabel} no tiene escenas válidas.`);
+      }
+      if (['vocabulario', 'memorama'].includes(type)
+        && (activity.preguntas.length > 0 || content.length < 2)) {
+        throw new Error(`${activityLabel} no tiene parejas válidas.`);
       }
       return {
         titulo: assertText(activity.titulo, `${activityLabel}: título`, 150),
         instrucciones: assertText(activity.instrucciones, `${activityLabel}: instrucciones`, 5000),
         minutos: assertInteger(activity.minutos, `${activityLabel}: duración`, 1, 10000),
+        tipo,
+        contenido: content.map((item, itemIndex) => {
+          if (type === 'ordena-historia') {
+            return assertText(item, `${activityLabel}: escena ${itemIndex + 1}`, 255);
+          }
+          if (!item || typeof item !== 'object') {
+            throw new Error(`${activityLabel}: pareja ${itemIndex + 1} no válida.`);
+          }
+          return {
+            frente: assertText(item.frente, `${activityLabel}: elemento ${itemIndex + 1}`, 255),
+            reverso: assertText(item.reverso, `${activityLabel}: pareja ${itemIndex + 1}`, 255)
+          };
+        }),
         preguntas: activity.preguntas.map((question, questionIndex) => {
           const questionLabel = `${activityLabel}, pregunta ${questionIndex + 1}`;
           if (!question || typeof question !== 'object' || !Array.isArray(question.opciones)
@@ -502,8 +538,8 @@ async function importBackup(window) {
         ON CONFLICT(seed_key) DO UPDATE SET id_libro = excluded.id_libro
       `);
       const insertActivity = db.prepare(`
-        INSERT INTO actividad (id_libro, titulo, instrucciones, minutos, id_usuario_creador)
-        VALUES (?, ?, ?, ?, ?)
+        INSERT INTO actividad (id_libro, titulo, instrucciones, minutos, tipo, contenido, id_usuario_creador)
+        VALUES (?, ?, ?, ?, ?, ?, ?)
       `);
       const insertQuestion = db.prepare(`
         INSERT INTO pregunta (id_actividad, enunciado, tipo, orden) VALUES (?, ?, ?, ?)
@@ -541,6 +577,8 @@ async function importBackup(window) {
             activity.titulo,
             activity.instrucciones,
             activity.minutos,
+            activity.tipo,
+            JSON.stringify(activity.contenido),
             ownerId
           );
           const activityId = Number(activityResult.lastInsertRowid);

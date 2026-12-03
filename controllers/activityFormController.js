@@ -4,6 +4,50 @@
         comprender: 'Comprender',
         conectar: 'Conectar'
     };
+    const activityFormats = {
+        conversacion: {
+            description: 'Preguntas para conversar y respuestas orientativas para el maestro.',
+            prompt: 'Pregunta para el grupo',
+            answer: 'Respuesta de apoyo',
+            help: 'El maestro decide cuándo mostrar las respuestas. Las respuestas son orientativas.'
+        },
+        prediccion: {
+            description: 'Antes de leer, el grupo predice qué puede ocurrir y luego compara con la historia.',
+            prompt: '¿Qué crees que pasará?',
+            answer: '¿Qué ocurrió en la historia?'
+        },
+        pausa: {
+            description: 'Detén la lectura en un momento clave e invita al grupo a pensar qué haría.',
+            prompt: '¿Qué harías tú? ¿Qué podría hacer el personaje?',
+            answer: 'Pista o continuación posible'
+        },
+        'busca-pista': {
+            description: 'El grupo encuentra una frase o detalle del texto que respalde su respuesta.',
+            prompt: '¿Qué pista del texto responde la pregunta?',
+            answer: 'Respuesta de apoyo'
+        },
+        perspectivas: {
+            description: 'Compara cómo ven una misma situación dos personajes.',
+            prompt: '¿Cómo ve esta situación el primer personaje? ¿Y el segundo?',
+            answer: 'Otra perspectiva posible'
+        },
+        'final-alternativo': {
+            description: 'El grupo imagina otro desenlace y explica qué tendría que cambiar.',
+            prompt: '¿Cómo cambiarías el final?',
+            answer: 'Una posibilidad para conversar'
+        },
+        'ticket-salida': {
+            description: 'Cierra la lectura con una reflexión breve de cada estudiante.',
+            prompt: 'Completa la idea o pregunta de salida',
+            answer: 'Ejemplo de respuesta'
+        }
+    };
+    const pairFormats = new Set(['vocabulario', 'memorama']);
+    const contentLabels = {
+        'ordena-historia': { left: 'Momento de la historia', right: '', add: 'Agregar escena', item: 'Escena' },
+        vocabulario: { left: 'Palabra', right: 'Significado', add: 'Agregar pareja', item: 'Pareja' },
+        memorama: { left: 'Primera tarjeta', right: 'Tarjeta que hace pareja', add: 'Agregar pareja', item: 'Pareja' }
+    };
 
     function showMessage(app, text) {
         const message = app.querySelector('#editor-message');
@@ -49,8 +93,8 @@
         const promptLabel = document.createElement('label');
         promptLabel.className = 'texto-de-pregunta';
         const promptCaption = document.createElement('span');
-        promptCaption.className = 'question-field-label';
-        promptCaption.textContent = 'Pregunta para el grupo';
+        promptCaption.className = 'question-field-label question-prompt-label';
+        promptCaption.textContent = activityFormats.conversacion.prompt;
         const prompt = document.createElement('textarea');
         prompt.className = 'descripcin24 question-prompt';
         prompt.maxLength = 2000;
@@ -62,8 +106,8 @@
         const answerLabel = document.createElement('label');
         answerLabel.className = 'texto-de-pregunta';
         const answerCaption = document.createElement('span');
-        answerCaption.className = 'question-field-label';
-        answerCaption.textContent = 'Respuesta de apoyo';
+        answerCaption.className = 'question-field-label question-answer-label';
+        answerCaption.textContent = activityFormats.conversacion.answer;
         const answer = document.createElement('textarea');
         answer.className = 'descripcin24 question-answer';
         answer.maxLength = 2000;
@@ -100,16 +144,150 @@
         refreshQuestionLabels(app);
     }
 
+    function addActivityContent(app, type, item = {}) {
+        const list = app.querySelector('#activity-content-list');
+        if (list.children.length >= 20) {
+            showMessage(app, 'Una actividad puede tener como máximo 20 elementos.');
+            return;
+        }
+        const labels = contentLabels[type];
+        const card = document.createElement('article');
+        card.className = 'editor-de-pregunta activity-content-item';
+        const header = document.createElement('div');
+        header.className = 'identificacin-y-eliminacin';
+        const title = document.createElement('span');
+        title.className = 'etiqueta5 activity-content-number';
+        const moveUp = document.createElement('button');
+        moveUp.type = 'button';
+        moveUp.className = 'activity-content-move';
+        moveUp.textContent = 'Subir';
+        moveUp.setAttribute('aria-label', 'Subir escena');
+        const moveDown = document.createElement('button');
+        moveDown.type = 'button';
+        moveDown.className = 'activity-content-move';
+        moveDown.textContent = 'Bajar';
+        moveDown.setAttribute('aria-label', 'Bajar escena');
+        const remove = document.createElement('button');
+        remove.type = 'button';
+        remove.className = 'eliminar-actividad remove-activity-content';
+        remove.textContent = 'Eliminar';
+        header.append(title);
+        if (type === 'ordena-historia') header.append(moveUp, moveDown);
+        header.append(remove);
+
+        const fields = document.createElement('div');
+        fields.className = 'campos-de-comprensin';
+        const makeField = (labelText, className, value) => {
+            const label = document.createElement('label');
+            label.className = 'texto-de-pregunta';
+            const caption = document.createElement('span');
+            caption.className = 'question-field-label';
+            caption.textContent = labelText;
+            const input = document.createElement('textarea');
+            input.className = `descripcin24 ${className}`;
+            input.maxLength = 255;
+            input.rows = 2;
+            input.required = true;
+            input.value = value || '';
+            label.append(caption, input);
+            return label;
+        };
+        const leftValue = type === 'ordena-historia' ? item : item.frente;
+        fields.append(makeField(labels.left, 'activity-content-left', leftValue));
+        if (pairFormats.has(type)) {
+            fields.append(makeField(labels.right, 'activity-content-right', item.reverso));
+        }
+        card.append(header, fields);
+        list.append(card);
+        remove.setAttribute('aria-label', `Eliminar ${labels.item.toLocaleLowerCase()}`);
+        remove.addEventListener('click', () => {
+            card.remove();
+            refreshActivityContentLabels(app, type);
+        });
+        moveUp.addEventListener('click', () => {
+            if (card.previousElementSibling) list.insertBefore(card, card.previousElementSibling);
+            refreshActivityContentLabels(app, type);
+        });
+        moveDown.addEventListener('click', () => {
+            if (card.nextElementSibling) list.insertBefore(card.nextElementSibling, card);
+            refreshActivityContentLabels(app, type);
+        });
+        refreshActivityContentLabels(app, type);
+    }
+
+    function refreshActivityContentLabels(app, type) {
+        const items = [...app.querySelectorAll('#activity-content-list .activity-content-item')];
+        const label = contentLabels[type].item;
+        items.forEach((card, index) => {
+            card.querySelector('.activity-content-number').textContent = `${label} ${index + 1}`;
+            card.querySelector('.remove-activity-content')
+                .setAttribute('aria-label', `Eliminar ${label.toLocaleLowerCase()} ${index + 1}`);
+            const [moveUp, moveDown] = card.querySelectorAll('.activity-content-move');
+            if (moveUp) {
+                moveUp.disabled = index === 0;
+                moveUp.setAttribute('aria-label', `Subir escena ${index + 1}`);
+                moveDown.disabled = index === items.length - 1;
+                moveDown.setAttribute('aria-label', `Bajar escena ${index + 1}`);
+            }
+        });
+        app.querySelector('#activity-content-count').textContent =
+            `${items.length} ${items.length === 1 ? 'elemento' : 'elementos'}`;
+    }
+
+    function updateActivityType(app) {
+        const type = app.querySelector('#activity-type').value;
+        const questionMode = Boolean(activityFormats[type]);
+        const questionFields = app.querySelector('#question-activity-fields');
+        const gameFields = app.querySelector('#game-activity-fields');
+        questionFields.hidden = !questionMode;
+        gameFields.hidden = questionMode;
+        questionFields.querySelectorAll('input, textarea, select, button').forEach((field) => {
+            field.disabled = !questionMode;
+        });
+        gameFields.querySelectorAll('input, textarea, select, button').forEach((field) => {
+            field.disabled = questionMode;
+        });
+        app.querySelector('#activity-type-description').textContent =
+            activityFormats[type]?.description
+            || (type === 'ordena-historia'
+                ? 'El grupo coloca en orden los momentos principales del cuento.'
+                : type === 'vocabulario'
+                    ? 'Relaciona cada palabra con su significado y comenta las pistas del contexto.'
+                    : 'Encuentra las tarjetas que forman cada pareja del cuento.');
+        app.querySelector('#add-activity-content-label').textContent = contentLabels[type]?.add || 'Agregar elemento';
+        app.querySelector('#question-prompt-heading').textContent =
+            (activityFormats[type]?.prompt || 'Consigna para el grupo').toLocaleUpperCase();
+        app.querySelector('#question-answer-heading').textContent =
+            (activityFormats[type]?.answer || 'RESPUESTA DE APOYO').toLocaleUpperCase();
+        app.querySelector('#question-activity-help').textContent =
+            activityFormats[type]?.help || 'Las respuestas de apoyo son orientativas.';
+        app.querySelectorAll('.question-prompt-label').forEach((label) => {
+            label.textContent = activityFormats[type]?.prompt || 'Consigna para el grupo';
+        });
+        app.querySelectorAll('.question-answer-label').forEach((label) => {
+            label.textContent = activityFormats[type]?.answer || 'Respuesta de apoyo';
+        });
+        app.querySelectorAll('.question-type-label').forEach((label) => {
+            label.hidden = type !== 'conversacion';
+        });
+        if (questionMode) refreshQuestionLabels(app);
+    }
+
     function refreshQuestionLabels(app) {
+        const type = app.querySelector('#activity-type').value;
+        const itemLabel = type === 'conversacion' ? 'pregunta' : 'consigna';
         const questions = [...app.querySelectorAll('#question-list .editor-de-pregunta')];
         questions.forEach((card, index) => {
             const label = card.querySelector('.question-number');
             const type = card.querySelector('.question-type');
-            label.textContent = `Pregunta ${index + 1} · ${questionLabels[type.value]}`;
-            card.querySelector('.remove-question').setAttribute('aria-label', `Eliminar pregunta ${index + 1}`);
+            label.textContent = itemLabel === 'pregunta'
+                ? `Pregunta ${index + 1} · ${questionLabels[type.value]}`
+                : `Consigna ${index + 1}`;
+            card.querySelector('.remove-question')
+                .setAttribute('aria-label', `Eliminar ${itemLabel} ${index + 1}`);
         });
         app.querySelector('#question-count').textContent =
-            `${questions.length} ${questions.length === 1 ? 'pregunta' : 'preguntas'}`;
+            `${questions.length} ${itemLabel}${questions.length === 1 ? '' : 's'}`;
     }
 
     function fillOptions(select, options, placeholder, selected) {
@@ -244,6 +422,7 @@
         const form = app.querySelector('#book-form');
         const activitySection = app.querySelector('#activity-section');
         const activityRemoved = app.querySelector('#activity-removed');
+        const activityType = app.querySelector('#activity-type');
         const bookFields = app.querySelector('[data-book-fields]');
         const saveButton = app.querySelector('#save-book');
         const pagesField = form.elements.namedItem('paginas');
@@ -284,6 +463,7 @@
             activitySection.querySelectorAll('input, textarea, select, button').forEach((field) => {
                 field.disabled = !enabled;
             });
+            if (enabled) updateActivityType(app);
         };
 
         if (activityMode) {
@@ -363,10 +543,17 @@
                     setField(form, 'activity-title', book.activity.titulo);
                     setField(form, 'activity-minutes', book.activity.minutos);
                     setField(form, 'activity-instructions', book.activity.instrucciones);
-                    book.activity.preguntas.forEach((question) => addQuestion(app, question));
+                    activityType.value = book.activity.tipo || 'conversacion';
+                    if (contentLabels[activityType.value]) {
+                        (book.activity.contenido || []).forEach((item) =>
+                            addActivityContent(app, activityType.value, item));
+                    } else {
+                        book.activity.preguntas.forEach((question) => addQuestion(app, question));
+                    }
                 } else {
                     addQuestion(app);
                 }
+                updateActivityType(app);
                 return;
             }
 
@@ -402,6 +589,11 @@
             showMessage(app, '');
             addQuestion(app);
         });
+        app.querySelector('#add-activity-content').addEventListener('click', () => {
+            showMessage(app, '');
+            addActivityContent(app, activityType.value);
+        });
+        activityType.addEventListener('change', () => updateActivityType(app));
         app.querySelector('#question-list').addEventListener('change', (event) => {
             if (event.target.matches('.question-type')) refreshQuestionLabels(app);
         });
@@ -436,15 +628,26 @@
 
             const fields = new FormData(form);
             if (activityMode) {
-                const questions = [...app.querySelectorAll('#question-list .editor-de-pregunta')].map((card) => ({
+                const type = activityType.value;
+                const gameActivity = Boolean(contentLabels[type]);
+                const questions = gameActivity ? [] : [...app.querySelectorAll('#question-list .editor-de-pregunta')].map((card) => ({
                     enunciado: card.querySelector('.question-prompt').value,
                     respuesta: card.querySelector('.question-answer').value,
                     tipo: card.querySelector('.question-type').value
                 }));
+                const content = gameActivity
+                    ? [...app.querySelectorAll('#activity-content-list .activity-content-item')].map((card) => {
+                        const left = card.querySelector('.activity-content-left').value;
+                        if (type === 'ordena-historia') return left;
+                        return { frente: left, reverso: card.querySelector('.activity-content-right').value };
+                    })
+                    : [];
                 const activity = activityEnabled ? {
                     titulo: fields.get('activity-title'),
                     instrucciones: fields.get('activity-instructions'),
                     minutos: fields.get('activity-minutes'),
+                    tipo: type,
+                    contenido: content,
                     preguntas: questions
                 } : null;
                 saveButton.disabled = true;

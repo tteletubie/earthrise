@@ -133,6 +133,8 @@ const templateShells = {
     rootClass: 'actividad-en-proyeccin',
     activeNav: 'library',
     showBooksLink: false,
+    hideTopBar: true,
+    hideSidebar: true,
     profileType: 'teacher',
     fallbackInitials: 'MG',
     fallbackName: 'María García',

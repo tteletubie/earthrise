@@ -19,6 +19,72 @@
     src: url("fonts/source-sans-3-700.ttf") format("truetype");
 }
 
+.app-layout.projection-layout {
+    position: relative;
+}
+
+#app > .app-layout.projection-layout > .navegacin-lateral {
+    position: absolute;
+    z-index: 20;
+    inset: 0 auto 0 0;
+    width: 224px;
+    height: 100%;
+    flex: 0 0 224px;
+    transform: translateX(-100%);
+    box-shadow: 8px 0 28px rgb(38 61 52 / 16%);
+    transition: transform 280ms cubic-bezier(0.2, 0.75, 0.3, 1);
+}
+
+#app > .app-layout.projection-layout.sidebar-visible > .navegacin-lateral {
+    transform: translateX(0);
+}
+
+#app > .app-layout.projection-layout > .rea-de-trabajo {
+    width: 100%;
+    flex: 1 1 100%;
+}
+
+.projection-sidebar-trigger {
+    position: absolute;
+    z-index: 19;
+    inset: 0 auto 0 0;
+    display: flex;
+    width: 18px;
+    align-items: center;
+    justify-content: center;
+    border: 0;
+    padding: 0;
+    background: transparent;
+    cursor: pointer;
+}
+
+.projection-sidebar-trigger span {
+    width: 4px;
+    height: 52px;
+    border-radius: 4px;
+    background: #789185;
+    opacity: 0.35;
+    transition: opacity 160ms ease, height 160ms ease;
+}
+
+.projection-sidebar-trigger:hover span,
+.projection-sidebar-trigger:focus-visible span {
+    height: 72px;
+    opacity: 0.8;
+}
+
+.projection-sidebar-trigger:focus-visible {
+    outline: 2px solid #6f957f;
+    outline-offset: -3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #app > .app-layout.projection-layout > .navegacin-lateral,
+    .projection-sidebar-trigger span {
+        transition: none;
+    }
+}
+
 .actividad-en-proyeccin,
 .actividad-en-proyeccin *{
     box-sizing: border-box;
@@ -551,4 +617,368 @@
 .actividad-en-proyeccin .siguiente-pregunta[aria-disabled="true"]{
     opacity: 0.55;
     cursor: default;
+}
+
+.actividad-en-proyeccin .activity-game-page {
+    display: flex;
+    width: 100%;
+    min-height: 0;
+    flex: 1;
+    flex-direction: column;
+    gap: 20px;
+    overflow: auto;
+    padding: 24px clamp(24px, 6vw, 88px);
+}
+
+.activity-game-heading {
+    max-width: 1000px;
+}
+
+.activity-game-heading .ttulo {
+    margin: 8px 0;
+}
+
+.activity-game-heading p {
+    margin: 0;
+    color: #52685c;
+    font-size: clamp(16px, 2vw, 22px);
+    line-height: 1.4;
+}
+
+.matching-game,
+.sequence-game {
+    display: flex;
+    width: 100%;
+    min-height: 0;
+    flex: 1;
+    flex-direction: column;
+    gap: 16px;
+    border: 1px solid #dddcd1;
+    border-radius: 10px;
+    padding: clamp(16px, 3vw, 28px);
+    background: #fffefa;
+}
+
+.game-status,
+.game-actions,
+.sequence-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.game-status {
+    color: #52685c;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.memory-board {
+    display: grid;
+    min-height: 0;
+    flex: 1;
+    grid-template-columns: repeat(auto-fit, minmax(112px, 1fr));
+    grid-auto-rows: minmax(82px, 1fr);
+    gap: 12px;
+    overflow: auto;
+}
+
+.memory-card {
+    position: relative;
+    display: flex;
+    min-height: 82px;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #cbd6cb;
+    border-radius: 9px;
+    padding: 12px;
+    background: #e6ede3;
+    color: #263d34;
+    font: 600 clamp(14px, 1.5vw, 20px)/1.3 "Source Sans 3", sans-serif;
+    text-align: center;
+    cursor: pointer;
+    transition: transform 160ms ease, background 160ms ease, border-color 160ms ease;
+}
+
+.memory-card:hover:not(:disabled) {
+    transform: translateY(-2px);
+    border-color: #6f957f;
+}
+
+.memory-card-cover {
+    font-size: 30px;
+    color: #285344;
+}
+
+.memory-card-value {
+    display: none;
+}
+
+.memory-card.is-revealed,
+.memory-card.is-matched {
+    background: #fffefa;
+}
+
+.memory-card.is-revealed .memory-card-cover,
+.memory-card.is-matched .memory-card-cover {
+    display: none;
+}
+
+.memory-card.is-revealed .memory-card-value,
+.memory-card.is-matched .memory-card-value {
+    display: inline;
+}
+
+.memory-card.is-matched {
+    border-color: #6f957f;
+    background: #e6ede3;
+}
+
+.memory-card:focus-visible,
+.sequence-option:focus-visible,
+.activity-game-page button:focus-visible {
+    outline: 3px solid #6f957f;
+    outline-offset: 2px;
+}
+
+.game-feedback {
+    margin: 0;
+    color: #52685c;
+    font-size: 16px;
+}
+
+.actividad-en-proyeccin .game-actions .botn3,
+.actividad-en-proyeccin .sequence-actions .botn3,
+.actividad-en-proyeccin .sequence-actions .botn5 {
+    min-height: 42px;
+    border-radius: 6px;
+    padding: 0 16px;
+    color: #285344;
+    font: 600 15px/1.2 "Source Sans 3", sans-serif;
+    cursor: pointer;
+}
+
+.actividad-en-proyeccin .sequence-actions .botn5 {
+    border: 1px solid #285344;
+    background: #285344;
+    color: #fff;
+}
+
+.actividad-en-proyeccin .sequence-actions button:disabled {
+    cursor: default;
+    opacity: 0.5;
+}
+
+.sequence-columns {
+    display: grid;
+    min-height: 0;
+    flex: 1;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.sequence-column {
+    display: flex;
+    min-height: 0;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.sequence-column h2 {
+    margin: 0;
+    color: #285344;
+    font-size: 18px;
+}
+
+.sequence-options,
+.sequence-answer {
+    display: flex;
+    min-height: 0;
+    flex: 1;
+    flex-direction: column;
+    gap: 8px;
+    overflow: auto;
+    margin: 0;
+    padding: 0;
+}
+
+.sequence-answer {
+    padding-left: 32px;
+}
+
+.sequence-option,
+.sequence-answer li {
+    border: 1px solid #dddcd1;
+    border-radius: 6px;
+    padding: 12px 14px;
+    background: #f6f4ed;
+    color: #263d34;
+    font: 600 16px/1.35 "Source Sans 3", sans-serif;
+}
+
+.sequence-option {
+    text-align: left;
+    cursor: pointer;
+}
+
+.sequence-option:disabled {
+    opacity: 0.48;
+}
+
+.sequence-option.is-correct {
+    border-color: #6f957f;
+    background: #e6ede3;
+}
+
+.sequence-option.is-incorrect {
+    border-color: #d7a29a;
+    background: #f8e8e4;
+}
+
+.sequence-actions {
+    justify-content: flex-end;
+}
+
+.actividad-en-proyeccin .siguiente-pregunta:disabled,
+.actividad-en-proyeccin .volver-al-libro,
+.actividad-en-proyeccin .siguiente-pregunta {
+    font-family: "Source Sans 3", sans-serif;
+    cursor: pointer;
+}
+
+.actividad-en-proyeccin .siguiente-pregunta:disabled {
+    opacity: 0.55;
+    cursor: default;
+}
+
+@media (max-width: 1024px) {
+    .actividad-en-proyeccin {
+        height: 100vh;
+        min-height: 0;
+    }
+
+    .actividad-en-proyeccin .barra-de-proyeccin {
+        height: auto;
+        min-height: 58px;
+        padding: 8px 18px;
+    }
+
+    .actividad-en-proyeccin .pregunta-para-el-grupo {
+        width: 100%;
+        height: auto;
+        min-height: 0;
+        flex: 1;
+        padding: 20px;
+        gap: 16px;
+    }
+
+    .actividad-en-proyeccin .ttulo-de-la-actividad,
+    .actividad-en-proyeccin .pregunta-1-recordar,
+    .actividad-en-proyeccin .consigna-de-conversacin,
+    .actividad-en-proyeccin .pregunta-para-proyectar,
+    .actividad-en-proyeccin .invitacin-a-participar,
+    .actividad-en-proyeccin .respuesta-de-apoyo-oculta-al {
+        width: 100%;
+        height: auto;
+    }
+
+    .actividad-en-proyeccin .pregunta-1-recordar {
+        min-height: 0;
+        flex: 1;
+        padding: 24px;
+    }
+
+    .actividad-en-proyeccin .consigna-de-conversacin {
+        min-height: 0;
+        flex: 1;
+        font-size: clamp(30px, 5vw, 52px);
+    }
+
+    .actividad-en-proyeccin .pregunta-para-proyectar {
+        display: block;
+    }
+
+    .actividad-en-proyeccin .invitacin-a-participar {
+        font-size: clamp(18px, 2.5vw, 24px);
+    }
+
+    .actividad-en-proyeccin .navegacin-de-actividad {
+        height: auto;
+        min-height: 86px;
+        padding: 12px 18px;
+    }
+
+    .actividad-en-proyeccin .volver-al-libro,
+    .actividad-en-proyeccin .siguiente-pregunta {
+        width: auto;
+        min-width: 118px;
+    }
+
+    .actividad-en-proyeccin .progreso-de-la-actividad {
+        width: auto;
+        min-width: 0;
+        flex: 1;
+    }
+}
+
+@media (max-width: 700px) {
+    .actividad-en-proyeccin .barra-de-proyeccin {
+        min-height: 96px;
+        flex-wrap: wrap;
+        gap: 4px;
+        overflow: visible;
+        padding: 8px 12px;
+    }
+
+    .actividad-en-proyeccin .libro-y-modo-de-proyeccin,
+    .actividad-en-proyeccin .opciones-de-proyeccin {
+        width: 100%;
+        min-width: 0;
+        justify-content: space-between;
+    }
+
+    .actividad-en-proyeccin .opciones-de-proyeccin {
+        justify-content: flex-end;
+    }
+
+    .actividad-en-proyeccin .navegacin-de-actividad {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .actividad-en-proyeccin .progreso-de-la-actividad {
+        order: -1;
+        flex: 1 1 100%;
+    }
+
+    .actividad-en-proyeccin .activity-game-page {
+        padding: 16px;
+    }
+
+    .memory-board {
+        grid-template-columns: repeat(auto-fit, minmax(88px, 1fr));
+        grid-auto-rows: minmax(74px, 1fr);
+        gap: 8px;
+    }
+
+    .memory-card {
+        min-height: 74px;
+        padding: 8px;
+    }
+
+    .sequence-columns {
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: 1fr 1fr;
+    }
+
+    .game-actions,
+    .sequence-actions {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .sequence-actions button {
+        width: 100%;
+    }
 }
