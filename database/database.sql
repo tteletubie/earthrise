@@ -30,6 +30,7 @@ CREATE TABLE IF NOT EXISTS usuario (
   nombre VARCHAR(80) NOT NULL,
   apellido_paterno VARCHAR(100) NOT NULL,
   id_grado INTEGER NOT NULL,
+  es_sistema INTEGER NOT NULL DEFAULT 0,
   fecha_creacion DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
   FOREIGN KEY (id_grado) REFERENCES grado (id_grado)
 );
@@ -82,6 +83,12 @@ CREATE TABLE IF NOT EXISTS pagina_libro (
   orden INTEGER NOT NULL,
   imagen_url VARCHAR(1000) NOT NULL,
   texto TEXT NOT NULL,
+  FOREIGN KEY (id_libro) REFERENCES libro (id_libro) ON DELETE CASCADE
+);
+
+CREATE TABLE IF NOT EXISTS libro_seed (
+  seed_key VARCHAR(100) PRIMARY KEY,
+  id_libro INTEGER NOT NULL UNIQUE,
   FOREIGN KEY (id_libro) REFERENCES libro (id_libro) ON DELETE CASCADE
 );
 

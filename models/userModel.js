@@ -9,7 +9,7 @@ class UserModel {
   }
 
   static getActiveTeacher() {
-    const stmt = db.prepare(`SELECT u.*, g.nombre AS grado_nombre FROM usuario u JOIN grado g ON u.id_grado = g.id_grado ORDER BY u.id_usuario DESC LIMIT 1 `);
+    const stmt = db.prepare(`SELECT u.*, g.nombre AS grado_nombre FROM usuario u JOIN grado g ON u.id_grado = g.id_grado WHERE u.es_sistema = 0 ORDER BY u.id_usuario DESC LIMIT 1`);
     return stmt.get();
   }
 }

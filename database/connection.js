@@ -36,5 +36,8 @@ addColumnIfMissing('libro', 'tipo_contenido', "VARCHAR(10) NOT NULL DEFAULT 'pdf
 addColumnIfMissing('libro', 'minutos_lectura', 'INTEGER');
 addColumnIfMissing('libro', 'estado', "VARCHAR(20) NOT NULL DEFAULT 'Borrador'");
 addColumnIfMissing('actividad', 'minutos', 'INTEGER NOT NULL DEFAULT 8');
+addColumnIfMissing('usuario', 'es_sistema', 'INTEGER NOT NULL DEFAULT 0');
+
+require('./seedBooks')(db);
 
 module.exports = db;
