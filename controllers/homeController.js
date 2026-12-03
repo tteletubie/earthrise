@@ -1,8 +1,33 @@
 (function () {
+    let closingProfileDialog = null;
+
     function closeProfileDialog(app) {
         const profileDialog = app.querySelector(".registro-del-maestro");
-        profileDialog?.remove();
-        document.body.style.overflow = "";
+        if (!profileDialog) {
+            document.body.style.overflow = "";
+            return Promise.resolve();
+        }
+        if (closingProfileDialog) return closingProfileDialog;
+
+        const duration = window.matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 180;
+        if (!duration) {
+            profileDialog.remove();
+            document.body.style.overflow = "";
+            return Promise.resolve();
+        }
+
+        profileDialog.classList.add("is-closing");
+        profileDialog.inert = true;
+        closingProfileDialog = new Promise((resolve) => {
+            window.setTimeout(() => {
+                profileDialog.remove();
+                profileDialog.inert = false;
+                document.body.style.overflow = "";
+                closingProfileDialog = null;
+                resolve();
+            }, duration);
+        });
+        return closingProfileDialog;
     }
 
     function bindRoute(app, navigate, selector, route) {
@@ -111,7 +136,7 @@
             return;
             }
 
-            closeProfileDialog(app);
+            await closeProfileDialog(app);
             navigate("#home");
         });
 

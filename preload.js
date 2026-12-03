@@ -5,6 +5,16 @@ contextBridge.exposeInMainWorld('api', {
     create: (data) => ipcRenderer.invoke('usuario:create', data),
     getActive: () => ipcRenderer.invoke('usuario:getActive')
   },
+  settings: {
+    update: (data) => ipcRenderer.invoke('settings:update', data)
+  },
+  backup: {
+    export: () => ipcRenderer.invoke('backup:export'),
+    import: () => ipcRenderer.invoke('backup:import')
+  },
+  app: {
+    factoryReset: () => ipcRenderer.invoke('app:factory-reset')
+  },
   catalog: {
     getOptions: () => ipcRenderer.invoke('catalog:options'),
     list: () => ipcRenderer.invoke('catalog:list'),

@@ -7,11 +7,12 @@
         <span aria-hidden="true"></span>
     </button>
     {% endif %}
-    {{ appShell.sidebar(shell, usuario) }}
+    {{ appShell.sidebar(shell, usuario, configuracion) }}
     <main class="rea-de-trabajo">
         {% if not shell.hideTopBar %}
         {{ appShell.navbar(shell) }}
         {% endif %}
         {% block content %}{% endblock %}
     </main>
+    {{ appShell.settingsDialog(usuario, configuracion, grados) }}
 </div>

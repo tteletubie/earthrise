@@ -1,5 +1,14 @@
 PRAGMA foreign_keys = ON;
 
+CREATE TABLE IF NOT EXISTS configuracion (
+  clave VARCHAR(80) PRIMARY KEY,
+  valor TEXT NOT NULL
+);
+
+INSERT OR IGNORE INTO configuracion (clave, valor) VALUES
+  ('nombre_escuela', 'Primaria Los Encinos'),
+  ('frase_escuela', 'Un libro, muchas formas de aprender.');
+
 CREATE TABLE IF NOT EXISTS categoria (
   id_categoria INTEGER PRIMARY KEY AUTOINCREMENT,
   nombre VARCHAR(60) NOT NULL UNIQUE

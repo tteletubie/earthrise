@@ -1,4 +1,4 @@
-{% macro sidebar(shell, usuario) %}
+{% macro sidebar(shell, usuario, configuracion) %}
 <aside class="navegacin-lateral"{% if shell.hideSidebar %} id="projection-sidebar"{% endif %}>
     <div class="accesos">
         <div class="identidad-escolar">
@@ -41,10 +41,16 @@
     <div class="sesin">
         <div class="informacin-de-la-escuela">
             <i class="school-icon" data-lucide="school" aria-hidden="true"></i>
-            <div class="etiqueta">Primaria Los Encinos</div>
-            <div class="descripcin2">Un libro, muchas formas de aprender.</div>
+            <div class="etiqueta">{{ configuracion.nombre }}</div>
+            <div class="descripcin2">{{ configuracion.frase }}</div>
         </div>
+        {% if usuario %}
+        <button class="usuario settings-trigger" type="button" data-settings-open
+            aria-haspopup="dialog" aria-controls="settings-dialog"
+            aria-label="Abrir configuración del perfil">
+        {% else %}
         <div class="usuario">
+        {% endif %}
             <div class="iniciales">
                 <b class="subttulo">
                     {% if usuario %}
@@ -66,13 +72,140 @@
                     <div class="descripcin">Completa tu perfil</div>
                 {% endif %}
             </div>
-        </div>
-        <div class="cerrar-sesin">
-            <i class="log-out-icon" data-lucide="log-out" aria-hidden="true"></i>
-            <div class="subttulo">Cerrar sesión</div>
-        </div>
+            {% if usuario %}<i data-lucide="settings" aria-hidden="true"></i>{% endif %}
+        {% if usuario %}</button>{% else %}</div>{% endif %}
     </div>
 </aside>
+{% endmacro %}
+
+{% macro settingsDialog(usuario, configuracion, grados) %}
+{% if usuario %}
+<div class="settings-dialog-overlay" id="settings-dialog" role="dialog" aria-modal="true"
+    aria-labelledby="settings-title" hidden>
+    <form class="settings-dialog" data-settings-form>
+        <header class="settings-dialog-header">
+            <div>
+                <div class="settings-eyebrow">ESPACIO DEL MAESTRO</div>
+                <h2 id="settings-title">Configuración</h2>
+                <p>Personaliza los datos de tu perfil y de tu escuela.</p>
+            </div>
+            <button class="settings-close" type="button" data-settings-close aria-label="Cerrar configuración">
+                <i data-lucide="x" aria-hidden="true"></i>
+            </button>
+        </header>
+        <div class="settings-body">
+            <nav class="settings-nav" role="tablist" aria-label="Secciones de configuración" aria-orientation="vertical">
+                <button class="settings-tab" id="settings-tab-profile" type="button" role="tab"
+                    aria-selected="true" aria-controls="settings-panel-profile" data-settings-tab="profile">
+                    <i data-lucide="user-round" aria-hidden="true"></i><span>Perfil</span>
+                </button>
+                <button class="settings-tab" id="settings-tab-school" type="button" role="tab"
+                    aria-selected="false" aria-controls="settings-panel-school" data-settings-tab="school" tabindex="-1">
+                    <i data-lucide="school" aria-hidden="true"></i><span>Escuela</span>
+                </button>
+                <button class="settings-tab" id="settings-tab-backup" type="button" role="tab"
+                    aria-selected="false" aria-controls="settings-panel-backup" data-settings-tab="backup" tabindex="-1">
+                    <i data-lucide="archive" aria-hidden="true"></i><span>Respaldo</span>
+                </button>
+                <button class="settings-tab settings-tab-danger" id="settings-tab-system" type="button" role="tab"
+                    aria-selected="false" aria-controls="settings-panel-system" data-settings-tab="system" tabindex="-1">
+                    <i data-lucide="triangle-alert" aria-hidden="true"></i><span>Sistema</span>
+                </button>
+            </nav>
+            <div class="settings-content">
+                <section class="settings-panel" id="settings-panel-profile" role="tabpanel"
+                    aria-labelledby="settings-tab-profile" data-settings-panel="profile">
+                    <div class="settings-section" aria-labelledby="settings-profile-title">
+                        <h3 id="settings-profile-title">Perfil del maestro</h3>
+                        <div class="settings-fields">
+                            <label class="settings-field">
+                                <span>Nombre</span>
+                                <input name="nombre" maxlength="80" required value="{{ usuario.nombre }}">
+                            </label>
+                            <label class="settings-field">
+                                <span>Apellido</span>
+                                <input name="apellido" maxlength="100" required value="{{ usuario.apellido_paterno }}">
+                            </label>
+                            <label class="settings-field">
+                                <span>Grado</span>
+                                <select name="grado" required>
+                                    {% for grado in grados %}
+                                    <option value="{{ grado.id }}" {% if grado.id == usuario.id_grado %}selected{% endif %}>
+                                        {{ grado.nombre }}
+                                    </option>
+                                    {% endfor %}
+                                </select>
+                            </label>
+                        </div>
+                    </div>
+                </section>
+                <section class="settings-panel" id="settings-panel-school" role="tabpanel"
+                    aria-labelledby="settings-tab-school" data-settings-panel="school" hidden>
+                    <div class="settings-section" aria-labelledby="settings-school-title">
+                        <h3 id="settings-school-title">Datos de la escuela</h3>
+                        <div class="settings-fields">
+                            <label class="settings-field">
+                                <span>Nombre de la escuela</span>
+                                <input name="nombreEscuela" maxlength="100" required value="{{ configuracion.nombre }}">
+                            </label>
+                            <label class="settings-field">
+                                <span>Frase de la escuela</span>
+                                <input name="fraseEscuela" maxlength="160" value="{{ configuracion.frase }}">
+                            </label>
+                        </div>
+                    </div>
+                </section>
+                <section class="settings-panel" id="settings-panel-backup" role="tabpanel"
+                    aria-labelledby="settings-tab-backup" data-settings-panel="backup" hidden>
+                    <div class="settings-section">
+                        <h3>Respaldo de biblioteca</h3>
+                        <p class="settings-description">Guarda tus libros, portadas, archivos, páginas y actividades en un archivo ZIP para moverlos a otra computadora.</p>
+                        <div class="backup-actions">
+                            <article class="backup-card">
+                                <div class="backup-card-icon"><i data-lucide="download" aria-hidden="true"></i></div>
+                                <div class="backup-card-copy">
+                                    <h4>Exportar biblioteca</h4>
+                                    <p>Crea un respaldo ZIP con todos los libros y actividades guardados.</p>
+                                </div>
+                                <button class="settings-save" type="button" data-backup-export>Exportar ZIP</button>
+                            </article>
+                            <article class="backup-card">
+                                <div class="backup-card-icon"><i data-lucide="upload" aria-hidden="true"></i></div>
+                                <div class="backup-card-copy">
+                                    <h4>Importar biblioteca</h4>
+                                    <p>Reemplaza los libros y actividades actuales con los del ZIP. Conserva el perfil y los datos de la escuela.</p>
+                                </div>
+                                <button class="settings-cancel" type="button" data-backup-import>Elegir ZIP</button>
+                            </article>
+                        </div>
+                        <div class="settings-status" data-backup-status role="status" aria-live="polite" hidden></div>
+                    </div>
+                </section>
+                <section class="settings-panel" id="settings-panel-system" role="tabpanel"
+                    aria-labelledby="settings-tab-system" data-settings-panel="system" hidden>
+                    <div class="settings-section">
+                        <h3>Restablecimiento de fábrica</h3>
+                        <p class="settings-description">Borra el perfil, la configuración, los libros y los archivos guardados en esta computadora. La aplicación se reiniciará; las lecturas de muestra de EarthRise se volverán a cargar.</p>
+                        <div class="settings-danger-card">
+                            <div>
+                                <h4>Esta acción no se puede deshacer</h4>
+                                <p>Exporta primero tu biblioteca si quieres conservar tus libros y actividades.</p>
+                            </div>
+                            <button class="settings-reset" type="button" data-factory-reset>Restablecer y reiniciar</button>
+                        </div>
+                        <div class="settings-status" data-reset-status role="status" aria-live="polite" hidden></div>
+                    </div>
+                </section>
+            </div>
+        </div>
+        <div class="settings-error" data-settings-error role="alert" hidden></div>
+        <footer class="settings-actions" data-settings-save-actions>
+            <button class="settings-cancel" type="button" data-settings-close>Cancelar</button>
+            <button class="settings-save" type="submit">Guardar cambios</button>
+        </footer>
+    </form>
+</div>
+{% endif %}
 {% endmacro %}
 
 {% macro navbar(shell) %}

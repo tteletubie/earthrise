@@ -226,6 +226,7 @@
       if (window.lucide) {
         window.lucide.createIcons();
       }
+      window.SettingsViewController?.initialize(app, navigate);
       if (route.controller === 'home') {
         window.HomeController?.initialize(app, navigate);
       }

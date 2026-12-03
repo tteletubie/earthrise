@@ -3,8 +3,11 @@ const path = require('node:path');
 const fs = require('node:fs');
 const nunjucks = require('nunjucks');
 const registerUserController = require('./controllers/userController');
+const registerSettingsController = require('./controllers/settingsController');
+const registerBackupController = require('./controllers/backupController');
 const registerCatalogController = require('./controllers/catalogController');
 const UserModel = require('./models/userModel');
+const SettingsModel = require('./models/settingsModel');
 const CatalogModel = require('./models/catalogModel');
 
 Menu.setApplicationMenu(null);
@@ -162,6 +165,8 @@ ipcMain.handle('templates:render', async (event, templateName, bookId) => {
     const activeUser = UserModel.getActiveTeacher();
     const context = {
       usuario: activeUser || null,
+      configuracion: SettingsModel.getSchool(),
+      grados: UserModel.getGrades(),
       shell: templateShells[templateName]
     };
     if (templateName === 'home/home.njk' || templateName === 'admin/home/home.njk') {
@@ -210,6 +215,8 @@ app.whenReady().then(() => {
   }
   verifyTemplates();
   registerUserController();
+  registerSettingsController();
+  registerBackupController();
   registerCatalogController();
   createWindow();
 
