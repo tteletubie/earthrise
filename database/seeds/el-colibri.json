@@ -1,0 +1,36 @@
+{
+  "key": "el-colibri",
+  "title": "El colibrí",
+  "author": "Relato tradicional",
+  "description": "Un pequeño colibrí recorre la selva y acerca a las personas a la naturaleza. Con su vuelo y su visita a las flores, inspira a niñas, niños y familias a cuidar la vida que los rodea.",
+  "category": "Naturaleza",
+  "grade": "2°",
+  "minutes": 6,
+  "cover": "cover.jpg",
+  "pages": [
+    {
+      "image": "page-01.jpg",
+      "text": "Hace mucho tiempo, en una selva llena de árboles, vivían personas y animales. Todos compartían el mismo hogar, aunque a veces olvidaban lo importante que era cuidarlo."
+    },
+    {
+      "image": "page-02.jpg",
+      "text": "Un día, un pequeño colibrí se acercó a la comunidad. Su vuelo era tan rápido y ligero que todos se quedaron mirándolo con asombro."
+    },
+    {
+      "image": "page-03.jpg",
+      "text": "El colibrí visitaba las flores una por una. Al llevar polen de una flor a otra, ayudaba a que nacieran nuevas plantas."
+    },
+    {
+      "image": "page-04.jpg",
+      "text": "Las niñas y los niños quisieron seguirlo. Entonces aprendieron que, aunque era pequeño, el colibrí hacía algo muy importante por la selva."
+    },
+    {
+      "image": "page-05.jpg",
+      "text": "Las familias también comprendieron su labor y comenzaron a proteger las flores y los árboles. Pronto, el jardín se llenó de colores y vida."
+    },
+    {
+      "image": "page-06.jpg",
+      "text": "Desde entonces, cada vez que veían un colibrí, recordaban que todos podemos ayudar a cuidar la naturaleza, incluso con acciones pequeñas."
+    }
+  ]
+}
