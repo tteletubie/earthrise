@@ -1,0 +1,37 @@
+{
+  "key": "nina-bonita",
+  "title": "Niña bonita",
+  "author": "Ana María Machado",
+  "illustrator": "Lucía Cristerna Aragon",
+  "description": "Un conejo blanco intenta sin éxito volverse negro imitando los secretos inventados por una niña bonita. Al descubrir que su belleza viene de los encantos de su abuela, el conejo se casa con una coneja negra y juntos tienen una hija negrita de la que la niña es madrina.",
+  "category": "Lenguaje",
+  "grade": "2°",
+  "minutes": 8,
+  "cover": "cover.jpg",
+  "pages": [
+    {
+      "image": "page-01.jpg",
+      "text": "Había una vez una niña muy bonita, de ojos como aceitunas negras, cabello rizado como la noche y piel oscura y lustrosa. A su mamá le encantaba peinarla con trencitas y cintas de colores, haciendo que pareciera una princesa africana o un hada de la Luna."
+    },
+    {
+      "image": "page-02.jpg",
+      "text": "A su lado vivía un conejo blanco de orejas rosadas y ojos rojos que la admiraba profundamente. El conejo soñaba con casarse y tener una hija negrita y tan linda como ella.\n\nUn día le preguntó cuál era su secreto para ser tan negrita, y la niña inventó que de pequeña le había caído un frasco de tinta negra. El conejo se echó tinta encima, pero un aguacero se la lavó y volvió a quedar blanco."
+    },
+    {
+      "image": "page-03.jpg",
+      "text": "Regresó a preguntarle y ella dijo que quizá fue por tomar mucho café negro. El conejo bebió tanto café que no durmió en toda la noche y solo pasó haciendo pipí, sin cambiar de color.\n\nVolvió a insistir y, tras otro intento fallido donde pasó la noche haciendo pupú, le preguntó una vez más. Entonces la niña respondió que tal vez fue por comer mucha uva negra; el conejo se atiborró de uvas hasta que le dolió la barriga, pero siguió igual."
+    },
+    {
+      "image": "page-04.jpg",
+      "text": "Cuando la niña estaba por inventar algo sobre frijoles negros, su madre aclaró que no había ningún secreto, sino los encantos de una abuela negra que había tenido. El conejo entendió que las personas se parecen a sus ancestros y que, para tener una hija así, debía casarse con una coneja negra."
+    },
+    {
+      "image": "page-05.jpg",
+      "text": "Pronto conoció a una coneja oscura como la noche que lo encontró muy simpático. Se enamoraron, se casaron y tuvieron muchísimos conejitos de distintos colores, incluida una conejita bien negrita de la que la niña bonita fue madrina."
+    },
+    {
+      "image": "page-06.jpg",
+      "text": "Cuando la conejita negra salía a pasear y le preguntaban su secreto para ser tan bonita, ella respondía que no había ningún secreto, sino los encantos de su madre."
+    }
+  ]
+}
