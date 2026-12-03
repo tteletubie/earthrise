@@ -1,3 +1,9 @@
-- Fix db user table.
-- Fix book creation scroll.
-- Fix scrollbars.
+- **Modify / Restart teachers profile**
+- Change playPageTurnSound() audio
+- Show "Ir a la actividad" button only at the last page of book
+- Change redirections ratio (whole button, not only text)
+- Cropped cover in Lesly's screen
+- Filter books by grade from beginning
+- Different types of questions
+- Center teachers icon
+- Fix "Cargando..." button in admin 
