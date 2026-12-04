@@ -1,6 +1,25 @@
 (() => {
     function initialize(app, navigate, params) {
         window.ProjectionController?.initializeSidebar(app);
+        const activityContent = app.querySelector('.actividad-en-proyeccin');
+        const decreaseContent = app.querySelector('#decreaseActivityContent');
+        const increaseContent = app.querySelector('#increaseActivityContent');
+        let contentZoom = 1;
+        const updateContentZoom = () => {
+            activityContent?.style.setProperty('--activity-content-zoom', String(contentZoom));
+            if (decreaseContent) decreaseContent.disabled = contentZoom <= 0.7;
+            if (increaseContent) increaseContent.disabled = contentZoom >= 1.3;
+        };
+        decreaseContent?.addEventListener('click', () => {
+            contentZoom = Math.max(0.7, Math.round((contentZoom - 0.1) * 10) / 10);
+            updateContentZoom();
+        });
+        increaseContent?.addEventListener('click', () => {
+            contentZoom = Math.min(1.3, Math.round((contentZoom + 0.1) * 10) / 10);
+            updateContentZoom();
+        });
+        updateContentZoom();
+
         const returnToBook = () => navigate(`#book?bookId=${encodeURIComponent(params.get('bookId'))}`);
         const backToBook = app.querySelector('#detailView');
         backToBook?.addEventListener('click', returnToBook);

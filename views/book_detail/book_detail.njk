@@ -112,20 +112,6 @@
                         </div>
                         {% endif %}
                     </div>
-                    <div class="orientacin-para-el-maestro">
-                        <div class="preparacin">
-                            <i class="school-icon" data-lucide="lightbulb" aria-hidden="true"></i>
-
-                            <div class="etiqueta2">Antes de abrir el cuento</div>
-                        </div>
-                        <div class="descripcin15">{{ libro.descripcion or 'Lee el libro con el grupo y conversen sobre la historia.' }}</div>
-                        <div class="etiqueta24">
-                            {% if not libro.activity %}Sin actividad asociada
-                            {% elif libro.activity.tipo == 'memorama' or libro.activity.tipo == 'vocabulario' %}{{ libro.activity.contenido | length }} parejas · {{ libro.activity.minutos }} min
-                            {% elif libro.activity.tipo == 'ordena-historia' %}{{ libro.activity.contenido | length }} escenas · {{ libro.activity.minutos }} min
-                            {% else %}{{ libro.activity.preguntas | length }} preguntas · {{ libro.activity.minutos }} min{% endif %}
-                        </div>
-                    </div>
                 </div>
                 <div class="descripcin16">Material de lectura para uso en el aula · Primaria Los Encinos</div>
             </div>

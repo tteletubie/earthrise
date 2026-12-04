@@ -1,110 +1,122 @@
 {% extends "layouts/app.njk" %}
 
 {% block content %}
-    <div class="actividad-en-proyeccin">
-        <div class="barra-de-proyeccin">
-            <div class="libro-y-modo-de-proyeccin">
-                <i class="book-open-icon" data-lucide="book-open" aria-hidden="true"></i>
-                <div class="subttulo">{{ libro.titulo }}</div>
-                <div class="etiqueta"><div class="subttulo">Actividad proyectada</div></div>
-            </div>
-            <div class="opciones-de-proyeccin">
-                <button class="botn3" id="exitActivity" type="button">
-                    <i class="minimize-2-icon" data-lucide="minimize-2" aria-hidden="true"></i>
-                    <span class="subttulo">Salir de proyección</span>
-                </button>
+<div class="actividad-en-proyeccin">
+    <div class="barra-de-proyeccin">
+        <div class="libro-y-modo-de-proyeccin">
+            <i class="book-open-icon" data-lucide="book-open" aria-hidden="true"></i>
+            <div class="subttulo">{{ libro.titulo }}</div>
+            <div class="etiqueta">
+                <div class="subttulo">Actividad proyectada</div>
             </div>
         </div>
-        {% if libro.activity %}
-        {% if libro.activity.tipo == 'memorama' or libro.activity.tipo == 'vocabulario' %}
-        <main class="activity-game-page">
-            <div class="activity-game-heading">
-                <div class="contexto-de-la">DESPUÉS DE LA LECTURA · {{ 'MEMORAMA' if libro.activity.tipo == 'memorama' else 'VOCABULARIO' }}</div>
-                <h1 class="ttulo">{{ libro.activity.titulo }}</h1>
-                <p>{{ libro.activity.instrucciones }}</p>
+        <div class="opciones-de-proyeccin">
+            <button class="activity-text-size" id="decreaseActivityContent" type="button"
+                aria-label="Reducir tamaño del contenido" title="Reducir tamaño del contenido">A−</button>
+            <button class="activity-text-size" id="increaseActivityContent" type="button"
+                aria-label="Aumentar tamaño del contenido" title="Aumentar tamaño del contenido">A+</button>
+            <button class="botn3" id="exitActivity" type="button">
+                <i class="minimize-2-icon" data-lucide="minimize-2" aria-hidden="true"></i>
+                <span class="subttulo">Salir de proyección</span>
+            </button>
+        </div>
+    </div>
+    {% if libro.activity %}
+    {% if libro.activity.tipo == 'memorama' or libro.activity.tipo == 'vocabulario' %}
+    <main class="activity-game-page">
+        <div class="activity-game-heading">
+            <div class="contexto-de-la">DESPUÉS DE LA LECTURA · {{ 'MEMORAMA' if libro.activity.tipo == 'memorama' else
+                'VOCABULARIO' }}</div>
+            <h1 class="ttulo">{{ libro.activity.titulo }}</h1>
+        </div>
+        <section class="matching-game" data-matching-game data-game-type="{{ libro.activity.tipo }}">
+            <div class="game-status" id="game-status" aria-live="polite">
+                <span id="game-progress">0 de {{ libro.activity.contenido | length }} parejas</span>
+                <span id="game-moves">0 intentos</span>
             </div>
-            <section class="matching-game" data-matching-game data-game-type="{{ libro.activity.tipo }}">
-                <div class="game-status" id="game-status" aria-live="polite">
-                    <span id="game-progress">0 de {{ libro.activity.contenido | length }} parejas</span>
-                    <span id="game-moves">0 intentos</span>
-                </div>
-                <div class="memory-board">
-                    {% for item in libro.activity.contenido %}
-                    <button class="memory-card" type="button" data-memory-card data-pair="{{ loop.index0 }}"
-                        aria-label="Voltear tarjeta {{ loop.index }}">
-                        <span class="memory-card-cover" aria-hidden="true">?</span>
-                        <span class="memory-card-value">{{ item.frente }}</span>
-                    </button>
-                    <button class="memory-card" type="button" data-memory-card data-pair="{{ loop.index0 }}"
-                        aria-label="Voltear tarjeta {{ loop.index + libro.activity.contenido | length }}">
-                        <span class="memory-card-cover" aria-hidden="true">?</span>
-                        <span class="memory-card-value">{{ item.reverso }}</span>
-                    </button>
-                    {% endfor %}
-                </div>
-                <div class="game-actions">
-                    <p class="game-feedback" id="game-feedback" role="status">Volteen dos tarjetas para encontrar una pareja.</p>
-                    <button class="botn3" id="reset-matching-game" type="button">Mezclar de nuevo</button>
-                </div>
-            </section>
-        </main>
-        {% elif libro.activity.tipo == 'ordena-historia' %}
-        <main class="activity-game-page">
-            <div class="activity-game-heading">
-                <div class="contexto-de-la">DESPUÉS DE LA LECTURA · ORDENA LA HISTORIA</div>
-                <h1 class="ttulo">{{ libro.activity.titulo }}</h1>
-                <p>{{ libro.activity.instrucciones }}</p>
+            <div class="memory-board">
+                {% for item in libro.activity.contenido %}
+                <button class="memory-card" type="button" data-memory-card data-pair="{{ loop.index0 }}"
+                    aria-label="Voltear tarjeta {{ loop.index }}">
+                    <span class="memory-card-cover" aria-hidden="true">?</span>
+                    <span class="memory-card-value">{{ item.frente }}</span>
+                </button>
+                <button class="memory-card" type="button" data-memory-card data-pair="{{ loop.index0 }}"
+                    aria-label="Voltear tarjeta {{ loop.index + libro.activity.contenido | length }}">
+                    <span class="memory-card-cover" aria-hidden="true">?</span>
+                    <span class="memory-card-value">{{ item.reverso }}</span>
+                </button>
+                {% endfor %}
             </div>
-            <section class="sequence-game" data-sequence-game>
-                <div class="sequence-columns">
-                    <div class="sequence-column">
-                        <h2>Momentos por ordenar</h2>
-                        <div class="sequence-options" id="sequence-options">
-                            {% for item in libro.activity.contenido %}
-                            <button class="sequence-option" type="button" data-sequence-item
-                                data-order="{{ loop.index0 }}">{{ item }}</button>
-                            {% endfor %}
-                        </div>
-                    </div>
-                    <div class="sequence-column">
-                        <h2>Orden elegido</h2>
-                        <ol class="sequence-answer" id="sequence-answer" aria-live="polite"></ol>
-                    </div>
-                </div>
-                <div class="game-actions">
-                    <p class="game-feedback" id="sequence-feedback" role="status">Seleccionen los momentos en el orden que creen correcto.</p>
-                    <div class="sequence-actions">
-                        <button class="botn3" id="undo-sequence-item" type="button" disabled>Quitar último</button>
-                        <button class="botn3" id="reset-sequence-game" type="button">Empezar de nuevo</button>
-                        <button class="botn5" id="check-sequence" type="button" disabled>Comprobar orden</button>
-                    </div>
-                </div>
-            </section>
-        </main>
-        {% elif libro.activity.preguntas | length %}
-        <div class="pregunta-para-el-grupo">
-            <div class="ttulo-de-la-actividad">
-                <div class="contexto-de-la">DESPUÉS DE LA LECTURA · PARA CONVERSAR EN GRUPO</div>
-                <div class="ttulo">{{ libro.activity.titulo }}</div>
+            <div class="game-actions">
+                <p class="game-feedback" id="game-feedback" role="status">Volteen dos tarjetas para encontrar una
+                    pareja.</p>
+                <button class="botn3" id="reset-matching-game" type="button">Mezclar de nuevo</button>
             </div>
-            {% for pregunta in libro.activity.preguntas %}
-            <section class="pregunta-1-recordar" data-activity-question data-question-index="{{ loop.index0 }}"
-                {% if not loop.first %}hidden{% endif %}>
-                <div class="progreso-y-habilidad">
-                    <div class="contexto-de-la">
-                        {% if libro.activity.tipo == 'prediccion' %}PREDICCIÓN {{ loop.index }} DE {{ libro.activity.preguntas | length }}
-                        {% elif libro.activity.tipo == 'pausa' %}PAUSA PARA PENSAR · {{ loop.index }} DE {{ libro.activity.preguntas | length }}
-                        {% elif libro.activity.tipo == 'busca-pista' %}BUSCA LA PISTA · {{ loop.index }} DE {{ libro.activity.preguntas | length }}
-                        {% elif libro.activity.tipo == 'perspectivas' %}DOS PUNTOS DE VISTA · {{ loop.index }} DE {{ libro.activity.preguntas | length }}
-                        {% elif libro.activity.tipo == 'final-alternativo' %}FINAL ALTERNATIVO · {{ loop.index }} DE {{ libro.activity.preguntas | length }}
-                        {% elif libro.activity.tipo == 'ticket-salida' %}TICKET DE SALIDA · {{ loop.index }} DE {{ libro.activity.preguntas | length }}
-                        {% else %}PREGUNTA {{ loop.index }} DE {{ libro.activity.preguntas | length }} · {{ pregunta.tipo | upper }}{% endif %}
+        </section>
+    </main>
+    {% elif libro.activity.tipo == 'ordena-historia' %}
+    <main class="activity-game-page">
+        <div class="activity-game-heading">
+            <div class="contexto-de-la">DESPUÉS DE LA LECTURA · ORDENA LA HISTORIA</div>
+            <h1 class="ttulo">{{ libro.activity.titulo }}</h1>
+        </div>
+        <section class="sequence-game" data-sequence-game>
+            <div class="sequence-columns">
+                <div class="sequence-column">
+                    <h2>Momentos por ordenar</h2>
+                    <div class="sequence-options" id="sequence-options">
+                        {% for item in libro.activity.contenido %}
+                        <button class="sequence-option" type="button" data-sequence-item
+                            data-order="{{ loop.index0 }}">{{ item }}</button>
+                        {% endfor %}
                     </div>
                 </div>
-                <div class="consigna-de-conversacin">
-                    <div class="pregunta-para-proyectar">{{ pregunta.enunciado }}</div>
-                    <div class="invitacin-a-participar">{{ libro.activity.instrucciones }}</div>
+                <div class="sequence-column">
+                    <h2>Orden elegido</h2>
+                    <ol class="sequence-answer" id="sequence-answer" aria-live="polite"></ol>
                 </div>
+            </div>
+            <div class="game-actions">
+                <p class="game-feedback" id="sequence-feedback" role="status">Seleccionen los momentos en el orden que
+                    creen correcto.</p>
+                <div class="sequence-actions">
+                    <button class="botn3" id="undo-sequence-item" type="button" disabled>Quitar último</button>
+                    <button class="botn3" id="reset-sequence-game" type="button">Empezar de nuevo</button>
+                    <button class="botn5" id="check-sequence" type="button" disabled>Comprobar orden</button>
+                </div>
+            </div>
+        </section>
+    </main>
+    {% elif libro.activity.preguntas | length %}
+    <div class="pregunta-para-el-grupo">
+        <div class="ttulo-de-la-actividad">
+            <div class="contexto-de-la">DESPUÉS DE LA LECTURA · PARA CONVERSAR EN GRUPO</div>
+            <div class="ttulo">{{ libro.activity.titulo }}</div>
+        </div>
+        {% for pregunta in libro.activity.preguntas %}
+        <section class="pregunta-1-recordar" data-activity-question data-question-index="{{ loop.index0 }}" {% if not
+            loop.first %}hidden{% endif %}>
+            <div class="progreso-y-habilidad">
+                <div class="contexto-de-la">
+                    {% if libro.activity.tipo == 'prediccion' %}PREDICCIÓN {{ loop.index }} DE {{
+                    libro.activity.preguntas | length }}
+                    {% elif libro.activity.tipo == 'pausa' %}PAUSA PARA PENSAR · {{ loop.index }} DE {{
+                    libro.activity.preguntas | length }}
+                    {% elif libro.activity.tipo == 'busca-pista' %}BUSCA LA PISTA · {{ loop.index }} DE {{
+                    libro.activity.preguntas | length }}
+                    {% elif libro.activity.tipo == 'perspectivas' %}DOS PUNTOS DE VISTA · {{ loop.index }} DE {{
+                    libro.activity.preguntas | length }}
+                    {% elif libro.activity.tipo == 'final-alternativo' %}FINAL ALTERNATIVO · {{ loop.index }} DE {{
+                    libro.activity.preguntas | length }}
+                    {% elif libro.activity.tipo == 'ticket-salida' %}TICKET DE SALIDA · {{ loop.index }} DE {{
+                    libro.activity.preguntas | length }}
+                    {% else %}PREGUNTA {{ loop.index }} DE {{ libro.activity.preguntas | length }} · {{ pregunta.tipo |
+                    upper }}{% endif %}
+                </div>
+            </div>
+            <div class="consigna-de-conversacin">
+                <div class="pregunta-para-proyectar">{{ pregunta.enunciado }}</div>
                 {% if pregunta.respuesta %}
                 <button class="mostrar-respuesta-de-apoyo" type="button" data-answer-toggle
                     data-question-index="{{ loop.index0 }}" aria-expanded="false">
@@ -116,37 +128,44 @@
                     <div class="ttulo">{{ pregunta.respuesta }}</div>
                 </div>
                 {% endif %}
-            </section>
-            {% endfor %}
-        </div>
-        <div class="navegacin-de-actividad">
-            <button class="volver-al-libro" id="detailView" type="button">
-                <i class="minimize-2-icon" data-lucide="arrow-left" aria-hidden="true"></i>
-                <span class="subttulo">Volver al libro</span>
-            </button>
-            <div class="progreso-de-la-actividad">
-                <div class="contexto-de-la" id="activity-progress">Pregunta 1 de {{ libro.activity.preguntas | length }}</div>
-                <div class="indicador-de-preguntas">
-                    {% for pregunta in libro.activity.preguntas %}
-                    <div class="{% if loop.first %}pregunta-1{% else %}pregunta-2{% endif %}" data-progress-index="{{ loop.index0 }}"></div>
-                    {% endfor %}
-                </div>
-                <div class="recordatorio-para-el">Todas las ideas cuentan. Expliquen el porqué.</div>
             </div>
-            <button class="siguiente-pregunta" id="previousQuestion" type="button" aria-disabled="true">
-                <i class="minimize-2-icon" data-lucide="arrow-left" aria-hidden="true"></i>
-                <span class="subttulo">Anterior</span>
-            </button>
-            <button class="siguiente-pregunta" id="siguientePreguntaContainer" type="button">
-                <i class="minimize-2-icon" data-lucide="arrow-right" aria-hidden="true"></i>
-                <span class="subttulo">Siguiente pregunta</span>
-            </button>
-        </div>
-        {% else %}
-        <main class="activity-game-page"><p>Esta actividad todavía no tiene contenido.</p></main>
-        {% endif %}
-        {% else %}
-        <main class="activity-game-page"><p>Este libro no tiene una actividad asociada.</p></main>
-        {% endif %}
+        </section>
+        {% endfor %}
     </div>
+    <div class="navegacin-de-actividad">
+        <button class="volver-al-libro" id="detailView" type="button">
+            <i class="minimize-2-icon" data-lucide="arrow-left" aria-hidden="true"></i>
+            <span class="subttulo">Volver al libro</span>
+        </button>
+        <div class="progreso-de-la-actividad">
+            <div class="contexto-de-la" id="activity-progress">Pregunta 1 de {{ libro.activity.preguntas | length }}
+            </div>
+            <div class="indicador-de-preguntas">
+                {% for pregunta in libro.activity.preguntas %}
+                <div class="{% if loop.first %}pregunta-1{% else %}pregunta-2{% endif %}"
+                    data-progress-index="{{ loop.index0 }}"></div>
+                {% endfor %}
+            </div>
+            <div class="recordatorio-para-el">Todas las ideas cuentan. Expliquen el porqué.</div>
+        </div>
+        <button class="siguiente-pregunta" id="previousQuestion" type="button" aria-disabled="true">
+            <i class="minimize-2-icon" data-lucide="arrow-left" aria-hidden="true"></i>
+            <span class="subttulo">Anterior</span>
+        </button>
+        <button class="siguiente-pregunta" id="siguientePreguntaContainer" type="button">
+            <i class="minimize-2-icon" data-lucide="arrow-right" aria-hidden="true"></i>
+            <span class="subttulo">Siguiente pregunta</span>
+        </button>
+    </div>
+    {% else %}
+    <main class="activity-game-page">
+        <p>Esta actividad todavía no tiene contenido.</p>
+    </main>
+    {% endif %}
+    {% else %}
+    <main class="activity-game-page">
+        <p>Este libro no tiene una actividad asociada.</p>
+    </main>
+    {% endif %}
+</div>
 {% endblock %}
