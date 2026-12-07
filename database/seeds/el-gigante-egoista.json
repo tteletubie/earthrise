@@ -1,0 +1,37 @@
+{
+  "key": "el-gigante-egoista",
+  "title": "El gigante egoísta",
+  "author": "Oscar Wilde",
+  "illustrator": null,
+  "description": "Un gigante egoísta prohíbe a los niños jugar en su hermoso jardín y lo encierra tras un muro, haciendo que allí reine el invierno mientras en todas partes florece la primavera. Cuando los niños regresan y un pequeño lo conmueve hasta hacerlo cambiar, derriba el muro y aprende el valor de compartir.",
+  "category": "Convivencia",
+  "grade": "5°",
+  "minutes": 8,
+  "cover": "cover.jpeg",
+  "pages": [
+    {
+      "image": "page-01.jpeg",
+      "text": "Cada tarde, al salir del colegio, los niños iban a jugar a un hermoso jardín con césped verde, flores, doce melocotoneros y pájaros cantores. Un día regresó el gigante tras siete años visitando a su amigo el ogro de Cornualles. Al ver a los niños jugando allí, los echó con enojo, levantó un muro alto alrededor y puso un cartel prohibiendo la entrada."
+    },
+    {
+      "image": "page-02.jpeg",
+      "text": "Sin un lugar seguro donde jugar, los niños caminaban tristes por fuera del muro hablando del jardín que habían perdido. Mientras en el resto del país llegaba la primavera, el jardín del gigante se quedó atrapado en el invierno. Las flores se marchitaban, los pájaros no cantaban y solo celebraban el frío, la nieve, el hielo, el granizo y el viento del Norte."
+    },
+    {
+      "image": "page-03.jpeg",
+      "text": "Una mañana el gigante escuchó el dulce canto de un pájaro y notó que la tormenta se calmaba y llegaba un aroma agradable. Al asomarse por la ventana, vio que los niños habían entrado por un hueco en el muro y que los árboles florecían de alegría al tenerlos encima. Solo en un rincón seguía el invierno, donde un niño muy pequeño lloraba porque no alcanzaba las ramas."
+    },
+    {
+      "image": "page-04.jpeg",
+      "text": "Conmovido por el llanto del pequeño, el gigante comprendió lo egoísta que había sido y decidió cambiar. Bajó al jardín, ayudó al niño a subir al árbol —quien lo abrazó y besó— y los demás niños regresaron al ver su bondad junto con la primavera. Entonces derribó el muro con un martillo y les dijo que el jardín ya era suyo."
+    },
+    {
+      "image": "page-05.jpeg",
+      "text": "Desde ese día, los niños jugaban cada tarde en el jardín y el gigante compartía con ellos, aunque sentía tristeza por no volver a ver al niño pequeñito que había subido al árbol. Con el paso de los años, el gigante se volvió anciano y débil, pero seguía disfrutando al ver jugar a los niños desde su sillón, considerándolos las flores más hermosas."
+    },
+    {
+      "image": "page-06.jpeg",
+      "text": "Una mañana de invierno, el gigante miró por la ventana y vio en un rincón del jardín un árbol cubierto de flores blancas con ramas de oro y frutos de plata, y debajo estaba su pequeño amigo. Al acercarse, notó marcas de clavos en sus manos y pies, a lo que el niño respondió que eran las heridas del Amor y lo invitó a su jardín, el Paraíso. Esa tarde, los niños encontraron al gigante muerto bajo el árbol, cubierto de flores blancas."
+    }
+  ]
+}
