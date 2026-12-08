@@ -921,6 +921,29 @@
     color: #285344;
 }
 
+.pginas-del-catlogo button {
+    border: 0;
+    color: inherit;
+    cursor: pointer;
+    font: inherit;
+}
+
+.catlogo-de-lecturas .pginas-del-catlogo button:disabled {
+    cursor: default;
+}
+
+.catlogo-de-lecturas .catalog-page-numbers {
+    display: flex;
+    align-items: flex-start;
+    gap: 7px;
+}
+
+.catlogo-de-lecturas .catalog-page-ellipsis {
+    display: flex;
+    align-items: center;
+    padding: 0 2px;
+}
+
 .catlogo-de-lecturas .botn5 {
     height: 34px;
     border-radius: 6px;

@@ -87,14 +87,12 @@
                     {% endfor %}
                 </div>
                 {% if libros | length %}
-                <nav class="paginacin" aria-label="Paginación del catálogo">
-                    <div class="subttulo">Mostrando 1–4 de {{ libros | length }} libros</div>
+                <nav class="paginacin" id="catalog-pagination" aria-label="Paginación del catálogo" hidden>
+                    <div class="subttulo" id="catalog-range"></div>
                     <div class="pginas-del-catlogo">
-                        <span class="botn5">Anterior</span>
-                        <span class="botn6" aria-current="page">1</span>
-                        <span class="botn7">2</span>
-                        <span class="botn7">3</span>
-                        <span class="botn7">Siguiente</span>
+                        <button class="botn5 etiqueta5" type="button" data-page-previous>Anterior</button>
+                        <div class="catalog-page-numbers" id="catalog-page-numbers"></div>
+                        <button class="botn7 etiqueta5" type="button" data-page-next>Siguiente</button>
                     </div>
                 </nav>
                 {% endif %}
