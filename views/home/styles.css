@@ -1092,11 +1092,11 @@
     .catlogo-de-lecturas .libro-disponible {
         padding: 12px;
         gap: 10px;
-        height: 397px;
+        height: 465px;
     }
 
     .catlogo-de-lecturas .presentacin-de-portada {
-        height: 190px;
+        height: 250px;
         padding: 8px;
     }
 
@@ -1104,8 +1104,8 @@
     .catlogo-de-lecturas .portada-del-libro2,
     .catlogo-de-lecturas .portada-del-libro3,
     .catlogo-de-lecturas .portada-del-libro4 {
-        width: 120px;
-        height: 170px;
+        width: 160px;
+        height: 230px;
     }
 
     .catlogo-de-lecturas .ficha-breve {
@@ -1166,6 +1166,38 @@
     grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
     overflow: visible;
     align-items: stretch;
+}
+
+@media (max-width: 900px) {
+    .catlogo-de-lecturas .libros-del-catlogo {
+        grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
+    }
+}
+
+@media (max-width: 640px) {
+    .catlogo-de-lecturas .libros-del-catlogo {
+        grid-template-columns: minmax(0, 220px);
+        justify-content: center;
+    }
+
+    .catlogo-de-lecturas .libro-disponible {
+        height: 372px;
+        padding: 8px;
+        gap: 8px;
+    }
+
+    .catlogo-de-lecturas .presentacin-de-portada {
+        height: 180px;
+        padding: 4px;
+    }
+
+    .catlogo-de-lecturas .portada-del-libro,
+    .catlogo-de-lecturas .portada-del-libro2,
+    .catlogo-de-lecturas .portada-del-libro3,
+    .catlogo-de-lecturas .portada-del-libro4 {
+        width: 120px;
+        height: 170px;
+    }
 }
 
 .catlogo-de-lecturas .libro-disponible {
