@@ -112,7 +112,7 @@
             pageNumbers.replaceChildren(...controls);
         };
 
-        const renderPage = () => {
+        const renderPage = (animateCards = false) => {
             const totalPages = Math.max(1, Math.ceil(filteredCards.length / pageSize));
             currentPage = Math.min(currentPage, totalPages);
             const firstIndex = filteredCards.length ? (currentPage - 1) * pageSize : 0;
@@ -121,6 +121,15 @@
 
             cards.forEach((card) => {
                 card.hidden = !visibleCards.has(card);
+                if (animateCards && !card.hidden && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+                    card.animate(
+                        [
+                            { opacity: 0, transform: "translateY(4px)" },
+                            { opacity: 1, transform: "translateY(0)" },
+                        ],
+                        { duration: 160, easing: "ease-out" },
+                    );
+                }
             });
 
             if (pagination) {
@@ -169,21 +178,21 @@
         previousPage?.addEventListener("click", () => {
             if (currentPage > 1) {
                 currentPage -= 1;
-                renderPage();
+                renderPage(true);
             }
         });
         nextPage?.addEventListener("click", () => {
             const totalPages = Math.ceil(filteredCards.length / pageSize);
             if (currentPage < totalPages) {
                 currentPage += 1;
-                renderPage();
+                renderPage(true);
             }
         });
         pageNumbers?.addEventListener("click", (event) => {
             const button = event.target.closest("button[data-page]");
             if (!button) return;
             currentPage = Number(button.dataset.page);
-            renderPage();
+            renderPage(true);
             pageNumbers.querySelector(`[data-page="${currentPage}"]`)?.focus();
         });
 
