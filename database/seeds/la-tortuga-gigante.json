@@ -1,0 +1,45 @@
+{
+  "key": "la-tortuga-gigante",
+  "title": "La tortuga gigante",
+  "author": "Horacio Quiroga",
+  "illustrator": null,
+  "description": "Un cazador que vive en el monte para recuperar su salud salva a una tortuga gigante del ataque de un tigre. Cuando él enferma de gravedad, la tortuga emprende un viaje heroico para llevarlo a Buenos Aires. Un cuento de Horacio Quiroga sobre la gratitud, la amistad y el respeto a los animales.",
+  "category": "Naturaleza",
+  "grade": "6°",
+  "minutes": 9,
+  "cover": "cover.jpg",
+  "pages": [
+    {
+      "image": "page-01.jpg",
+      "text": "Había una vez en Buenos Aires un hombre sano y trabajador que mantenía a sus hermanos pequeños. Un día enfermó, y los médicos le dijeron que solo podría curarse si se iba a vivir al campo. Él no quería irse, porque sus hermanitos dependían de él.\n\nEntonces su amigo, el director del Zoológico, le hizo una propuesta: —Vete al monte a respirar aire puro y hacer ejercicio. Tienes muy buena puntería; caza animales y tráeme sus pieles. Yo te pagaré por adelantado para que tus hermanos coman bien."
+    },
+    {
+      "image": "page-02.jpg",
+      "text": "El hombre aceptó y se fue a vivir al monte, muy lejos, más allá de Misiones, donde hacía mucho calor. Dormía bajo los árboles, cocinaba lo que cazaba y comía frutas silvestres. Cuando llovía, construía en pocos minutos un refugio con hojas de palmera.\n\nPoco a poco recuperó el buen color, la fuerza y el apetito. Llevaba al hombro un atado con las pieles que iba reuniendo para su amigo."
+    },
+    {
+      "image": "page-03.jpg",
+      "text": "Un día, después de pasar dos días sin cazar nada, vio a la orilla de una laguna un tigre enorme que intentaba comerse a una tortuga. Al ver al hombre, el tigre rugió y saltó sobre él, pero el cazador, con su gran puntería, lo detuvo con un solo disparo.\n\nHambriento, el hombre pensó en comerse a la tortuga. Pero al acercarse vio que estaba gravemente herida: el tigre casi le había arrancado la cabeza. Sintió tanta lástima que decidió salvarla."
+    },
+    {
+      "image": "page-04.jpg",
+      "text": "La tortuga era inmensa, tan alta como una silla  y tan pesada como un hombre. El cazador la arrastró con una soga hasta su refugio y le vendó la cabeza con tiras de su única camisa. Todos los días la curaba y le daba palmaditas cariñosas en el caparazón.\n\nPor fin la tortuga sanó. Pero entonces fue el hombre quien enfermó: tenía una fiebre muy alta, le dolía todo el cuerpo y ya no podía levantarse. —Voy a morir aquí solo —dijo en voz alta—, sin nadie que me dé siquiera un poco de agua."
+    },
+    {
+      "image": "page-05.jpg",
+      "text": "La tortuga lo escuchó y pensó: «Este hombre no me comió aunque tenía hambre, y me curó. Ahora yo lo voy a cuidar a él». Limpió con arena una pequeña concha, la llenó de agua en la laguna y le dio de beber. Después buscó raíces y hierbas tiernas para alimentarlo.\n\nEl hombre, perdido en la fiebre, no sabía quién lo cuidaba. Un día despertó y dijo: —Solo en Buenos Aires hay remedios para curarme, pero nunca podré llegar. La tortuga lo oyó otra vez y tomó una decisión."
+    },
+    {
+      "image": "page-06.jpg",
+      "text": "Cortó enredaderas fuertes, acostó con cuidado al hombre sobre su caparazón y lo amarró para que no se cayera. También acomodó la escopeta y las pieles. Luego emprendió el viaje: caminó de día y de noche, cruzó montes y campos, y atravesó a nado ríos enormes y pantanos donde casi quedaba enterrada.\n\nCada cierto tiempo se detenía, bajaba al hombre sobre pasto seco y le buscaba agua y raíces. Ella también comía, aunque a veces estaba tan cansada que prefería dormir."
+    },
+    {
+      "image": "page-07.jpg",
+      "text": "Pasaron semanas. Cada día estaban más cerca de Buenos Aires, pero la tortuga estaba más débil; para llegar más rápido había dejado de comer. Una noche ya no pudo dar un paso más. A lo lejos vio un resplandor que iluminaba el cielo y, sin saber qué era, cerró los ojos, triste por no haber salvado a su amigo.\n\nEntonces apareció un ratoncito de ciudad. —¿A dónde llevas a ese hombre? —A Buenos Aires —susurró la tortuga—, pero nunca llegaré. —¡Si ya llegaste! —rio el ratón—. Esa luz es Buenos Aires."
+    },
+    {
+      "image": "page-08.jpg",
+      "text": "Al escuchar esto, la tortuga sintió una fuerza enorme y siguió caminando. De madrugada, el director del Zoológico vio llegar a una tortuga flaca y llena de lodo, con su amigo atado sobre el caparazón. Corrió por remedios y el cazador se curó muy pronto.\n\nCuando el hombre supo que la tortuga había caminado trescientas leguas para salvarlo, no quiso separarse de ella. Desde entonces vive feliz en el Jardín Zoológico, y su amigo la visita todas las tardes para darle una palmadita en el caparazón."
+    }
+  ]
+}

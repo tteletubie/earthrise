@@ -1,0 +1,49 @@
+{
+  "key": "de-la-tierra-a-la-luna",
+  "title": "De la Tierra a la Luna",
+  "author": "Julio Verne",
+  "illustrator": null,
+  "description": "Tras una larga guerra, los miembros de un club de inventores de cañones se proponen una hazaña increíble: lanzar un proyectil a la Luna. Una adaptación de la novela de Julio Verne que imaginó los viajes espaciales cien años antes. Una lectura sobre la ciencia, la imaginación y el trabajo en equipo.",
+  "category": "Ciencia",
+  "grade": "6°",
+  "minutes": 11,
+  "cover": "cover.jpg",
+  "pages": [
+    {
+      "image": "page-01.jpg",
+      "text": "Después de una larga guerra, en la ciudad de Baltimore, en Estados Unidos, existía un club muy peculiar: el Gun Club, formado por inventores de cañones y armas. Cuando llegó la paz, sus miembros se aburrían muchísimo, porque ya no tenían nada que inventar.\n\nUna noche, el presidente del club, Impey Barbicane, reunió a todos los socios y les anunció que tenía un proyecto que nadie había imaginado antes."
+    },
+    {
+      "image": "page-02.jpg",
+      "text": "—Amigos —dijo Barbicane—, propongo que construyamos un cañón tan grande que pueda lanzar un proyectil hasta la Luna. Los socios se quedaron en silencio y luego estallaron en aplausos. La noticia se difundió por todo el mundo, y millones de personas donaron dinero para la gran hazaña.\n\nEl club pidió ayuda a los astrónomos del observatorio de Cambridge, quienes calcularon el mejor momento para el lanzamiento: cuando la Luna estuviera más cerca de la Tierra."
+    },
+    {
+      "image": "page-03.jpg",
+      "text": "Los científicos explicaron un problema importante: la gravedad. Para que un objeto escape de la atracción de la Tierra y llegue a la Luna, debe salir a una velocidad enorme, de unos once kilómetros por segundo. Por eso el cañón tendría que ser gigantesco.\n\nDecidieron llamarlo Columbiad. No lo fabricarían acostado, sino enterrado verticalmente en el suelo, como un pozo de casi trescientos metros de profundidad, para apuntar directo al cielo."
+    },
+    {
+      "image": "page-04.jpg",
+      "text": "También había que elegir el lugar. Para que la Luna pasara justo por encima del cañón, necesitaban un sitio cercano al ecuador, y escogieron Florida. Allí, en una colina, miles de obreros excavaron el pozo y fundieron toneladas de hierro para formar las paredes del enorme cañón.\n\nEn la vida real, más de cien años después, la NASA lanzó desde Florida las naves que llevaron a los primeros astronautas a la Luna. ¡Verne lo había imaginado mucho antes!"
+    },
+    {
+      "image": "page-05.jpg",
+      "text": "No todos estaban de acuerdo. El capitán Nicholl, fabricante de placas de blindaje y enemigo de Barbicane, apostó grandes sumas de dinero a que el proyecto fracasaría. Decía que el cañón explotaría o que el proyectil nunca llegaría a la Luna.\n\nMientras tanto, Barbicane trabajaba con su equipo para resolver cada problema: cuánta pólvora usar, qué forma debía tener el proyectil y de qué material fabricarlo para que fuera resistente y ligero."
+    },
+    {
+      "image": "page-06.jpg",
+      "text": "Entonces llegó un telegrama inesperado desde Francia. Un aventurero llamado Michel Ardan pedía que el proyectil fuera hueco, porque él quería viajar dentro. —¡Iré a la Luna! —escribió. Cuando llegó a Estados Unidos, miles de personas fueron a escucharlo.\n\nArdan era alegre, valiente y algo despistado. Con su entusiasmo, convenció a todos de que el viaje era posible."
+    },
+    {
+      "image": "page-07.jpg",
+      "text": "La rivalidad entre Barbicane y Nicholl se volvió tan fuerte que decidieron batirse en duelo en un bosque. Michel Ardan corrió a buscarlos y los encontró a punto de enfrentarse. Con palabras amables, les propuso algo mejor que pelear: viajar los tres juntos a la Luna.\n\nLos rivales se miraron, dudaron un momento y finalmente se dieron la mano. El trabajo en equipo había vencido a la enemistad."
+    },
+    {
+      "image": "page-08.jpg",
+      "text": "El proyectil se construyó de aluminio, un metal ligero, con ventanas, provisiones, agua, aire para respirar y resortes para amortiguar el golpe de la salida. El primero de diciembre, cientos de miles de personas se reunieron en Florida para presenciar el lanzamiento.\n\nLos tres viajeros entraron en el proyectil. A la hora exacta, el cañón disparó con un estruendo tan fuerte que la tierra tembló y una enorme columna de fuego y humo subió al cielo."
+    },
+    {
+      "image": "page-09.jpg",
+      "text": "Durante días, nadie supo qué había pasado. Por fin, desde un gran telescopio instalado en las Montañas Rocosas, un astrónomo logró ver el proyectil: no había llegado a la Luna, pero se había convertido en un pequeño satélite que giraba a su alrededor.\n\nAsí termina esta novela de Julio Verne, publicada en 1865, que inspiró a muchos científicos a soñar con viajar al espacio. La aventura de los tres viajeros continúa en otro libro: Alrededor de la Luna."
+    }
+  ]
+}
