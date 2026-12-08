@@ -714,8 +714,13 @@
     display: flex;
     flex-direction: column;
     align-items: flex-start;
+    height: 465px;
     padding: 14px;
     gap: 11px;
+}
+
+.catlogo-de-lecturas .libro-disponible > .botn {
+    margin-top: auto;
 }
 
 .catlogo-de-lecturas .libro-disponible:nth-child(4n + 1) {
@@ -808,6 +813,14 @@
     align-items: flex-start;
     gap: 3px;
     font-size: 19px;
+}
+
+.catlogo-de-lecturas .ficha-breve .ttulo,
+.catlogo-de-lecturas .ficha-breve .descripcin13 {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    -webkit-line-clamp: 2;
 }
 
 .catlogo-de-lecturas .descripcin13 {
@@ -1079,6 +1092,7 @@
     .catlogo-de-lecturas .libro-disponible {
         padding: 12px;
         gap: 10px;
+        height: 397px;
     }
 
     .catlogo-de-lecturas .presentacin-de-portada {
