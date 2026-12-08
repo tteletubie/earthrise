@@ -1,0 +1,53 @@
+{
+  "key": "viaje-al-centro-de-la-tierra",
+  "title": "Viaje al centro de la Tierra",
+  "author": "Julio Verne",
+  "illustrator": null,
+  "description": "El profesor Lidenbrock y su sobrino Axel descifran un antiguo mensaje que revela un camino hacia el centro de la Tierra a través de un volcán de Islandia. Una adaptación de la novela de Julio Verne llena de cavernas, fósiles y volcanes. Una lectura sobre la curiosidad científica.",
+  "category": "Ciencia",
+  "grade": "6°",
+  "minutes": 12,
+  "cover": "cover.jpg",
+  "pages": [
+    {
+      "image": "page-01.jpg",
+      "text": "En la ciudad de Hamburgo, en Alemania, vivía el profesor Otto Lidenbrock, un sabio experto en minerales, impaciente y de mal carácter, pero muy apasionado por la ciencia. Con él vivía su sobrino Axel, un joven tranquilo que lo ayudaba en sus investigaciones.\n\nUn día, el profesor llegó a casa emocionado con un libro antiguo. Al abrirlo, cayó de sus páginas un pergamino viejo, escrito con unas letras extrañas llamadas runas."
+    },
+    {
+      "image": "page-02.jpg",
+      "text": "Durante días, el profesor y Axel intentaron descifrar el mensaje. Por casualidad, Axel descubrió que había que leerlo al revés. El texto estaba en latín y lo había escrito un sabio islandés llamado Arne Saknussemm hacía más de trescientos años.\n\nDecía que quien bajara por el cráter del volcán Sneffels, en Islandia, cuando la sombra de un pico llamado Scartaris lo tocara a finales de junio, llegaría al centro de la Tierra. ¡Saknussemm aseguraba haberlo logrado!"
+    },
+    {
+      "image": "page-03.jpg",
+      "text": "Axel tenía miedo. Sabía que, según muchos científicos, la temperatura aumenta mientras más se baja en la Tierra, y que en el centro todo debía estar fundido. Pero el profesor estaba decidido, y pocos días después ambos viajaban hacia Islandia.\n\nAllí contrataron a un guía llamado Hans, un cazador islandés callado, fuerte y tranquilo, que sería clave para sobrevivir. Con cuerdas, lámparas, herramientas y provisiones, subieron hasta el cráter del volcán apagado."
+    },
+    {
+      "image": "page-04.jpg",
+      "text": "Comenzaron a descender por una chimenea volcánica, un túnel por donde alguna vez había subido la lava. Bajaban con cuerdas por paredes de roca, alumbrados por lámparas eléctricas. El profesor observaba fascinado las capas de roca y los minerales que brillaban a su alrededor.\n\nAl principio todo iba bien, pero pronto se les acabó el agua. Axel creyó que iban a morir de sed. Entonces Hans escuchó un río subterráneo detrás de la roca, abrió un agujero con un pico y brotó un chorro de agua caliente."
+    },
+    {
+      "image": "page-05.jpg",
+      "text": "Un día, Axel se distrajo y se perdió en los túneles oscuros. Caminó solo durante horas, con miedo, hasta que escuchó voces lejanas. Gracias a una galería de roca que transmitía el sonido como un tubo gigante, pudo hablar con su tío, que estaba a varios kilómetros.\n\nMidieron el tiempo que tardaba en llegar el eco y calcularon la distancia. Axel caminó hacia ellos, resbaló por una pendiente y cayó, golpeándose la cabeza. Despertó cuidado por su tío y por Hans."
+    },
+    {
+      "image": "page-06.jpg",
+      "text": "Cuando se recuperó, Axel descubrió algo asombroso: estaban frente a un enorme mar subterráneo, iluminado por una extraña luz eléctrica en el techo de una caverna gigantesca. En la orilla crecía un bosque de hongos tan altos como árboles.\n\nEncontraron también huesos y fósiles de animales que se habían extinguido hacía millones de años. El profesor, emocionado, llamó a aquel lugar el mar Lidenbrock."
+    },
+    {
+      "image": "page-07.jpg",
+      "text": "Hans construyó una balsa con troncos y se lanzaron a navegar. Días después presenciaron una escena terrible: dos enormes reptiles marinos, que el profesor identificó como un ictiosaurio y un plesiosaurio, animales de la época de los dinosaurios, luchaban en el agua cerca de la balsa.\n\nMás tarde, una tormenta eléctrica sacudió el mar subterráneo. Una bola de fuego cayó sobre la balsa y las olas los arrastraron hasta una costa desconocida."
+    },
+    {
+      "image": "page-08.jpg",
+      "text": "En esa costa encontraron una prueba increíble: en la roca de un túnel estaban grabadas las iniciales A. S., de Arne Saknussemm. ¡El sabio islandés había pasado por ahí! Pero el camino estaba bloqueado por una enorme roca.\n\nDecidieron abrir el paso con pólvora. Al estallar, la roca se rompió y, de pronto, el agua del mar se precipitó por un abismo, arrastrando la balsa hacia las profundidades."
+    },
+    {
+      "image": "page-09.jpg",
+      "text": "Después de caer durante horas, la balsa empezó a subir. Estaban dentro de la chimenea de un volcán activo, y el magma los empujaba hacia arriba. El calor era insoportable, la roca temblaba y los viajeros pensaron que nunca saldrían vivos.\n\nDe repente, una erupción los lanzó al exterior. Cayeron en la ladera de una montaña, bajo un cielo azul. Cuando le preguntaron a un niño dónde estaban, descubrieron que se encontraban en Stromboli, un volcán de Italia, ¡a miles de kilómetros de Islandia!"
+    },
+    {
+      "image": "page-10.jpg",
+      "text": "Los tres viajeros regresaron a Hamburgo, donde fueron recibidos como héroes. El profesor Lidenbrock se volvió famoso, Axel se casó con su novia Graüben y Hans volvió tranquilamente a Islandia.\n\nJulio Verne publicó esta novela en 1864. Hoy sabemos que el centro de la Tierra está formado por metal muy caliente y que nadie podría viajar hasta él, pero esta historia sigue despertando la curiosidad de los lectores por conocer el interior de nuestro planeta."
+    }
+  ]
+}
