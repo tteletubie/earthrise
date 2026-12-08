@@ -10,7 +10,14 @@ const UserModel = require('./models/userModel');
 const SettingsModel = require('./models/settingsModel');
 const CatalogModel = require('./models/catalogModel');
 
-Menu.setApplicationMenu(null);
+if (process.platform === 'darwin') {
+  Menu.setApplicationMenu(Menu.buildFromTemplate([
+    { role: 'appMenu' },
+    { role: 'editMenu' }
+  ]));
+} else {
+  Menu.setApplicationMenu(null);
+}
 
 if (process.platform === 'win32') {
   app.setAppUserModelId('com.earthrise.desktop');
@@ -222,7 +229,9 @@ const createWindow = () => {
     }
   });
 
-  window.setMenu(null);
+  if (process.platform !== 'darwin') {
+    window.setMenu(null);
+  }
   window.loadFile(path.join(__dirname, 'index.html'));
 };
 
