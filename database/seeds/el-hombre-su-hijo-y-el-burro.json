@@ -1,0 +1,41 @@
+{
+  "key": "el-hombre-su-hijo-y-el-burro",
+  "title": "El hombre, su hijo y el burro",
+  "author": "Don Juan Manuel",
+  "illustrator": null,
+  "description": "El conde Lucanor teme las críticas, y su consejero Patronio le cuenta la historia de un campesino y su hijo que intentan complacer a todos en el camino al mercado. Un relato del clásico medieval de don Juan Manuel sobre tomar decisiones propias y escuchar con criterio.",
+  "category": "Lenguaje",
+  "grade": "6°",
+  "minutes": 8,
+  "cover": "cover.jpg",
+  "pages": [
+    {
+      "image": "page-01.jpg",
+      "text": "Hace casi setecientos años, el escritor español don Juan Manuel escribió un libro llamado El conde Lucanor. En él, un conde poderoso le pide consejo a su sabio consejero, Patronio, cada vez que tiene un problema.\n\nY Patronio, en lugar de darle una respuesta directa, siempre le cuenta una historia. Esta es una de ellas."
+    },
+    {
+      "image": "page-02.jpg",
+      "text": "Un día, el conde le dijo a Patronio: —Estoy preocupado. Quiero hacer algo que me parece bueno, pero sé que algunas personas lo criticarán. Si lo hago, unos hablarán mal de mí; si no lo hago, otros también lo harán. ¿Qué me aconsejas?\n\n—Señor conde —respondió Patronio—, para que sepa qué hacer, me gustaría contarle lo que le sucedió a un campesino con su hijo."
+    },
+    {
+      "image": "page-03.jpg",
+      "text": "Un campesino y su hijo iban al mercado a vender unas cosas, y llevaban consigo un burro. Al principio caminaban los dos a pie, y el burro iba sin carga.\n\nAl pasar por el primer pueblo, unos hombres comentaron: —¡Qué tontos! Tienen un burro y van caminando, cansándose bajo el sol. El campesino le preguntó a su hijo qué opinaba, y el muchacho le dijo que tenían razón. Entonces el hijo se subió al burro."
+    },
+    {
+      "image": "page-04.jpg",
+      "text": "Más adelante, otros hombres los vieron y dijeron: —¡Qué muchacho tan malcriado! Él va muy cómodo en el burro y su pobre padre, que es viejo, va caminando.\n\nEl campesino volvió a preguntarle a su hijo, y el hijo pensó que también tenían razón. Así que el muchacho se bajó y el padre se subió al burro."
+    },
+    {
+      "image": "page-05.jpg",
+      "text": "Al poco rato, unas personas exclamaron: —¡Qué padre tan egoísta! Va montado mientras su hijo, tan joven, camina y se cansa. Otra vez, padre e hijo pensaron que la gente tenía razón, y decidieron subirse los dos al burro.\n\nPero en el siguiente camino escucharon: —¡Qué crueldad! Ese burro tan flaco va cargando a dos personas. ¡Lo van a lastimar!"
+    },
+    {
+      "image": "page-06.jpg",
+      "text": "El campesino se detuvo y le dijo a su hijo: —¿Te das cuenta? Hicimos todo lo que nos decían, y siempre hubo alguien que nos criticara: cuando íbamos a pie, cuando ibas tú, cuando iba yo y cuando íbamos los dos.\n\n—Nunca podremos hacer algo que les parezca bien a todos. Desde ahora haremos lo que pensemos que es correcto, aunque otros hablen."
+    },
+    {
+      "image": "page-07.jpg",
+      "text": "—Así, señor conde —terminó Patronio—, antes de actuar, piense con calma y pida consejo a personas sabias que lo quieran bien. Si lo que va a hacer es bueno y justo, hágalo, sin preocuparse demasiado por lo que digan los demás.\n\nAl conde le pareció un buen consejo y lo siguió. Y la enseñanza quedó escrita para siempre: quien solo escucha las críticas de todos nunca podrá decidir por sí mismo."
+    }
+  ]
+}

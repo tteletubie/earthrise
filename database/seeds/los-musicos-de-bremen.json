@@ -1,0 +1,45 @@
+{
+  "key": "los-musicos-de-bremen",
+  "title": "Los músicos de Bremen",
+  "author": "Hermanos Grimm",
+  "illustrator": null,
+  "description": "Un burro, un perro, un gato y un gallo, viejos y despreciados por sus dueños, se unen para viajar a Bremen y convertirse en músicos. En el camino descubren que juntos pueden vencer a una banda de ladrones. Un cuento de los hermanos Grimm sobre la amistad, la cooperación y el valor de cada uno.",
+  "category": "Convivencia",
+  "grade": "5°",
+  "minutes": 9,
+  "cover": "cover.jpg",
+  "pages": [
+    {
+      "image": "page-01.jpg",
+      "text": "Había una vez un burro que durante muchos años cargó costales de trigo al molino sin quejarse. Pero el burro envejeció, se cansaba pronto y ya no podía trabajar como antes. Un día escuchó que su amo pensaba deshacerse de él.\n\nEl burro no esperó a que eso pasara. «Me iré a la ciudad de Bremen —pensó—. Allí puedo ser músico, porque todavía tengo una voz muy potente». Y emprendió el camino."
+    },
+    {
+      "image": "page-02.jpg",
+      "text": "No había andado mucho cuando encontró a un perro de caza tirado a la orilla del camino, jadeando de cansancio. —¿Qué te pasa, amigo? —le preguntó el burro. —Ya estoy viejo y no puedo correr detrás de las liebres —respondió el perro—, y mi amo ya no me quiere en su casa.\n\n—Ven conmigo a Bremen —le propuso el burro—. Seremos músicos de la ciudad. Yo tocaré el laúd y tú el tambor. Al perro le gustó la idea y se fueron juntos."
+    },
+    {
+      "image": "page-03.jpg",
+      "text": "Poco después vieron a un gato sentado junto al camino, con una cara más triste que tres días de lluvia. —¿Qué te sucede, viejo gato? —preguntaron. —Mis dientes ya no son filosos y prefiero dormir junto a la estufa que perseguir ratones —contestó—. Por eso mi dueña quiere deshacerse de mí.\n\n—Ven con nosotros a Bremen —le dijeron—. Tú sabes dar serenatas por las noches; serás un gran músico. El gato aceptó y se unió al grupo."
+    },
+    {
+      "image": "page-04.jpg",
+      "text": "Más adelante pasaron frente a una granja. Sobre la puerta, un gallo cantaba con todas sus fuerzas. —¿Por qué gritas así? —preguntó el burro. —Mañana es domingo y vienen invitados —dijo el gallo—. La cocinera piensa preparar sopa conmigo, así que canto mientras puedo.\n\n—Mejor ven con nosotros a Bremen —le dijo el burro—. Algo mejor que la olla encontrarás en cualquier parte, y con tu buena voz haremos una música estupenda. Y el gallo se fue con ellos."
+    },
+    {
+      "image": "page-05.jpg",
+      "text": "Bremen estaba lejos y la noche los sorprendió en un bosque. El burro y el perro se acostaron bajo un árbol grande, el gato se acomodó en una rama y el gallo voló hasta la punta. Desde ahí, el gallo vio a lo lejos una lucecita.\n\nLos cuatro caminaron hacia la luz y encontraron una casa. El burro, que era el más alto, se asomó por la ventana. —¿Qué ves? —preguntó el gallo. —Una mesa llena de comida —dijo el burro— y unos ladrones sentados comiendo y bebiendo."
+    },
+    {
+      "image": "page-06.jpg",
+      "text": "Los animales pensaron juntos un plan. El burro puso las patas delanteras en la ventana, el perro se subió en su lomo, el gato se trepó sobre el perro y el gallo se paró en la cabeza del gato. Entonces, todos al mismo tiempo, empezaron su música: el burro rebuznó, el perro ladró, el gato maulló y el gallo cantó.\n\nCon el estruendo, se lanzaron por la ventana y rompieron los vidrios. Los ladrones, creyendo que entraba un monstruo, huyeron despavoridos al bosque."
+    },
+    {
+      "image": "page-07.jpg",
+      "text": "Los cuatro amigos cenaron hasta quedar satisfechos y luego apagaron la luz. Cada uno buscó un lugar para dormir: el burro en el patio, el perro detrás de la puerta, el gato junto a las cenizas tibias de la chimenea y el gallo en una viga del techo.\n\nA medianoche, uno de los ladrones regresó a espiar. En la oscuridad confundió los ojos brillantes del gato con brasas y acercó un cerillo. El gato le saltó a la cara y lo arañó; el perro le mordió la pierna, el burro le dio una patada y el gallo gritó desde el techo."
+    },
+    {
+      "image": "page-08.jpg",
+      "text": "El ladrón corrió con sus compañeros y les contó, temblando: —¡En la casa hay una bruja que me arañó la cara, un hombre con un cuchillo que me picó la pierna, un monstruo que me golpeó con un garrote y un juez que gritaba desde el techo: «¡Tráiganme a ese bribón!».\n\nLos ladrones nunca se atrevieron a volver. Y a los cuatro músicos les gustó tanto la casa que ya no quisieron irse. Nunca llegaron a Bremen, pero juntos encontraron un hogar donde cada uno era valorado."
+    }
+  ]
+}
