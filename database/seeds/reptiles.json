@@ -1,0 +1,45 @@
+{
+  "key": "reptiles",
+  "title": "Reptiles",
+  "author": "Jacinta Ramirez",
+  "illustrator": null,
+  "description": "Texto infantil sobre reptiles: qué son, su clasificación en tortugas, escamosos (lagartijas, anfisbenias y serpientes) y cocodrilos, sus características físicas, reproducción y hábitats en mares, tierra, árboles, cuevas o zonas tropicales.",
+  "category": "Naturaleza",
+  "grade": "5°",
+  "minutes": 12,
+  "cover": "cover.jpeg",
+  "pages": [
+    {
+      "image": "page-01.jpeg",
+      "text": "Somos una clase de vertebrados que nos distinguimos porque nuestro cuerpo está cubierto por escamas o placas epidérmicas. Nuestros huevos están protegidos por un cascarón grueso y poroso. Y en la mayoría de las especies el corazón tiene tres cavidades. ¿Te acuerdas que tú tienes cuatro?   Los científicos que se dedican al estudio de los reptiles (conocidos como herpetólogos) nos han clasificado en tres grandes grupos: las tortugas, los escamosos y los cocodrilos. A su vez, los escamosos estamos formados por tres subgrupos: las lagartijas, las anfisbenias y las serpientes."
+    },
+    {
+      "image": "page-02.jpeg",
+      "text": "Las tortugas constituimos un grupo muy fácil de identificar porque nuestro cuerpo tiene un caparazón de hueso, que nos cubre la espalda y el vientre.   En las tortugas marinas, nuestras patas están modificadas como aletas. Las especies que vivimos en agua dulce podemos tener piel entre los dedos, y las que habitamos en tierra tenemos patas gruesas."
+    },
+    {
+      "image": "page-03.jpeg",
+      "text": "No tenemos dientes y nuestra boca está modificada formando una especie de pico, parecido al de las aves. Podemos ser de muy pequeñas, desde menos de 10 cm hasta gigantescas, de unos dos metros y medio.   La mayor parte de las lagartijas tenemos cuatro patas y párpados. Podemos poner huevos o dar a luz crías vivas totalmente formadas. La mayor parte de nosotras somos diurnas, pero unas pocas preferimos estar activas en el crepúsculo y durante la noche."
+    },
+    {
+      "image": "page-04.jpeg",
+      "text": "Las lagartijas también podemos ser muy pequeñas, desde pocos centímetros, hasta muy grandes y alcanzar más de un metro y medio.   Las anfisbenias tenemos el cuerpo alargado, con escamas en forma de anillos. Muchas no tenemos patas y algunas tenemos solo las delanteras, que son muy pequeñas."
+    },
+    {
+      "image": "page-05.jpeg",
+      "text": "Las serpientes formamos un grupo muy peculiar, porque nuestro cuerpo es alargado y no tenemos patas, por lo que también carecemos de cintura.\nNinguna de nosotras tenemos párpados y nuestros ojos se protegen con una escama transparente.   Las serpientes podemos poner huevos o dar a luz crías vivas, bien formadas. Las más pequeñas medimos pocos centímetros, mientras que las más grandes podemos llegar a más de 10 metros."
+    },
+    {
+      "image": "page-06.jpeg",
+      "text": "Los cocodrilos formamos un grupo de reptiles algo diferente del resto. Nuestro dorso está protegido por placas de hueso que no forman una concha y nuestro corazón prácticamente tiene cuatro cavidades.\nTodos los cocodrilos ponemos huevos en nidos construidos por las hembras, quienes los cuidamos hasta que salen las crías"
+    },
+    {
+      "image": "page-07.jpeg",
+      "text": "Las tortugas marinas vivimos en casi todos los mares, sin llegar a las zonas polares. Las que vivimos en agua dulce o en tierra estamos presentes en casi todos los climas y tipos de vegetación, pero en las zonas más áridas somos menos abundantes o estamos ausentes.\nLas lagartijas podemos vivir en muchos ambientes como en la tierra y en los árboles, algunas somos semiacuáticas y otras podemos vivir en cuevas."
+    },
+    {
+      "image": "page-08.jpeg",
+      "text": "Las anfisbenias vivimos en zonas tropicales y templadas, pasando la mayor parte del tiempo enterradas.   Las serpientes vivimos casi en todas partes, climas y tipos de vegetación; podemos ser terrestres, arborícolas, acuáticas y marinas.   Los cocodrilos vivimos principalmente en zonas tropicales, en zonas donde hay corrientes y fuentes de agua; incluso algunos nos metemos al mar."
+    }
+  ]
+}
