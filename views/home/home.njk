@@ -86,6 +86,18 @@
                     </article>
                     {% endfor %}
                 </div>
+                {% if libros | length %}
+                <nav class="paginacin" aria-label="Paginación del catálogo">
+                    <div class="subttulo">Mostrando 1–4 de {{ libros | length }} libros</div>
+                    <div class="pginas-del-catlogo">
+                        <span class="botn5">Anterior</span>
+                        <span class="botn6" aria-current="page">1</span>
+                        <span class="botn7">2</span>
+                        <span class="botn7">3</span>
+                        <span class="botn7">Siguiente</span>
+                    </div>
+                </nav>
+                {% endif %}
                 <div class="catalog-empty" id="catalog-empty" {% if libros | length %}hidden{% endif %}>
                     Todavía no hay libros que coincidan con los filtros.
                 </div>
