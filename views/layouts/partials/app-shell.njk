@@ -13,7 +13,7 @@
         <nav class="men" aria-label="Navegación principal">
             <div class="etiqueta">ESPACIO ESCOLAR</div>
             {% if shell.activeNav == "books" or shell.activeNav == "activities" %}
-            <a class="opcin-de-navegacin" href="#admin" aria-label="Volver a la biblioteca">
+            <a class="opcin-de-navegacin" href="#home" aria-label="Volver a la biblioteca">
                 <i class="library-icon" data-lucide="library" aria-hidden="true"></i>
                 <div class="etiqueta2">Biblioteca</div>
             </a>
@@ -23,31 +23,41 @@
                 <div class="etiqueta2">Biblioteca</div>
             </a>
             {% endif %}
-            {% if shell.showBooksLink %}
-                {% if shell.activeNav == "books" %}
-            <div class="opcin-de-navegacin2" aria-current="page">
-                <i class="library-icon" data-lucide="book-open" aria-hidden="true"></i>
-                <div class="etiqueta2">Administrar libros</div>
+            {% if not shell.hideSidebar %}
+            <div class="admin-navigation">
+                <button class="admin-navigation-toggle" type="button" data-admin-nav-toggle
+                    aria-controls="admin-navigation-links"
+                    aria-expanded="{% if shell.activeNav == 'books' or shell.activeNav == 'activities' %}true{% else %}false{% endif %}">
+                    <i class="admin-navigation-icon" data-lucide="settings-2" aria-hidden="true"></i>
+                    <span class="etiqueta2">Administración</span>
+                    <i class="admin-navigation-chevron" data-lucide="chevron-down" aria-hidden="true"></i>
+                </button>
+                <div class="admin-navigation-links" id="admin-navigation-links"
+                    {% if shell.activeNav != "books" and shell.activeNav != "activities" %}hidden{% endif %}>
+                    {% if shell.activeNav == "books" %}
+                    <div class="admin-navigation-link is-active" aria-current="page">
+                        <i class="library-icon" data-lucide="book-open" aria-hidden="true"></i>
+                        <span class="etiqueta2">Libros</span>
+                    </div>
+                    {% else %}
+                    <a class="admin-navigation-link" href="#books-admin" aria-label="Libros">
+                        <i class="library-icon" data-lucide="book-open" aria-hidden="true"></i>
+                        <span class="etiqueta2">Libros</span>
+                    </a>
+                    {% endif %}
+                    {% if shell.activeNav == "activities" %}
+                    <div class="admin-navigation-link is-active" aria-current="page">
+                        <i class="library-icon" data-lucide="list-checks" aria-hidden="true"></i>
+                        <span class="etiqueta2">Actividades</span>
+                    </div>
+                    {% else %}
+                    <a class="admin-navigation-link" href="#activities-admin" aria-label="Actividades">
+                        <i class="library-icon" data-lucide="list-checks" aria-hidden="true"></i>
+                        <span class="etiqueta2">Actividades</span>
+                    </a>
+                    {% endif %}
+                </div>
             </div>
-                {% else %}
-            <a class="opcin-de-navegacin-admin" href="#books-admin" aria-label="Administrar libros">
-                <i class="library-icon" data-lucide="book-open" aria-hidden="true"></i>
-                <div class="etiqueta2">Administrar libros</div>
-            </a>
-                {% endif %}
-            {% endif %}
-            {% if shell.showBooksLink %}
-                {% if shell.activeNav == "activities" %}
-            <div class="opcin-de-navegacin2" aria-current="page">
-                <i class="library-icon" data-lucide="list-checks" aria-hidden="true"></i>
-                <div class="etiqueta2">Administrar actividades</div>
-            </div>
-                {% else %}
-            <a class="opcin-de-navegacin-admin" href="#activities-admin" aria-label="Administrar actividades">
-                <i class="library-icon" data-lucide="list-checks" aria-hidden="true"></i>
-                <div class="etiqueta2">Administrar actividades</div>
-            </a>
-                {% endif %}
             {% endif %}
         </nav>
     </div>
@@ -223,37 +233,6 @@
 
 {% macro navbar(shell) %}
 <header class="barra-superior">
-    {% if shell.headerMode == "admin" %}
-    <div class="subttulo">{{ shell.breadcrumb }}</div>
-    <div class="etiqueta6">
-        <div class="etiqueta5">{{ shell.roleLabel }}</div>
-    </div>
-    {% else %}
     <div class="descripcin5">{{ shell.breadcrumb }}</div>
-    {% if shell.headerMode == "teacher-action" %}
-    <div class="maestro-con-verificacion">
-        <div class="etiqueta6">
-            <div class="etiqueta5">{{ shell.roleLabel }}
-                {% if shell.roleIcon %}
-                <i class="{{ shell.roleIcon }}" data-lucide="{{ shell.roleIconName }}" aria-hidden="true"></i>
-                {% endif %}
-            </div>
-        </div>
-        {% if shell.actionHref %}
-        <a class="icono-maestro {{ shell.actionClass }}" href="{{ shell.actionHref }}" aria-label="{{ shell.actionLabel }}">
-            <i class="{{ shell.actionIcon }}" data-lucide="{{ shell.actionIconName }}" aria-hidden="true"></i>
-        </a>
-        {% else %}
-        <span class="icono-maestro" role="link" tabindex="0" aria-label="{{ shell.actionLabel }}">
-            <i class="{{ shell.actionIcon }}" data-lucide="{{ shell.actionIconName }}" aria-hidden="true"></i>
-        </span>
-        {% endif %}
-    </div>
-    {% else %}
-    <div class="etiqueta6">
-        <div class="etiqueta5">{{ shell.roleLabel }}</div>
-    </div>
-    {% endif %}
-    {% endif %}
 </header>
 {% endmacro %}

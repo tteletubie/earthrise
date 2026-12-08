@@ -138,6 +138,94 @@ body {
     transition: background-color 180ms ease, transform 180ms ease;
 }
 
+#app > .app-layout > .navegacin-lateral .admin-navigation {
+    align-self: stretch;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+#app > .app-layout > .navegacin-lateral .admin-navigation-toggle,
+#app > .app-layout > .navegacin-lateral .admin-navigation-link {
+    align-self: stretch;
+    min-height: 46px;
+    box-sizing: border-box;
+    border: 0;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    padding: 0 11px;
+    gap: 10px;
+    color: #263d34;
+    font: inherit;
+    text-decoration: none;
+}
+
+#app > .app-layout > .navegacin-lateral .admin-navigation-toggle {
+    background: transparent;
+    cursor: pointer;
+    text-align: left;
+}
+
+#app > .app-layout > .navegacin-lateral .admin-navigation-toggle:hover,
+#app > .app-layout > .navegacin-lateral .admin-navigation-link:hover {
+    background-color: #f6f4ed;
+}
+
+#app > .app-layout > .navegacin-lateral .admin-navigation-toggle:focus-visible,
+#app > .app-layout > .navegacin-lateral .admin-navigation-link:focus-visible {
+    outline: 2px solid #285344;
+    outline-offset: 2px;
+}
+
+#app > .app-layout > .navegacin-lateral .admin-navigation-toggle .etiqueta2,
+#app > .app-layout > .navegacin-lateral .admin-navigation-link .etiqueta2 {
+    flex: 1;
+    min-width: 0;
+    font-size: 15px;
+    line-height: 135%;
+    font-weight: 600;
+}
+
+#app > .app-layout > .navegacin-lateral .admin-navigation-icon,
+#app > .app-layout > .navegacin-lateral .admin-navigation-link .library-icon {
+    width: 20px;
+    height: 20px;
+    flex: 0 0 20px;
+}
+
+#app > .app-layout > .navegacin-lateral .admin-navigation-chevron {
+    width: 16px;
+    height: 16px;
+    flex: 0 0 16px;
+    transition: transform 180ms ease;
+}
+
+#app > .app-layout > .navegacin-lateral .admin-navigation-toggle[aria-expanded="true"] .admin-navigation-chevron {
+    transform: rotate(180deg);
+}
+
+#app > .app-layout > .navegacin-lateral .admin-navigation-links {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding-left: 10px;
+}
+
+#app > .app-layout > .navegacin-lateral .admin-navigation-links[hidden] {
+    display: none;
+}
+
+#app > .app-layout > .navegacin-lateral .admin-navigation-link {
+    min-height: 42px;
+    font-size: 15px;
+    transition: background-color 180ms ease;
+}
+
+#app > .app-layout > .navegacin-lateral .admin-navigation-link.is-active {
+    background-color: #e6ede3;
+}
+
 #app > .app-layout > .navegacin-lateral .men > .opcin-de-navegacin[aria-current="page"],
 #app > .app-layout > .navegacin-lateral .men > .opcin-de-navegacin2 {
     background-color: #e6ede3;
@@ -157,6 +245,11 @@ body {
     #app > .app-layout > .navegacin-lateral .men > .opcin-de-navegacin,
     #app > .app-layout > .navegacin-lateral .men > .opcin-de-navegacin-admin,
     #app > .app-layout > .navegacin-lateral .men > .opcin-de-navegacin2 {
+        transition: none;
+    }
+
+    #app > .app-layout > .navegacin-lateral .admin-navigation-chevron,
+    #app > .app-layout > .navegacin-lateral .admin-navigation-link {
         transition: none;
     }
 }
@@ -328,55 +421,6 @@ body {
     font-size: 15px;
     line-height: 135%;
     color: #728078;
-}
-
-#app > .app-layout > main.rea-de-trabajo > .barra-superior .maestro-con-verificacion {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-}
-
-#app > .app-layout > main.rea-de-trabajo > .barra-superior .etiqueta6 {
-    border-radius: 5px;
-    background-color: #eeeadb;
-    display: flex;
-    align-items: center;
-    padding: 4px 10px;
-    font-size: 13px;
-    color: #285344;
-}
-
-#app > .app-layout > main.rea-de-trabajo > .barra-superior .etiqueta5 {
-    line-height: 135%;
-    font-weight: 600;
-}
-
-#app > .app-layout > main.rea-de-trabajo > .barra-superior .graduation-cap,
-#app > .app-layout > main.rea-de-trabajo > .barra-superior .admin-shield-icon {
-    display: inline-flex;
-    width: 14px;
-    height: 14px;
-    margin-left: 4px;
-    vertical-align: -2px;
-}
-
-#app > .app-layout > main.rea-de-trabajo > .barra-superior .icono-maestro {
-    width: 27px;
-    height: 27px;
-    border-radius: 50%;
-    background-color: #eeeadb;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    flex-shrink: 0;
-    color: inherit;
-    text-decoration: none;
-    cursor: pointer;
-}
-
-#app > .app-layout > main.rea-de-trabajo > .barra-superior .icono-maestro svg {
-    width: 14px;
-    height: 14px;
 }
 
 .settings-dialog-overlay {
@@ -821,6 +865,13 @@ body {
     #app > .app-layout > .navegacin-lateral .men > .opcin-de-navegacin2 {
         justify-content: center;
         padding: 0;
+    }
+
+    #app > .app-layout > .navegacin-lateral .admin-navigation-toggle,
+    #app > .app-layout > .navegacin-lateral .admin-navigation-link {
+        justify-content: center;
+        padding: 0;
+        gap: 4px;
     }
 
     #app > .app-layout > .navegacin-lateral .usuario {

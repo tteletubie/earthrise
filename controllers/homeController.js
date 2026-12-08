@@ -30,24 +30,7 @@
         return closingProfileDialog;
     }
 
-    function bindRoute(app, navigate, selector, route) {
-        app.querySelectorAll(selector).forEach((element) => {
-            const activate = () => navigate(route);
-            element.addEventListener("click", activate);
-            element.addEventListener("keydown", (event) => {
-                if (event.key === "Enter" || event.key === " ") {
-                event.preventDefault();
-                activate();
-                }
-            });
-        });
-    }
-
     function initialize(app, navigate) {
-        bindRoute(app, navigate, ".botn:not(a)", "#book");
-        bindRoute(app, navigate, ".icono-maestro:not(.cap-home)", "#admin");
-        bindRoute(app, navigate, ".cap-home", "#home");
-
         const search = app.querySelector("#catalog-search");
         const grade = app.querySelector("#catalog-grade");
         const category = app.querySelector("#catalog-category");

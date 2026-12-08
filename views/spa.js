@@ -8,7 +8,7 @@
       loadSharedFonts: true
     },
     '#admin': {
-      template: 'admin/home/home.njk',
+      template: 'home/home.njk',
       stylesheet: 'views/home/styles.css',
       controller: 'home',
       loadSharedFonts: true
@@ -116,6 +116,18 @@
       .filter((node) => node !== nextNavbar)
       .map((node) => node.cloneNode(true));
     currentMain.replaceChildren(currentNavbar, ...nextContent);
+  }
+
+  function initializeAdminNavigation() {
+    const toggle = app.querySelector('[data-admin-nav-toggle]');
+    const panel = app.querySelector('#admin-navigation-links');
+    if (!toggle || !panel) return;
+
+    toggle.addEventListener('click', () => {
+      const expanded = toggle.getAttribute('aria-expanded') === 'true';
+      toggle.setAttribute('aria-expanded', String(!expanded));
+      panel.hidden = expanded;
+    });
   }
 
   function loadViewStylesheet(stylesheetPath, requestId) {
@@ -233,6 +245,7 @@
       if (window.lucide) {
         window.lucide.createIcons();
       }
+      initializeAdminNavigation();
       window.SettingsViewController?.initialize(app, navigate);
       if (route.controller === 'home') {
         window.HomeController?.initialize(app, navigate);

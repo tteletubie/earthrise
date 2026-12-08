@@ -26,7 +26,6 @@ if (process.platform === 'win32') {
 const viewsRoot = path.join(__dirname, 'views');
 const allowedTemplates = new Set([
   'home/home.njk',
-  'admin/home/home.njk',
   'admin/books_admin/books_admin.njk',
   'admin/activities_admin/activities_admin.njk',
   'book_detail/book_detail.njk',
@@ -41,123 +40,63 @@ const templateShells = {
   'home/home.njk': {
     rootClass: 'biblioteca-del-maestro',
     activeNav: 'library',
-    showBooksLink: false,
-    profileType: 'teacher',
-    headerMode: 'teacher-action',
-    breadcrumb: 'Biblioteca escolar / Espacio del maestro',
-    roleLabel: 'Maestro',
-    roleIcon: 'graduation-cap',
-    roleIconName: 'graduation-cap',
-    actionLabel: 'Abrir administración de libros',
-    actionIcon: 'log-out-icon',
-    actionIconName: 'user-round-shield'
-  },
-  'admin/home/home.njk': {
-    rootClass: 'biblioteca-del-maestro',
-    activeNav: 'library',
-    showBooksLink: true,
-    profileType: 'teacher',
-    headerMode: 'teacher-action',
-    breadcrumb: 'Biblioteca escolar / Espacio del maestro',
-    roleLabel: 'Administrador',
-    roleIcon: 'admin-shield-icon',
-    roleIconName: 'user-round-shield',
-    actionHref: '#home',
-    actionClass: 'cap-home',
-    actionLabel: 'Volver al espacio del maestro',
-    actionIcon: 'graduation-cap',
-    actionIconName: 'graduation-cap'
+    breadcrumb: 'Biblioteca escolar'
   },
   'admin/books_admin/books_admin.njk': {
     rootClass: 'administracin-de-libros',
     activeNav: 'books',
-    showBooksLink: true,
-    profileType: 'admin',
-    profileRole: 'Administrador',
-    headerMode: 'admin',
-    breadcrumb: 'Espacio de administración',
-    roleLabel: 'Administrador'
+    breadcrumb: 'Administración / Libros'
   },
   'admin/activities_admin/activities_admin.njk': {
     rootClass: 'administracin-de-actividades',
     activeNav: 'activities',
-    showBooksLink: true,
-    profileType: 'admin',
-    profileRole: 'Administrador',
-    headerMode: 'admin',
-    breadcrumb: 'Espacio de administración',
-    roleLabel: 'Administrador'
+    breadcrumb: 'Administración / Actividades'
   },
   'book_detail/book_detail.njk': {
     rootClass: 'detalle-del-libro',
     activeNav: 'library',
-    showBooksLink: false,
-    profileType: 'teacher',
     fallbackInitials: 'MG',
     fallbackName: 'María García',
     fallbackRole: 'Maestro · 2.º A',
-    headerMode: 'plain',
-    breadcrumb: 'Biblioteca escolar / Espacio del maestro',
-    roleLabel: 'Maestro'
+    breadcrumb: 'Biblioteca escolar / Detalle del libro'
   },
   'admin/activity_form/activity_form.html': {
     rootClass: 'formulario-de-libro-y-activida',
     activeNav: 'books',
-    showBooksLink: true,
-    profileType: 'admin',
-    profileRole: 'Administrador',
-    headerMode: 'admin',
-    breadcrumb: 'Espacio de administración',
-    roleLabel: 'Administrador'
+    breadcrumb: 'Administración / Actividad'
   },
   'projection/projection.njk': {
     rootClass: 'lectura-en-proyeccin',
     activeNav: 'library',
-    showBooksLink: false,
     hideTopBar: true,
     hideSidebar: true,
-    profileType: 'teacher',
     fallbackInitials: 'MG',
     fallbackName: 'María García',
     fallbackRole: 'Maestro · 2.º A',
-    headerMode: 'plain',
-    breadcrumb: 'Biblioteca escolar / Espacio del maestro',
-    roleLabel: 'Maestro'
+    breadcrumb: 'Biblioteca escolar'
   },
   'reading_session/reading_session.html': {
     rootClass: 'actividad-de-comprensin',
     activeNav: 'library',
-    showBooksLink: false,
-    profileType: 'teacher',
     fallbackInitials: 'MG',
     fallbackName: 'María García',
     fallbackRole: 'Maestro · 2.º A',
-    headerMode: 'plain',
-    breadcrumb: 'Biblioteca escolar / Espacio del maestro',
-    roleLabel: 'Maestro'
+    breadcrumb: 'Biblioteca escolar'
   },
   'activity_students/activity_students.html': {
     rootClass: 'actividad-en-proyeccin',
     activeNav: 'library',
-    showBooksLink: false,
     hideTopBar: true,
     hideSidebar: true,
-    profileType: 'teacher',
     fallbackInitials: 'MG',
     fallbackName: 'María García',
     fallbackRole: 'Maestro · 2.º A',
-    headerMode: 'plain',
-    breadcrumb: 'Biblioteca escolar / Espacio del maestro',
-    roleLabel: 'Maestro'
+    breadcrumb: 'Biblioteca escolar'
   },
   'pages/home.njk': {
     rootClass: 'biblioteca-del-maestro',
     activeNav: 'library',
-    showBooksLink: false,
-    profileType: 'teacher',
-    headerMode: 'plain',
-    breadcrumb: 'Biblioteca escolar / Espacio del maestro',
-    roleLabel: 'Maestro'
+    breadcrumb: 'Biblioteca escolar'
   }
 };
 
@@ -193,7 +132,7 @@ ipcMain.handle('templates:render', async (event, templateName, bookId, mode) => 
       grados: UserModel.getGrades(),
       shell
     };
-    if (templateName === 'home/home.njk' || templateName === 'admin/home/home.njk') {
+    if (templateName === 'home/home.njk') {
       context.libros = CatalogModel.getBooks().filter((book) => book.estado === 'Publicado');
       context.opcionesCatalogo = CatalogModel.getCatalogOptions();
     } else if ([
