@@ -1,0 +1,53 @@
+{
+  "key": "el-principe-feliz",
+  "title": "El príncipe feliz",
+  "author": "Oscar Wilde",
+  "illustrator": null,
+  "description": "La estatua de un príncipe cubierta de oro y piedras preciosas descubre la pobreza de su ciudad. Con ayuda de una golondrina que retrasa su viaje a Egipto, regala sus joyas y su oro a quienes más lo necesitan. Una versión del cuento de Oscar Wilde sobre la generosidad, la empatía y la amistad.",
+  "category": "Convivencia",
+  "grade": "6°",
+  "minutes": 11,
+  "cover": "cover.jpg",
+  "pages": [
+    {
+      "image": "page-01.jpg",
+      "text": "En lo alto de una columna, sobre la ciudad, se alzaba la estatua del Príncipe Feliz. Estaba cubierta de hojas de oro fino, tenía dos zafiros azules por ojos y un gran rubí rojo brillaba en el puño de su espada.\n\nTodos lo admiraban. «¿Por qué no eres como el Príncipe Feliz, que nunca llora?», les preguntaban las mamás a sus hijos cuando hacían berrinche."
+    },
+    {
+      "image": "page-02.jpg",
+      "text": "Una noche de otoño, una golondrina llegó volando a la ciudad. Sus amigas se habían ido a Egipto semanas antes, pero ella se había quedado atrás. Buscando dónde dormir, se posó entre los pies de la estatua.\n\nEstaba a punto de cerrar los ojos cuando le cayó una gota encima, y luego otra. El cielo estaba despejado. Al mirar hacia arriba, descubrió que el Príncipe estaba llorando."
+    },
+    {
+      "image": "page-03.jpg",
+      "text": "—¿Por qué lloras, si eres el Príncipe Feliz? —preguntó la golondrina.\n\n—Cuando estaba vivo, vivía en un palacio donde la tristeza no podía entrar —respondió—. Nunca me pregunté qué había detrás de los muros. Ahora que me han puesto aquí arriba, puedo ver toda la miseria de mi ciudad, y aunque mi corazón es de plomo, no puedo dejar de llorar."
+    },
+    {
+      "image": "page-04.jpg",
+      "text": "El Príncipe le contó que, en una calle lejana, una costurera trabajaba de noche bordando un vestido para una dama de la corte, mientras su hijo, enfermo de fiebre, pedía naranjas que ella no podía comprarle.\n\n—Golondrina, ¿podrías llevarle el rubí de mi espada? —pidió. La golondrina dudó, porque la esperaban en Egipto, pero al ver la tristeza del Príncipe aceptó quedarse una noche más."
+    },
+    {
+      "image": "page-05.jpg",
+      "text": "La golondrina llevó el rubí y lo dejó junto al dedal de la costurera. Luego voló sobre la cama del niño y lo abanicó con sus alas hasta que la fiebre bajó.\n\nAl regresar, le dijo al Príncipe: —Es curioso, aunque hace frío, me siento muy calientita. —Es porque hiciste una buena acción —le explicó él. La golondrina se quedó pensando y se durmió."
+    },
+    {
+      "image": "page-06.jpg",
+      "text": "Al día siguiente, el Príncipe le pidió otro favor: en una buhardilla, un joven escritor tiritaba de frío y hambre, sin poder terminar su obra. —Llévale uno de mis ojos de zafiro. —¡No puedo arrancarte un ojo! —lloró la golondrina. Pero lo hizo.\n\nDespués, el Príncipe le pidió llevar el otro zafiro a una niña que vendía cerillos y que había perdido toda su mercancía en un charco."
+    },
+    {
+      "image": "page-07.jpg",
+      "text": "Ahora el Príncipe estaba ciego. —Ya puedes irte a Egipto —le dijo. —Me quedaré contigo para siempre —respondió la golondrina. Cada día volaba por la ciudad y le contaba lo que veía: niños hambrientos bajo los puentes y familias sin techo.\n\n—Quítame las hojas de oro —le pidió el Príncipe— y repártelas entre los pobres. Hoja por hoja, la estatua quedó gris y opaca."
+    },
+    {
+      "image": "page-08.jpg",
+      "text": "Llegó la nieve y luego la helada. La golondrina tenía cada vez más frío, pero no quería abandonar al Príncipe, a quien quería mucho. Picoteaba migajas afuera de las panaderías y trataba de calentarse agitando las alas.\n\nPor fin, supo que iba a morir. Voló hasta el hombro del Príncipe, le dio un beso y cayó a sus pies. En ese momento, algo crujió dentro de la estatua: su corazón de plomo se había partido en dos."
+    },
+    {
+      "image": "page-09.jpg",
+      "text": "A la mañana siguiente, el alcalde y los concejales pasaron frente a la columna. —¡Qué aspecto tan miserable tiene el Príncipe Feliz! —exclamó el alcalde—. Ya no tiene rubí, ni ojos, ni oro. ¡Parece un mendigo!\n\nDecidieron derribar la estatua y fundirla en un horno. Pero el corazón de plomo partido no se derritió, y lo tiraron a un basurero junto a la golondrina."
+    },
+    {
+      "image": "page-10.jpg",
+      "text": "Entonces, en el cielo, Dios le pidió a uno de sus ángeles: —Tráeme las dos cosas más valiosas de la ciudad. El ángel le llevó el corazón de plomo y el pájaro sin vida.\n\n—Has elegido bien —dijo—, porque en mi jardín del Paraíso esta golondrina cantará por siempre, y en mi ciudad de oro el Príncipe Feliz será feliz de verdad. Así, quienes lo dieron todo por los demás fueron por fin recompensados."
+    }
+  ]
+}
