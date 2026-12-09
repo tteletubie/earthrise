@@ -26,5 +26,9 @@ contextBridge.exposeInMainWorld('api', {
   },
   templates: {
     render: (templateName, bookId, mode) => ipcRenderer.invoke('templates:render', templateName, bookId, mode)
+  },
+  speech: {
+    synthesize: (data) => ipcRenderer.invoke('speech:synthesize', data),
+    voices: () => ipcRenderer.invoke('speech:voices')
   }
 });

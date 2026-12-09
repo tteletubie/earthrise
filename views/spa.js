@@ -37,6 +37,12 @@
       controller: 'projection',
       loadSharedFonts: true
     },
+    '#reader': {
+      template: 'reader/reader.njk',
+      stylesheet: 'views/reader/styles.css',
+      controller: 'reader',
+      loadSharedFonts: true
+    },
     '#reading-session': {
       template: 'reading_session/reading_session.html',
       stylesheet: 'views/reading_session/styles.css',
@@ -270,6 +276,9 @@
       }
       if (route.controller === 'projection') {
         window.ProjectionController?.initialize(app, navigate, new URLSearchParams(query));
+      }
+      if (route.controller === 'reader') {
+        window.ReaderController?.initialize(app, navigate, new URLSearchParams(query));
       }
       if (route.controller === 'readingSession') {
         window.ReadingSessionController?.initialize(app, navigate, new URLSearchParams(query));

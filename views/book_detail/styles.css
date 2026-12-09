@@ -521,6 +521,25 @@
     justify-content: center;
     padding: 0px 18px;
     gap: 8px;
+    color: #285344;
+    font-family: inherit;
+    font-size: inherit;
+    cursor: pointer;
+    transition: border-color 160ms ease, background-color 160ms ease, transform 160ms ease;
+}
+
+.ficha-de-lectura .botn:hover {
+    border-color: #9aafa0;
+    background-color: #edf1e9;
+}
+
+.ficha-de-lectura .botn:active {
+    transform: translateY(1px);
+}
+
+.ficha-de-lectura .botn:focus-visible {
+    outline: 3px solid rgb(111 149 127 / 28%);
+    outline-offset: 2px;
 }
 
 .ficha-de-lectura .botn2{

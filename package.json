@@ -24,6 +24,7 @@
     "better-sqlite3@11.10.0": true
   },
   "dependencies": {
+    "@echogarden/espeak-ng-emscripten": "^0.3.5",
     "better-sqlite3": "^11.10.0",
     "electron-fix": "^1.1.7",
     "lucide": "^1.68.0",

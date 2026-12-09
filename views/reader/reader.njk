@@ -1,0 +1,96 @@
+{% extends "layouts/app.njk" %}
+
+{% block content %}
+<div class="lector-inmersivo" id="immersiveReader">
+    <header class="barra-del-lector">
+        <button class="lector-icono" id="salirLector" type="button" aria-label="Volver al detalle del libro">
+            <i data-lucide="arrow-left" aria-hidden="true"></i>
+        </button>
+
+        <div class="lector-titulo">
+            <span class="lector-etiqueta">Lector inmersivo</span>
+            <strong>{{ libro.titulo }}</strong>
+        </div>
+
+        <div class="lector-opciones">
+            <button class="lector-icono" id="leerDisminuirTexto" type="button" aria-label="Reducir tamaño del texto">
+                <span aria-hidden="true">A−</span>
+            </button>
+            <button class="lector-icono" id="leerAumentarTexto" type="button" aria-label="Aumentar tamaño del texto">
+                <span aria-hidden="true">A+</span>
+            </button>
+            <button class="lector-icono" id="leerPantallaCompleta" type="button" aria-label="Activar pantalla completa">
+                <i data-lucide="maximize-2" aria-hidden="true"></i>
+            </button>
+        </div>
+    </header>
+
+    <main class="lector-cuerpo">
+        {% if libro.tipo_contenido == 'manual' %}
+        <div class="lector-paginas" id="lectorPaginas">
+            {% for pagina in libro.paginas_contenido %}
+            <article class="lector-pagina{% if loop.first %} is-active{% endif %}" data-reader-page="{{ loop.index0 }}">
+                <div class="lector-ilustracion">
+                    <img src="{{ pagina.imagen_url }}" alt="Ilustración de la página {{ loop.index }}">
+                </div>
+                <div class="lector-texto-contenedor">
+                    <span class="lector-pagina-numero">Página {{ loop.index }} de {{ libro.paginas }}</span>
+                    <p class="lector-texto" data-reader-text>{{ pagina.texto }}</p>
+                </div>
+            </article>
+            {% endfor %}
+        </div>
+        {% else %}
+        <div class="lector-pdf">
+            <iframe title="Libro {{ libro.titulo }}" src="{{ libro.archivo_url }}"></iframe>
+        </div>
+        {% endif %}
+    </main>
+
+    <footer class="lector-controles">
+        {% if libro.tipo_contenido == 'manual' %}
+        <button class="lector-navegacion" id="lectorAnterior" type="button" disabled>
+            <i data-lucide="arrow-left" aria-hidden="true"></i>
+            <span>Anterior</span>
+        </button>
+
+        <div class="lector-audio">
+            <label class="lector-selector">
+                <span>Narrador</span>
+                <select id="lectorPerfil" aria-label="Perfil de narrador">
+                    <option value="female">Femenina cálida</option>
+                    <option value="male">Masculina profunda</option>
+                    <option value="mysterious">Misteriosa</option>
+                    <option value="horror">Terrorífica</option>
+                </select>
+            </label>
+            <label class="lector-selector lector-velocidad">
+                <span>Velocidad</span>
+                <select id="lectorVelocidad" aria-label="Velocidad de lectura">
+                    <option value="0.75">0.75×</option>
+                    <option value="1" selected>1×</option>
+                    <option value="1.25">1.25×</option>
+                    <option value="1.5">1.5×</option>
+                </select>
+            </label>
+            <button class="lector-reproducir" id="lectorReproducir" type="button">
+                <i data-lucide="play" aria-hidden="true"></i>
+                <span>Escuchar página</span>
+            </button>
+        </div>
+
+        <button class="lector-navegacion lector-siguiente" id="lectorSiguiente" type="button" {% if libro.paginas < 2 %}disabled{% endif %}>
+            <span>Siguiente</span>
+            <i data-lucide="arrow-right" aria-hidden="true"></i>
+        </button>
+
+        <div class="lector-progreso">
+            <div class="lector-progreso-linea" id="lectorProgresoLinea" style="--lector-progress: 0%"></div>
+            <span id="lectorIndicador">Página 1 de {{ libro.paginas }}</span>
+        </div>
+        {% else %}
+        <div class="lector-pdf-aviso">Usa los controles del documento para navegar por las páginas.</div>
+        {% endif %}
+    </footer>
+</div>
+{% endblock %}

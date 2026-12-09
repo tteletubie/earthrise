@@ -6,11 +6,11 @@
     backToCatalog?.addEventListener('click', () => navigate('#home'));
 
     const readBook = app.querySelector('#bookRead');
-    readBook?.addEventListener('click', () => navigate(bookRoute('#projection')));
+    readBook?.addEventListener('click', () => navigate(bookRoute('#reader')));
     readBook?.addEventListener('keydown', (event) => {
       if (event.key === 'Enter' || event.key === ' ') {
         event.preventDefault();
-        navigate(bookRoute('#projection'));
+        navigate(bookRoute('#reader'));
       }
     });
 
