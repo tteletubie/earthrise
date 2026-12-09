@@ -193,6 +193,15 @@
                 updatePageSize();
             };
             window.addEventListener("resize", resizeHandler);
+            const gridResizeObserver = new ResizeObserver(() => {
+                if (!grid.isConnected) {
+                    gridResizeObserver.disconnect();
+                    window.removeEventListener("resize", resizeHandler);
+                    return;
+                }
+                updatePageSize();
+            });
+            gridResizeObserver.observe(grid);
             window.requestAnimationFrame(() => {
                 if (grid.isConnected) updatePageSize();
             });
