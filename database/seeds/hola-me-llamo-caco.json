@@ -1,0 +1,72 @@
+{
+  "key": "hola-me-llamo-caco",
+  "title": "¡Hola, me llamo Caco!",
+  "author": "SEP",
+  "illustrator": "SEP",
+  "description": null,
+  "category": "Naturaleza",
+  "grade": "1°",
+  "minutes": 5,
+  "cover": "cover.jpeg",
+  "activities": [
+    {
+      "title": "Palabras del bosque",
+      "instructions": "En parejas, los niños unen cada palabra con su dibujo o significado y luego la usan en una frase corta.",
+      "minutes": 8,
+      "type": "vocabulario",
+      "content": [
+        {
+          "frente": "Cacomixtle",
+          "reverso": "Mitad gato"
+        },
+        {
+          "frente": "Mapache",
+          "reverso": "Animal"
+        },
+        {
+          "frente": "Cola",
+          "reverso": "Parte de un animal"
+        },
+        {
+          "frente": "Trepar",
+          "reverso": "Subir muy alto"
+        },
+        {
+          "frente": "Bosque",
+          "reverso": "Lugar donde vive"
+        }
+      ],
+      "questions": []
+    }
+  ],
+  "pages": [
+    {
+      "image": "page-01.jpeg",
+      "text": "¡Hola!, soy un cacomixtle, un animal Mexicano, en náhuatl, mi nombre quiere decir, mitad gato."
+    },
+    {
+      "image": "page-02.jpeg",
+      "text": "Soy primo de los mapaches. Como ellos, tengo la cola con anillos."
+    },
+    {
+      "image": "page-03.jpeg",
+      "text": "Tengo ojos grandes para ver de noche. Por eso salgo a buscar comida cuando oscurece."
+    },
+    {
+      "image": "page-04.jpeg",
+      "text": "Me gusta mucho trepar. Subo a las ramas con facilidad."
+    },
+    {
+      "image": "page-05.jpeg",
+      "text": "Como frutas y verduras, y también ratones y lagartijas."
+    },
+    {
+      "image": "page-06.jpeg",
+      "text": "Vivo en bosques del centro y del sur del país. Ahí tengo mi casa."
+    },
+    {
+      "image": "page-07.jpeg",
+      "text": "Te pido que no me des comida preparada y que no destruyas el bosque. Ahí vivo yo."
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "key": "el-lunes-conoci-a-emi",
+  "title": "El lunes conocí a Emi",
+  "author": "Paula Bombara",
+  "illustrator": "Ivanke y Mey",
+  "description": null,
+  "category": "Convivencia",
+  "grade": "1°",
+  "minutes": 8,
+  "cover": "cover.jpeg",
+  "activities": [
+    {
+      "title": "Nos parecemos y somos distintos",
+      "instructions": "Los niños buscan en el texto que cosas les gustan a los dos amigas y cuales no. Pueden hacer anotaciones en su libreta.",
+      "minutes": 8,
+      "type": "busca-pista",
+      "content": [],
+      "questions": [
+        {
+          "prompt": "¿Les gusta a las dos?",
+          "answer": null,
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿En qué es diferente?",
+          "answer": null,
+          "type": "recordar"
+        }
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "image": "page-01.jpeg",
+      "text": "El lunes, en la escuela, conocí a Emi. Era una compañera nueva y yo no sabía nada de ella. Ella tampoco conoce nada de mí. Nos sentamos cerca y nos miramos con un poco de pena, sin saber que decir. Ese fue el primer día de una semana que no voy a olvidar."
+    },
+    {
+      "image": "page-02.jpeg",
+      "text": "Poco a poco nos animamos a hablar. Yo le pregunté que le gustaba y ella me preguntó qué me gustaba a mí. Así empezamos a conocernos. Así empezamos a conocernos. Cada respuesta era una sorpresa, porque a veces coincidíamos y a veces no."
+    },
+    {
+      "image": "page-03.jpeg",
+      "text": "Durante la semana la semana descubrimos que nos gustan las mismas cosas. A los dos nos gustan las brujas y hadas. Nos encanta imaginar que tienen poderes y que hacen cosas mágicas. También nos gusta girar y girar hasta marearnos."
+    },
+    {
+      "image": "page-04.jpeg",
+      "text": "También descubrimos que Emi y yo somos diferentes. A ella le gusta un deporte y a mí otro, como la natación y el fútbol"
+    },
+    {
+      "image": "page-05.jpeg",
+      "text": "Un día inventamos un juego secreto que solo conocemos nosotros dos. Primero hacemos un puño, luego mostramos la palma de la mano y después volemos a hacer un puño."
+    },
+    {
+      "image": "page-06.jpeg",
+      "text": "No todos los momentos fueron de risas. A veces alguna de las de las dos extrañaba su familia, y a veces se enojada. Entonces la otra se quedaba y la consolaba."
+    },
+    {
+      "image": "page-07.jpeg",
+      "text": "Al terminar la semana entendí varias cosas. Emi y yo nos parecemos en varias cosas y somos diferentes en otras. Y eso no nos impide ser amigas, al contrario, nos ayuda a aprender y conocernos mejor."
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "key": "es-vaquita-pero-no-hace-muuu",
+  "title": "Es vaquita pero no hace ¡muuu!",
+  "author": "SEP",
+  "illustrator": "Paola Stefani La Madrid",
+  "description": null,
+  "category": "Convivencia",
+  "grade": "2°",
+  "minutes": 7,
+  "cover": "cover.jpeg",
+  "activities": [
+    {
+      "title": "Palabras de la vaquita",
+      "instructions": "En parejas, los niños unen cada palabra con su dibujo y la usan en una frase corta.",
+      "minutes": 8,
+      "type": "vocabulario",
+      "content": [
+        {
+          "frente": "Vaquita.",
+          "reverso": "Mamífero."
+        },
+        {
+          "frente": "Mar.",
+          "reverso": "Lugar donde habita."
+        },
+        {
+          "frente": "Pez.",
+          "reverso": "Animal."
+        },
+        {
+          "frente": "Cuidar.",
+          "reverso": "Acción."
+        }
+      ],
+      "questions": []
+    }
+  ],
+  "pages": [
+    {
+      "image": "page-01.jpeg",
+      "text": "En el Golfo de California vive un anima muy especial llamado vaquita marina. Es uno de los animales marinos más pequeños del mundo."
+    },
+    {
+      "image": "page-02.jpeg",
+      "text": "Su cuerpo es gris, tiene la pancita blanca y unas manchas negras alrededor de los ojos y la boca. Por su apariencia recibe el nombre de vaquita."
+    },
+    {
+      "image": "page-03.jpeg",
+      "text": "A diferencia de la vacas, la vaquita marina no hace <<muuu>>. Es un mamífero marino que pertenece a la misma familia que los delfines y las marsopas."
+    },
+    {
+      "image": "page-04.jpeg",
+      "text": "Le gusta nadar en aguas tranquilas y alimentarse de pequeños peces, camarones y otros animales marinos."
+    },
+    {
+      "image": "page-05.jpeg",
+      "text": "Con el paso del tiempo las vaquitas comenzaron a desaparecer debido a las redes de pesca en las que quedan atrapadas."
+    },
+    {
+      "image": "page-06.jpeg",
+      "text": "Actualmente quedan muy pocas vaquitas marinas. Por eso es importante protegerlas y cuidar el lugar donde viven."
+    }
+  ]
+}

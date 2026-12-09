@@ -1,0 +1,53 @@
+{
+  "key": "la-escuela-de-las-figuras-geometricas",
+  "title": "La escuela de las figuras geométricas",
+  "author": "Jorge González Camarena",
+  "illustrator": "José Clemente Orozco",
+  "description": null,
+  "category": "Imaginación",
+  "grade": "1°",
+  "minutes": 6,
+  "cover": "cover.jpeg",
+  "activities": [
+    {
+      "title": "Yo soy círculo, yo soy cuadrado",
+      "instructions": "Divida al grupo en dos. Uno habla como círculo y el otro como una figura que no lo aceptó. Cada uno dice como se sintió.",
+      "minutes": 8,
+      "type": "perspectivas",
+      "content": [],
+      "questions": [
+        {
+          "prompt": "¿Cómo se sintió círculo?",
+          "answer": "¿Y las otras figuras?",
+          "type": "recordar"
+        }
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "image": "page-01.jpeg",
+      "text": "En una escuela había figuras geométricas. Los cuadrados jugaban con los cuadrados, los triángulos con los triángulos y los rectángulos con los rectángulos. Cada grupo se sentía mejor que los demás."
+    },
+    {
+      "image": "page-02.jpeg",
+      "text": "Un día llego una figura nueva: Círculo. Quiso jugar con los cuadrados, pero le dijeron que no. Quiso jugar con los triángulos y con los rectángulos, y tampoco lo aceptaron, porque era diferente."
+    },
+    {
+      "image": "page-03.jpeg",
+      "text": "Círculo se quedo solo en el recreo. No entendía porque nadie quería jugar con el, y se sentía triste."
+    },
+    {
+      "image": "page-04.jpeg",
+      "text": "La maestra estrella le pidió a cada grupo que hiciera una figura que rodara. Los cuadrados, los triángulos y los rectángulos lo intentaron, pero ninguno pudo. Círculo rodó."
+    },
+    {
+      "image": "page-05.jpeg",
+      "text": "Entonces la maestra les pidió que se mezclaran. Con triángulos, cuadrados, rectángulos y círculos, las figuras armaron una cara y un cohete. Juntos hicieron cosas que solos no podían."
+    },
+    {
+      "image": "page-06.jpeg",
+      "text": "Desde ese día el recreo se volvió una fiesta de figuras. Aprendieron que ser diferente no es malo, y que todos son valiosos."
+    }
+  ]
+}

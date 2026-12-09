@@ -1,0 +1,63 @@
+{
+  "key": "el-monstruo-de-pelusa",
+  "title": "El monstruo de pelusa",
+  "author": "Dámaris Vera",
+  "illustrator": "Ruth Rodríguez",
+  "description": null,
+  "category": "Convivencia",
+  "grade": "1°",
+  "minutes": 8,
+  "cover": "cover.jpeg",
+  "activities": [
+    {
+      "title": "¿Y a ti qué da miedo?",
+      "instructions": "Haga las preguntas en voz alta y deje que varios niños respondan. Recuerde que tener miedo es normal.",
+      "minutes": 8,
+      "type": "conversacion",
+      "content": [],
+      "questions": [
+        {
+          "prompt": "¿Por qué Camilo tenía miedo?",
+          "answer": null,
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Qué hizo Juana?",
+          "answer": null,
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿A quién le dirías si tienes miedo?",
+          "answer": null,
+          "type": "recordar"
+        }
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "image": "page-01.jpeg",
+      "text": "Camilo tiene 6 años y le tiene miedo a la oscuridad. Su hermana Juana tiene 9 años y no le tiene miedo a nada. Los dos duermen en el mismo cuarto."
+    },
+    {
+      "image": "page-02.jpeg",
+      "text": "La historia pasa de noche en la habitación de los hermanos. Está oscuro, hay silencio y una cama junto a la otra."
+    },
+    {
+      "image": "page-03.jpeg",
+      "text": "Una noche llega un monstruo hecho de estambre. Camilo se asusta mucho y se esconde."
+    },
+    {
+      "image": "page-04.jpeg",
+      "text": "Juana no se asusta. Se acerca al monstruo y lo enfrenta con valentía. Le dice que se vaya."
+    },
+    {
+      "image": "page-05.jpeg",
+      "text": "Después , Juana le ofrece una cobija al monstruo para que se vaya a dormir a otra parte y deje tranquilo a Camilo."
+    },
+    {
+      "image": "page-06.jpeg",
+      "text": "Al final, Juana le explica a Camilo que no esta mal tener miedo. Lo malo es no decírselo a alguien que pueda ayudarte."
+    }
+  ]
+}

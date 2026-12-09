@@ -1,0 +1,72 @@
+{
+  "key": "el-origen-del-arbol-tule",
+  "title": "El origen del árbol tule",
+  "author": "Tradición oral del pueblo",
+  "illustrator": "Gabriela Badillo",
+  "description": null,
+  "category": "Ciencia",
+  "grade": "1°",
+  "minutes": 8,
+  "cover": "cover.jpeg",
+  "activities": [
+    {
+      "title": "Memorama de la leyenda",
+      "instructions": "Los niños juegan memorama y al encontrar un par, dicen en que parte del cuento aparece.",
+      "minutes": 8,
+      "type": "memorama",
+      "content": [
+        {
+          "frente": "Serpiente",
+          "reverso": "Serpiente"
+        },
+        {
+          "frente": "Rey",
+          "reverso": "Rey"
+        },
+        {
+          "frente": "Bastón",
+          "reverso": "Bastón"
+        },
+        {
+          "frente": "Árbol",
+          "reverso": "Árbol"
+        },
+        {
+          "frente": "Dos huevos",
+          "reverso": "Dos huevos"
+        }
+      ],
+      "questions": []
+    }
+  ],
+  "pages": [
+    {
+      "image": "page-01.jpeg",
+      "text": "Hace mucho tiempo, unos abuelos encontraron dos huevos. Los cuidaron con mucho cariño."
+    },
+    {
+      "image": "page-02.jpeg",
+      "text": "De uno salió un niño y del otro una serpiente. Los dos fueron creciendo."
+    },
+    {
+      "image": "page-03.jpeg",
+      "text": "El niño creció muy fuerte. Con el tiempo se convirtió en el rey Kong Oy."
+    },
+    {
+      "image": "page-04.jpeg",
+      "text": "El rey cuidaba a su pueblo,  los mixes. Cuando llegaban invasores, los defendía con valentía."
+    },
+    {
+      "image": "page-05.jpeg",
+      "text": "Un día llego a un lugar llamado Tule y se sentó a descansar. Clavó su bastón en la tierra."
+    },
+    {
+      "image": "page-06.jpeg",
+      "text": "El bastón se convirtió en el gran árbol Tule. Creció hasta volverse enorme."
+    },
+    {
+      "image": "page-07.jpeg",
+      "text": "Los mixes dicen que, el día que el árbol se seque, sabrán que el rey Kong Oy dejo de existir."
+    }
+  ]
+}

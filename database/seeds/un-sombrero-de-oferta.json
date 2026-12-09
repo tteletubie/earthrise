@@ -1,0 +1,57 @@
+{
+  "key": "un-sombrero-de-oferta",
+  "title": "Un sombrero de oferta",
+  "author": "Luciano Saracino",
+  "illustrator": "Raymundo Gutiérrez Gonzáles",
+  "description": null,
+  "category": "Ciencia",
+  "grade": "1°",
+  "minutes": 8,
+  "cover": "cover.jpeg",
+  "activities": [
+    {
+      "title": "Otro final para el sombrero",
+      "instructions": "Lea el cuento hasta que el mago empieza a ir a los cumpleaños. Los niños inventan otro final y lo cuentan o lo dibujan.",
+      "minutes": 8,
+      "type": "final-alternativo",
+      "content": [],
+      "questions": [
+        {
+          "prompt": "¿Cómo cambiarías el final?",
+          "answer": null,
+          "type": "recordar"
+        }
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "image": "page-01.jpeg",
+      "text": "Un hombre vio un sombrero de mago en oferta. Era barato, así que lo compro."
+    },
+    {
+      "image": "page-02.jpeg",
+      "text": "Al día siguiente se lo puso. De repente empezaron a salir conejos del sombrero."
+    },
+    {
+      "image": "page-03.jpeg",
+      "text": "Luego salieron palomas y pañuelos de colores. No dejaban de salir."
+    },
+    {
+      "image": "page-04.jpeg",
+      "text": "También salieron globos con forma de perrito. Su casa se lleno de sorpresas."
+    },
+    {
+      "image": "page-05.jpeg",
+      "text": "El hombre pensó que podría aprovechar tanta magia. Quería hacer algo divertido con ella."
+    },
+    {
+      "image": "page-06.jpeg",
+      "text": "Empezó a ir a cumpleaños de niños del barrio. Hacía trucos y todos se divertían."
+    },
+    {
+      "image": "page-07.jpeg",
+      "text": "Dice que ser mago es fácil. Solo hace falta un sombrero y saber cuando sacar la magia que guarda."
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "key": "sissa-o-el-origen-del-ajedrez",
+  "title": "Sissa o el origen del ajedrez",
+  "author": "SEP",
+  "illustrator": "Paola Stefani La Madrid",
+  "description": null,
+  "category": "Convivencia",
+  "grade": "2°",
+  "minutes": 6,
+  "cover": "cover.jpeg",
+  "activities": [
+    {
+      "title": "El tablero de trigo",
+      "instructions": "Lea hasta que Sissa pide los granos de trigo, deténgase y pregunte si el rey debería aceptar. Pida que dibujen la escena.",
+      "minutes": 8,
+      "type": "pausa",
+      "content": [],
+      "questions": [
+        {
+          "prompt": "¿Crees qué era mucho o poco lo que pidió Sissa?",
+          "answer": null,
+          "type": "recordar"
+        }
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "image": "page-01.jpeg",
+      "text": "Hace mucho tiempo, en la India vivía un rey muy poderoso. Tenía riqueza, soldados y un gran palacio, pero estaba muy triste."
+    },
+    {
+      "image": "page-02.jpeg",
+      "text": "Sus ministros le llevaban música, regalos y bailes para alegrarlo. Pero nada lo hacía sonreír. El rey pasaba los días sin ganas de nada"
+    },
+    {
+      "image": "page-03.jpeg",
+      "text": "Entonces apareció un joven sabio llamado Sissa. Dijo que tenía una idea para ayudar al rey y se puso a trabajar."
+    },
+    {
+      "image": "page-04.jpeg",
+      "text": "Sissa inventó un juego. Tenía un tablero con 64 casillas y piezas que representaban un reino: el rey, los ministros, los caballos, las torres y los soldados."
+    },
+    {
+      "image": "page-05.jpeg",
+      "text": "El rey aprendió las reglas y empezó a jugar. Le gusto tanto que invitó a sus ministros que jugaran con él. Volvió a sonreír. Maravillado, le dijo a Sissa que pidiera lo que quisiera."
+    },
+    {
+      "image": "page-06.jpeg",
+      "text": "Sissa le pidió algo que parecía muy pequeño: un grano de trigo por la primera casilla, dos por la segunda, cuatro por la tercera, y así, el doble por cada casilla. El rey se rio y pensó que era muy poco."
+    },
+    {
+      "image": "page-07.jpeg",
+      "text": "Los matemáticos del rey hicieron las cuentas y se asustaron: no alcanzaba todo el trigo del reino. El rey entendió que Sissa era muy sabio y lo nombró su primer ministro."
+    }
+  ]
+}

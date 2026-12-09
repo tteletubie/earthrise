@@ -1,0 +1,57 @@
+{
+  "key": "el-origen-de-la-lluvia",
+  "title": "El origen de la lluvia",
+  "author": "Flor Aguilera",
+  "illustrator": "Diana López",
+  "description": null,
+  "category": "Lenguaje",
+  "grade": "1°",
+  "minutes": 7,
+  "cover": "cover.jpeg",
+  "activities": [
+    {
+      "title": "Escucho la lluvio",
+      "instructions": "Después de leer la página de la lluvia, pida silencio un momento. Los niños cierran los ojos e imaginan como suena la lluvia, y luego dicen una palabra que la describa.",
+      "minutes": 8,
+      "type": "pausa",
+      "content": [],
+      "questions": [
+        {
+          "prompt": "¿Qué sientes cuando llueve",
+          "answer": null,
+          "type": "recordar"
+        }
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "image": "page-01.jpeg",
+      "text": "Mira la pagina con atención. Las gotas de lluvia están dibujadas con barras inclinadas, una junto a otra, que caen desde arriba hasta abajo. No hay nubes ni cielo, solo lineas. Aún así casi se puede escuchar la lluvia cuando cae, pasa el dedo por una barra, de arriba hacia abajo y repite: lluvia, lluvia, lluvia."
+    },
+    {
+      "image": "page-02.jpeg",
+      "text": "Hace muchísimo tiempo, el pueblo ralámuli contaba que en la tierra no llovía. Pasaban los días y las nubes no llegaban. El suelo estaba seco y duro, y las plantas no podían crecer."
+    },
+    {
+      "image": "page-03.jpeg",
+      "text": "Los animales buscaban agua por todas partes, pero no encontraban ni una gota, Tenían tanta sed que muchos de ellos morían. La comunidad vio lo que pasaba y supieron que debían hacer algo para ayudarlos."
+    },
+    {
+      "image": "page-04.jpeg",
+      "text": "El pueblo ralámuli se reunió y pensó en una solución. Entre todos decidieron que entre dos personas de la comunidad se encargarían de llamar a la lluvia. Una de ellas haría fuego, y la otra cantaría y bailaría."
+    },
+    {
+      "image": "page-05.jpeg",
+      "text": "La primera persona juntó hojas de pino y zacate. Los puso en el suelo y les prendió fuego. De la fogata empezó a salir mucho humo, que subía hacia el cielo."
+    },
+    {
+      "image": "page-06.jpeg",
+      "text": "La segunda persona bailó y cantó yúmare durante toda la noche. Mientras tanto el humo de la fogata seguía subiendo. Poco a poco ese humo se fue convirtiendo en nubes."
+    },
+    {
+      "image": "page-07.jpeg",
+      "text": "Al tercer dia de que se formaron las nubes, cayó la lluvia. La tierra se mojó, las plantas volvieron a crecer y los animales por fin tuvieron agua para beber. El pueblo ralámuli lo celebró."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "key": "cancion-de-un-pirata",
+  "title": "Canción de un pirata",
+  "author": "José Luis Enciso Martínez",
+  "illustrator": "Israel Campos de León",
+  "description": null,
+  "category": "Convivencia",
+  "grade": "2°",
+  "minutes": 5,
+  "cover": "cover.jpeg",
+  "activities": [
+    {
+      "title": "Otro final para el pirata",
+      "instructions": "Lea la historia hasta el punto donde lo invitan a ser su amigo. Los niños inventarán que pasaría si el pirata llega a una isla desconocida, lo pueden dibujar o decir.",
+      "minutes": 8,
+      "type": "conversacion",
+      "content": [],
+      "questions": [
+        {
+          "prompt": "¿A qué isla llegaría el pirata y qué encontraría?",
+          "answer": null,
+          "type": "recordar"
+        }
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "image": "page-01.jpeg",
+      "text": "Había una vez un pirata que llevaba un sombrero rojo, una pata de palo y un parche en el ojo. Su apariencia era muy misteriosa."
+    },
+    {
+      "image": "page-02.jpeg",
+      "text": "Todos se preguntaban que estaría buscando aquel pirata. Tal vez quería encontrar un tesoro lleno de monedas de oro."
+    },
+    {
+      "image": "page-03.jpeg",
+      "text": "También podría estar buscando un barco para recorrer los mares y vivir emocionantes aventuras."
+    },
+    {
+      "image": "page-04.jpeg",
+      "text": "Pero quizá sus deseos eran diferentes.  Tal vez quería convertirse en un niño educado al que le gustara leer muchos libros."
+    },
+    {
+      "image": "page-05.jpeg",
+      "text": "O tal vez imagina que puede estar buscando nuevos amigos con quienes compartir sus aventuras."
+    },
+    {
+      "image": "page-06.jpeg",
+      "text": "Finalmente deciden invitarlo y acompañarlo, demostrando así que no todos los tesoros son de oro."
+    }
+  ]
+}

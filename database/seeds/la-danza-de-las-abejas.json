@@ -1,0 +1,57 @@
+{
+  "key": "la-danza-de-las-abejas",
+  "title": "La danza de las abejas",
+  "author": "Cynthia Gómez",
+  "illustrator": "Ruth Rodríguez",
+  "description": null,
+  "category": "Naturaleza",
+  "grade": "1°",
+  "minutes": 7,
+  "cover": "cover.jpeg",
+  "activities": [
+    {
+      "title": "Lo que aprendí hoy",
+      "instructions": "Al terminar, cada niño dice o dibuja una cosa que aprendió antes de salir al recreo.",
+      "minutes": 8,
+      "type": "ticket-salida",
+      "content": [],
+      "questions": [
+        {
+          "prompt": "¿Cómo avisan las abejas dónde hay comida?",
+          "answer": null,
+          "type": "recordar"
+        }
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "image": "page-01.jpeg",
+      "text": "Una abeja sale de la colmena a buscar néctar. Vuela de flor en flor hasta encontrarlo."
+    },
+    {
+      "image": "page-02.jpeg",
+      "text": "Cuando encuentra comida, tiene que avisarle a sus compañeras. Pero las abejas no hablan."
+    },
+    {
+      "image": "page-03.jpeg",
+      "text": "La abeja regresa a la colmena y baila. Su baile es un mensaje."
+    },
+    {
+      "image": "page-04.jpeg",
+      "text": "Si la comida esta cerca, baila en círculos. Así avisa que no hay que volar lejos."
+    },
+    {
+      "image": "page-05.jpeg",
+      "text": "Si esta lejos, dibuja un ocho moviendo su abdomen. Mientras más lejos esté, más lenta es su danza."
+    },
+    {
+      "image": "page-06.jpeg",
+      "text": "También cuenta la posición del sol. Así muestra en que dirección volar."
+    },
+    {
+      "image": "page-07.jpeg",
+      "text": "Las abejas se comunican bailando, sin usar palabras. Es otro ejemplo de que existen muchos lenguajes."
+    }
+  ]
+}

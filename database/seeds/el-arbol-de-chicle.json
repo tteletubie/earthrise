@@ -1,0 +1,53 @@
+{
+  "key": "el-arbol-de-chicle",
+  "title": "El árbol de chicle",
+  "author": "SEP",
+  "illustrator": "SEP",
+  "description": null,
+  "category": "Naturaleza",
+  "grade": "2°",
+  "minutes": 7,
+  "cover": "cover.jpeg",
+  "activities": [
+    {
+      "title": "Lo que aprendí del árbol",
+      "instructions": "Al terminar la lectura, cada niño dice o dibuja una cosa que aprendió del árbol antes de salir al recreo.",
+      "minutes": 8,
+      "type": "ticket-salida",
+      "content": [],
+      "questions": [
+        {
+          "prompt": "¿Qué aprendiste hoy sobre el árbol de chicle?",
+          "answer": null,
+          "type": "recordar"
+        }
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "image": "page-01.jpeg",
+      "text": "En la selva de México crece un árbol llamado chicozapote. De él se obtiene una sustancia natural conocida como chicle."
+    },
+    {
+      "image": "page-02.jpeg",
+      "text": "Desde hace muchos años, los antiguos habitantes de México conocían este árbol y aprovechaban su resina para mascarla."
+    },
+    {
+      "image": "page-03.jpeg",
+      "text": "Las personas que se dedican a recolectar el chicle reciben el nombre de chicleros. Ellos recorren la selva buscando los árboles adecuados."
+    },
+    {
+      "image": "page-04.jpeg",
+      "text": "Para obtener la resina los chicleros hacen pequeños cortes en la corteza del árbol, de ellos sale un líquido blanco y pegajoso."
+    },
+    {
+      "image": "page-05.jpg",
+      "text": "Después recolectan ese líquido blanco y lo hierven hasta conseguir una masa que posteriormente se utiliza para fabricar chicle."
+    },
+    {
+      "image": "page-06.jpg",
+      "text": "Con el paso del tiempo, la fabricación del chicle cambió, pero todavía existen personas que conservan esa tradición y aprovechan los recursos naturales."
+    }
+  ]
+}

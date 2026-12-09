@@ -1,0 +1,52 @@
+{
+  "key": "el-mito-del-tlacuache",
+  "title": "El mito del tlacuache",
+  "author": "Leyenda Popular",
+  "illustrator": "Jorge Gonzáles Meléndez",
+  "description": null,
+  "category": "Imaginación",
+  "grade": "1°",
+  "minutes": 7,
+  "cover": "cover.jpeg",
+  "activities": [
+    {
+      "title": "¿Qué paso primero?",
+      "instructions": "Vean en grupo las cuatro tarjetas con frases en desorden. Los niños las ordenan en parejas y cuentan la historia.",
+      "minutes": 8,
+      "type": "ordena-historia",
+      "content": [
+        "Entrega el fuego a al gente.",
+        "Finge tener frío.",
+        "Toma una brasa con la cola.",
+        "El tlacuache va con los dioses."
+      ],
+      "questions": []
+    }
+  ],
+  "pages": [
+    {
+      "image": "page-01.jpeg",
+      "text": "Hace mucho tiempo, los humanos no conocían el fuego, las noches eran oscuras y daba miedo caminar sin ver. Además, el frío hacia sufrir a todos."
+    },
+    {
+      "image": "page-02.jpeg",
+      "text": "El tlacuache vio lo que pasaba y decidió ayudar. Fue a buscar a los dioses, que si tenían fuego, y pensó en un plan muy astuto."
+    },
+    {
+      "image": "page-03.jpeg",
+      "text": "Al llegar, el tlacuache fingió estar cansado y con frío. Pidió acercarse a la hoguera para calentarse un poquito. Los dioses lo dejaron y no sospecharon nada."
+    },
+    {
+      "image": "page-04.jpeg",
+      "text": "Cuando nadie lo miraba el tlacuache tomó una brasa con su cola. Salió corriendo lo más rápido que pudo, con el fuego a cuestas."
+    },
+    {
+      "image": "page-05.jpeg",
+      "text": "El tlacuache llegó hasta donde vivía la gente y les entregó el fuego. Por fin hubo luz en las noches y calor en el frío."
+    },
+    {
+      "image": "page-06.jpeg",
+      "text": "La brasa quemó la cola del tlacuache y por eso quedó pelona, como la vemos hoy. Muchos pueblos, como los yoreme, ralámulis, nahuas, purépechas y zapotecos, lo recuerdan como quien regaló el fuego a la humanidad."
+    }
+  ]
+}

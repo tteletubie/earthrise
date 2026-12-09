@@ -1,0 +1,49 @@
+{
+  "key": "alebrijes",
+  "title": "Alebrijes",
+  "author": "Ana Lucía Zamudo González",
+  "illustrator": "Irma Ilina Vargas Flores",
+  "description": null,
+  "category": "Lenguaje",
+  "grade": "1°",
+  "minutes": 5,
+  "cover": "cover.jpeg",
+  "activities": [
+    {
+      "title": "¿Qué animal será?",
+      "instructions": "Antes de leer, muestre el título y pregunté a los niños qué creen que es un alebrije. Anoté algunas ideas en el pizarrón. Después de leer, comparen con lo que dice el texto.",
+      "minutes": 8,
+      "type": "prediccion",
+      "content": [],
+      "questions": [
+        {
+          "prompt": "¿Qué animales crees que tiene mezclados un alebrije?",
+          "answer": null,
+          "type": "recordar"
+        }
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "image": "page-01.jpeg",
+      "text": "Los alebrijes de Oaxaca son figuras de madera de copal que los artesanos tallan y pintan a mano. Se inspiran en los nahuales, seres que según la tradición pueden convertirse en animales. Hoy hay tres comunidades principales que los hacen: San Antonio Arrazola, San Martín Tilcajete y la unión Tejalapam. Se calcula que unas 150 familias de artesanos se dedican por completo a este trabajo."
+    },
+    {
+      "image": "page-02.jpeg",
+      "text": "Los alebrijes tienen el rasgo de uno o muchos animales, reales o imaginarios. Los oaxaqueños unieron el trabajo de los artesanos con una idea muy antigua de los pueblos prehispánicos y así les dieron un significado espiritual."
+    },
+    {
+      "image": "page-03.jpeg",
+      "text": "Los nahuales forman parte del pensamiento mágico indígenas. Se cuenta que pueden transformarse en animales y así comunicarse con la naturaleza. Los artesanos se inspiran en esta creencia para crear alebrijes que muestran la parte animal de las personas."
+    },
+    {
+      "image": "page-04.jpeg",
+      "text": "Se dice que estos espíritus se hacen visibles en los sueños o en los rasgos y habilidades especiales de cada persona. Según algunas tradiciones indígenas, cuando nacemos, nuestro espíritu viene acompañado de un animal protector que nos guía toda la vida. Ese animal se llama tonás."
+    },
+    {
+      "image": "page-05.jpeg",
+      "text": "Cada tonás representa una cualidad. Los animales del poder son el jaguar, el águila y la serpiente. los de enseñanza son la iguana, el camaleón y el tlacuache. Los del movimiento son la mariposa, el venado y el conej. Los de consejo son el perro, el colibrí y la rana. El animal de la sanación es el búho."
+    }
+  ]
+}

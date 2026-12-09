@@ -1,0 +1,58 @@
+{
+  "key": "ursula-en-las-estrellas",
+  "title": "Úrsula en las estrellas",
+  "author": "Mariano F. Wlathe",
+  "illustrator": "César Gustavo Ramírez",
+  "description": null,
+  "category": "Imaginación",
+  "grade": "2°",
+  "minutes": 5,
+  "cover": "cover.jpeg",
+  "activities": [
+    {
+      "title": "Yo soy Úrsula y yo soy una estrella",
+      "instructions": "Divida al grupo en dos partes. Una mitad habla como Úrsula, mirando al cielo. La otra mitad como la estrella que la mira a ella. Cada grupo dice que siente y que le gustaría preguntar.",
+      "minutes": 8,
+      "type": "perspectivas",
+      "content": [],
+      "questions": [
+        {
+          "prompt": "¿Qué le diría Úrsula a la estrella?",
+          "answer": null,
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Y la estrella a Úrsula?",
+          "answer": null,
+          "type": "recordar"
+        }
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "image": "page-01.jpeg",
+      "text": "Úrsula vivía en un orfanato y le encantaba observar las estrellas. Siempre imaginaba que sus padres estaban en algún lugar del cielo."
+    },
+    {
+      "image": "page-02.jpeg",
+      "text": "Una noche una estrella la invito a conocer el universo. Úrsula acepto emocionada y comenzó una aventura por el espacio."
+    },
+    {
+      "image": "page-03.jpeg",
+      "text": "Durante su viaje conoció estrellas y constelaciones. También descubrió galaxias llenas de colores y formas maravillosas."
+    },
+    {
+      "image": "page-04.jpeg",
+      "text": "Úrsula jugó con las estrellas y creo figuras en el cielo. Incluso guardo algunas en un frasco para regalárselas a sus amigas."
+    },
+    {
+      "image": "page-05.jpeg",
+      "text": "Después decidió explorar lugares desconocidos del universo y se acercó a un misterioso agujero negro."
+    },
+    {
+      "image": "page-06.jpeg",
+      "text": "Úrsula continuo descubriendo las maravillas del espacio, donde cada estrella y cada planeta escondían una nueva aventura."
+    }
+  ]
+}
