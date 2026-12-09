@@ -1,0 +1,2 @@
+# Voice models and their data must be checked out byte for byte (no line-ending conversion).
+assets/voices/** binary
