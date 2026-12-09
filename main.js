@@ -40,17 +40,21 @@ const templateShells = {
   'home/home.njk': {
     rootClass: 'biblioteca-del-maestro',
     activeNav: 'library',
-    breadcrumb: 'Biblioteca escolar'
+    breadcrumbCurrent: 'Biblioteca escolar'
   },
   'admin/books_admin/books_admin.njk': {
     rootClass: 'administracin-de-libros',
     activeNav: 'books',
-    breadcrumb: 'Administración / Libros'
+    breadcrumbParent: 'Administración',
+    breadcrumbParentHref: '#admin',
+    breadcrumbCurrent: 'Libros'
   },
   'admin/activities_admin/activities_admin.njk': {
     rootClass: 'administracin-de-actividades',
     activeNav: 'activities',
-    breadcrumb: 'Administración / Actividades'
+    breadcrumbParent: 'Administración',
+    breadcrumbParentHref: '#admin',
+    breadcrumbCurrent: 'Actividades'
   },
   'book_detail/book_detail.njk': {
     rootClass: 'detalle-del-libro',
@@ -58,12 +62,16 @@ const templateShells = {
     fallbackInitials: 'MG',
     fallbackName: 'María García',
     fallbackRole: 'Maestro · 2.º A',
-    breadcrumb: 'Biblioteca escolar / Detalle del libro'
+    breadcrumbParent: 'Biblioteca escolar',
+    breadcrumbParentHref: '#home',
+    breadcrumbCurrent: 'Detalle del libro'
   },
   'admin/activity_form/activity_form.html': {
     rootClass: 'formulario-de-libro-y-activida',
     activeNav: 'books',
-    breadcrumb: 'Administración / Actividad'
+    breadcrumbParent: 'Administración',
+    breadcrumbParentHref: '#admin',
+    breadcrumbCurrent: 'Actividad'
   },
   'projection/projection.njk': {
     rootClass: 'lectura-en-proyeccin',
@@ -73,7 +81,7 @@ const templateShells = {
     fallbackInitials: 'MG',
     fallbackName: 'María García',
     fallbackRole: 'Maestro · 2.º A',
-    breadcrumb: 'Biblioteca escolar'
+    breadcrumbCurrent: 'Biblioteca escolar'
   },
   'reading_session/reading_session.html': {
     rootClass: 'actividad-de-comprensin',
@@ -81,7 +89,9 @@ const templateShells = {
     fallbackInitials: 'MG',
     fallbackName: 'María García',
     fallbackRole: 'Maestro · 2.º A',
-    breadcrumb: 'Biblioteca escolar'
+    breadcrumbParent: 'Biblioteca escolar',
+    breadcrumbParentHref: '#home',
+    breadcrumbCurrent: 'Lectura'
   },
   'activity_students/activity_students.html': {
     rootClass: 'actividad-en-proyeccin',
@@ -91,12 +101,14 @@ const templateShells = {
     fallbackInitials: 'MG',
     fallbackName: 'María García',
     fallbackRole: 'Maestro · 2.º A',
-    breadcrumb: 'Biblioteca escolar'
+    breadcrumbParent: 'Biblioteca escolar',
+    breadcrumbParentHref: '#home',
+    breadcrumbCurrent: 'Actividad'
   },
   'pages/home.njk': {
     rootClass: 'biblioteca-del-maestro',
     activeNav: 'library',
-    breadcrumb: 'Biblioteca escolar'
+    breadcrumbCurrent: 'Biblioteca escolar'
   }
 };
 

@@ -1,7 +1,7 @@
 {% macro sidebar(shell, usuario, configuracion) %}
 <aside class="navegacin-lateral"{% if shell.hideSidebar %} id="projection-sidebar"{% endif %}>
     <div class="accesos">
-        <div class="identidad-escolar">
+        <a class="identidad-escolar" href="#home" data-home-link aria-label="Ir al inicio">
             <div class="smbolo">
                 <img class="icono-de-identidad" src="assets/sidebar-book-icon.svg" alt="" aria-hidden="true">
             </div>
@@ -9,7 +9,7 @@
                 <b class="subttulo">EarthRise</b>
                 <div class="descripcin">BANCO DE LIBROS ESCOLAR</div>
             </div>
-        </div>
+        </a>
         <nav class="men" aria-label="Navegación principal">
             <div class="etiqueta">ESPACIO ESCOLAR</div>
             {% if shell.activeNav == "books" or shell.activeNav == "activities" %}
@@ -233,6 +233,12 @@
 
 {% macro navbar(shell) %}
 <header class="barra-superior">
-    <div class="descripcin5">{{ shell.breadcrumb }}</div>
+    <nav class="breadcrumb" aria-label="Ruta de navegación">
+        {% if shell.breadcrumbParent %}
+        <a class="breadcrumb-parent" href="{{ shell.breadcrumbParentHref }}">{{ shell.breadcrumbParent }}</a>
+        <span class="breadcrumb-separator" aria-hidden="true">/</span>
+        {% endif %}
+        <span class="breadcrumb-current" aria-current="page">{{ shell.breadcrumbCurrent }}</span>
+    </nav>
 </header>
 {% endmacro %}

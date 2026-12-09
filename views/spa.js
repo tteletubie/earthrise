@@ -8,9 +8,9 @@
       loadSharedFonts: true
     },
     '#admin': {
-      template: 'home/home.njk',
-      stylesheet: 'views/home/styles.css',
-      controller: 'home',
+      template: 'admin/books_admin/books_admin.njk',
+      stylesheet: 'views/admin/books_admin/styles.css',
+      controller: 'booksAdmin',
       loadSharedFonts: true
     },
     '#books-admin': {
@@ -118,7 +118,13 @@
     currentMain.replaceChildren(currentNavbar, ...nextContent);
   }
 
-  function initializeAdminNavigation() {
+  function initializeAdminNavigation(navigate) {
+    const homeLink = app.querySelector('[data-home-link]');
+    homeLink?.addEventListener('click', (event) => {
+      event.preventDefault();
+      navigate('#home');
+    });
+
     const toggle = app.querySelector('[data-admin-nav-toggle]');
     const panel = app.querySelector('#admin-navigation-links');
     if (!toggle || !panel) return;
@@ -245,7 +251,7 @@
       if (window.lucide) {
         window.lucide.createIcons();
       }
-      initializeAdminNavigation();
+      initializeAdminNavigation(navigate);
       window.SettingsViewController?.initialize(app, navigate);
       if (route.controller === 'home') {
         window.HomeController?.initialize(app, navigate);
