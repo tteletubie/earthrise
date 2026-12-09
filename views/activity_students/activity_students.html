@@ -148,14 +148,16 @@
             </div>
             <div class="recordatorio-para-el">Todas las ideas cuentan. Expliquen el porqué.</div>
         </div>
-        <button class="siguiente-pregunta" id="previousQuestion" type="button" aria-disabled="true">
-            <i class="minimize-2-icon" data-lucide="arrow-left" aria-hidden="true"></i>
-            <span class="subttulo">Anterior</span>
-        </button>
-        <button class="siguiente-pregunta" id="siguientePreguntaContainer" type="button">
-            <i class="minimize-2-icon" data-lucide="arrow-right" aria-hidden="true"></i>
-            <span class="subttulo">Siguiente pregunta</span>
-        </button>
+        <div class="navegacion-de-preguntas">
+            <button class="page-navigation-button" id="previousQuestion" type="button" disabled>
+                <i class="minimize-2-icon" data-lucide="arrow-left" aria-hidden="true"></i>
+                <span>Anterior</span>
+            </button>
+            <button class="activity-button" id="siguientePreguntaContainer" type="button">
+                <span>Siguiente pregunta</span>
+                <i class="minimize-2-icon" data-lucide="arrow-right" aria-hidden="true"></i>
+            </button>
+        </div>
     </div>
     {% else %}
     <main class="activity-game-page">

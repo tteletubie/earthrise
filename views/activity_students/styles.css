@@ -1070,3 +1070,229 @@
         width: 100%;
     }
 }
+
+.actividad-en-proyeccin .pregunta-para-el-grupo {
+    flex: 1 1 0;
+    min-height: 0;
+    overflow-x: hidden;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scrollbar-gutter: stable;
+}
+
+.actividad-en-proyeccin .pregunta-1-recordar {
+    height: auto;
+    min-height: clamp(320px, 58vh, 680px);
+    flex: 0 0 auto;
+    overflow: visible;
+}
+
+.actividad-en-proyeccin .consigna-de-conversacin {
+    height: auto;
+    max-height: none;
+    min-height: 0;
+    flex: 1 0 auto;
+    overflow: visible;
+}
+
+.actividad-en-proyeccin .mostrar-respuesta-de-apoyo {
+    width: min(280px, 100%);
+    min-height: 52px;
+    height: auto;
+    flex: 0 0 auto;
+    overflow: visible;
+    white-space: normal;
+    color: #285344;
+    cursor: pointer;
+    font: 600 15px/1.3 "Source Sans 3", sans-serif;
+}
+
+.actividad-en-proyeccin .mostrar-respuesta-de-apoyo .subttulo {
+    color: inherit;
+    font-size: inherit;
+    line-height: inherit;
+    white-space: normal;
+}
+
+.actividad-en-proyeccin .respuesta-de-apoyo-oculta-al,
+.actividad-en-proyeccin .respuesta-de-apoyo-oculta-al:not([hidden]) {
+    width: min(1440px, 92%);
+    max-height: none;
+    flex: 0 0 auto;
+    overflow: visible;
+    padding: 18px 24px;
+}
+
+.actividad-en-proyeccin .respuesta-de-apoyo-oculta-al .ttulo {
+    max-width: 100%;
+    font-size: clamp(22px, 2.2vw, 34px);
+    line-height: 1.3;
+    overflow-wrap: anywhere;
+}
+
+.actividad-en-proyeccin .navegacin-de-actividad {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    overflow: visible;
+    padding: 8px clamp(18px, 4vw, 80px);
+}
+
+.actividad-en-proyeccin .volver-al-libro {
+    justify-self: start;
+    height: 48px;
+    border-radius: 8px;
+    color: #285344;
+    font: 600 15px/1.2 "Source Sans 3", sans-serif;
+    transition: background-color 160ms ease, border-color 160ms ease, transform 160ms ease;
+}
+
+.actividad-en-proyeccin .progreso-de-la-actividad {
+    position: absolute;
+    left: 50%;
+    width: min(720px, 45vw);
+    min-width: 0;
+    height: auto;
+    transform: translateX(-50%);
+    text-align: center;
+}
+
+.actividad-en-proyeccin .recordatorio-para-el {
+    max-width: 100%;
+    text-wrap: balance;
+}
+
+.actividad-en-proyeccin .navegacion-de-preguntas {
+    display: flex;
+    width: min(390px, 100%);
+    min-width: 0;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 1rem;
+}
+
+.actividad-en-proyeccin .navegacion-de-preguntas .page-navigation-button,
+.actividad-en-proyeccin .navegacion-de-preguntas .activity-button {
+    display: inline-flex;
+    min-width: 0;
+    min-height: 2.625rem;
+    flex: 1 1 0;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    border: 1px solid #dddcd1;
+    border-radius: 6px;
+    padding: 0 0.75rem;
+    overflow: hidden;
+    color: #285344;
+    background: #fffefa;
+    font: 600 0.938rem/1.2 "Source Sans 3", sans-serif;
+    cursor: pointer;
+}
+
+.actividad-en-proyeccin .navegacion-de-preguntas .page-navigation-button span,
+.actividad-en-proyeccin .navegacion-de-preguntas .activity-button span {
+    flex: 0 0 auto;
+    white-space: nowrap;
+}
+
+.actividad-en-proyeccin .navegacion-de-preguntas .page-navigation-button svg,
+.actividad-en-proyeccin .navegacion-de-preguntas .activity-button svg {
+    width: 1.063rem;
+    height: 1.063rem;
+    flex: 0 0 auto;
+}
+
+.actividad-en-proyeccin .navegacion-de-preguntas .page-navigation-button:not(:disabled):hover {
+    border-color: #9aafa0;
+    background: #f6f4ed;
+}
+
+.actividad-en-proyeccin .navegacion-de-preguntas .page-navigation-button:focus-visible,
+.actividad-en-proyeccin .navegacion-de-preguntas .activity-button:focus-visible {
+    outline: 2px solid #6f957f;
+    outline-offset: 2px;
+}
+
+.actividad-en-proyeccin .navegacion-de-preguntas .page-navigation-button:disabled {
+    cursor: default;
+    opacity: 0.5;
+}
+
+.actividad-en-proyeccin .navegacion-de-preguntas .activity-button {
+    color: #fffefa;
+    background: #285344;
+    border-color: #285344;
+}
+
+.actividad-en-proyeccin .navegacion-de-preguntas .activity-button:not(:disabled):hover {
+    background: #1e4437;
+}
+
+.actividad-en-proyeccin .volver-al-libro:focus-visible,
+.actividad-en-proyeccin .navegacion-de-preguntas .page-navigation-button:focus-visible,
+.actividad-en-proyeccin .navegacion-de-preguntas .activity-button:focus-visible {
+    outline: 3px solid #91ad99;
+    outline-offset: 3px;
+}
+
+@media (max-width: 1024px) {
+    .actividad-en-proyeccin .navegacin-de-actividad {
+        padding-inline: 18px;
+    }
+}
+
+@media (max-width: 700px) {
+    .actividad-en-proyeccin .navegacin-de-actividad {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        display: grid;
+        gap: 10px 12px;
+        padding: 12px;
+    }
+
+    .actividad-en-proyeccin .progreso-de-la-actividad {
+        position: static;
+        grid-column: 1 / -1;
+        grid-row: 1;
+        width: 100%;
+        gap: 6px;
+        transform: none;
+    }
+
+    .actividad-en-proyeccin .volver-al-libro {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        width: 100%;
+        min-width: 0;
+        padding-inline: 10px;
+    }
+
+    .actividad-en-proyeccin .navegacion-de-preguntas {
+        grid-column: 1 / -1;
+        grid-row: 3;
+        width: min(100%, 390px);
+        min-width: 0;
+        justify-self: center;
+        gap: 0.5rem;
+    }
+
+    .actividad-en-proyeccin .navegacion-de-preguntas .page-navigation-button,
+    .actividad-en-proyeccin .navegacion-de-preguntas .activity-button {
+        gap: 0.25rem;
+        padding-inline: 0.5rem;
+        font-size: 0.75rem;
+    }
+
+    .actividad-en-proyeccin .navegacion-de-preguntas .page-navigation-button svg,
+    .actividad-en-proyeccin .navegacion-de-preguntas .activity-button svg {
+        width: 0.875rem;
+        height: 0.875rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .actividad-en-proyeccin .volver-al-libro {
+        transition: none;
+    }
+}

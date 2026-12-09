@@ -191,10 +191,23 @@
         let currentIndex = 0;
         const showQuestion = (index) => {
             if (!questions.length) return;
+            const previousIndex = currentIndex;
             currentIndex = Math.max(0, Math.min(index, questions.length - 1));
             questions.forEach((question, questionIndex) => {
                 question.hidden = questionIndex !== currentIndex;
             });
+            if (
+                currentIndex !== previousIndex &&
+                !window.matchMedia('(prefers-reduced-motion: reduce)').matches
+            ) {
+                questions[currentIndex].animate(
+                    [
+                        { opacity: 0, transform: 'translateY(12px)' },
+                        { opacity: 1, transform: 'translateY(0)' }
+                    ],
+                    { duration: 240, easing: 'ease-out' }
+                );
+            }
             indicators.forEach((indicator, indicatorIndex) => {
                 indicator.classList.toggle('pregunta-1', indicatorIndex === currentIndex);
                 indicator.classList.toggle('pregunta-2', indicatorIndex !== currentIndex);
