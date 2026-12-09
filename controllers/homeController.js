@@ -193,6 +193,9 @@
                 updatePageSize();
             };
             window.addEventListener("resize", resizeHandler);
+            window.requestAnimationFrame(() => {
+                if (grid.isConnected) updatePageSize();
+            });
         }
 
         app.querySelectorAll("[data-route]").forEach((element) => {
