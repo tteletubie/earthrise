@@ -1,5 +1,4 @@
 const { ipcMain } = require('electron');
-const db = require('../database/connection');
 const SettingsModel = require('../models/settingsModel');
 const UserModel = require('../models/userModel');
 
@@ -33,7 +32,7 @@ function registerSettingsController() {
         throw new Error('Primero completa el registro del maestro.');
       }
 
-      db.transaction(() => {
+      SettingsModel.transaction(() => {
         UserModel.updateTeacher({
           id_usuario: activeTeacher.id_usuario,
           nombre,

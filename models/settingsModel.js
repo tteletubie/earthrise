@@ -1,8 +1,9 @@
-const db = require('../database/connection');
+const BaseModel = require('./baseModel');
 
-class SettingsModel {
+// SettingsModel inherits BaseModel to keep SQL centralized outside controllers.
+class SettingsModel extends BaseModel {
   static getSchool() {
-    const rows = db.prepare(`
+    const rows = SettingsModel.prepare(`
       SELECT clave, valor
       FROM configuracion
       WHERE clave IN ('nombre_escuela', 'frase_escuela')
@@ -15,7 +16,7 @@ class SettingsModel {
   }
 
   static updateSchool({ nombre, frase }) {
-    const update = db.prepare(`
+    const update = SettingsModel.prepare(`
       INSERT INTO configuracion (clave, valor)
       VALUES (?, ?)
       ON CONFLICT(clave) DO UPDATE SET valor = excluded.valor

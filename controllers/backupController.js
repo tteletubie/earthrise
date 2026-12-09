@@ -8,8 +8,8 @@ const { randomUUID } = require('node:crypto');
 const { fileURLToPath, pathToFileURL } = require('node:url');
 const yazl = require('yazl');
 const yauzl = require('yauzl');
-const db = require('../database/connection');
 const UserModel = require('../models/userModel');
+const BackupModel = require('../models/backupModel');
 
 const pipe = promisify(pipeline);
 const MAX_ARCHIVE_BYTES = 2 * 1024 * 1024 * 1024;
@@ -87,46 +87,6 @@ async function addAsset(zipFile, assetUrl, archivePath, allowedExtensions, quota
   return archivePath;
 }
 
-function getExportBooks() {
-  const books = db.prepare(`
-    SELECT
-      l.id_libro, l.titulo, l.autor, l.ilustrador, l.descripcion,
-      l.portada_url, l.archivo_url, l.tipo_contenido, l.paginas,
-      l.minutos_lectura, l.estado, c.nombre AS categoria,
-      (SELECT seed_key FROM libro_seed WHERE id_libro = l.id_libro) AS seed_key
-    FROM libro l
-    LEFT JOIN categoria c ON c.id_categoria = l.id_categoria
-    WHERE l.fecha_eliminacion IS NULL
-    ORDER BY l.id_libro
-  `).all();
-
-  return books.map((book, bookIndex) => {
-    const grades = db.prepare(`SELECT g.nombre FROM libro_grado lg JOIN grado g ON g.id_grado = lg.id_grado WHERE lg.id_libro = ? ORDER BY g.id_grado`).all(book.id_libro).map(({ nombre }) => nombre);
-    const pages = db.prepare(`SELECT orden, imagen_url, texto FROM pagina_libro WHERE id_libro = ? ORDER BY orden`).all(book.id_libro);
-    const activities = db.prepare(`SELECT id_actividad, titulo, instrucciones, minutos, tipo, contenido FROM actividad WHERE id_libro = ? AND fecha_eliminacion IS NULL ORDER BY id_actividad `).all(book.id_libro).map((activity) => ({
-      titulo: activity.titulo,
-      instrucciones: activity.instrucciones,
-      minutos: activity.minutos,
-      tipo: activity.tipo || 'conversacion',
-      contenido: JSON.parse(activity.contenido || '[]'),
-      preguntas: db.prepare(`SELECT id_pregunta, enunciado, tipo, orden FROM pregunta WHERE id_actividad = ? ORDER BY orden`).all(activity.id_actividad).map((question) => ({
-        enunciado: question.enunciado,
-        tipo: question.tipo,
-        orden: question.orden,
-        opciones: db.prepare(`SELECT texto, es_correcta, orden FROM opcion WHERE id_pregunta = ? ORDER BY orden`).all(question.id_pregunta)
-      }))
-    }));
-
-    return {
-      ...book,
-      archiveIndex: bookIndex,
-      grados: grades,
-      paginas_contenido: pages,
-      actividades: activities
-    };
-  });
-}
-
 async function exportBackup(window) {
   const selection = await dialog.showSaveDialog(window, {
     title: 'Exportar respaldo de biblioteca',
@@ -143,7 +103,7 @@ async function exportBackup(window) {
   const zipFile = new yazl.ZipFile();
   const quota = { entries: 0, bytes: 0, sourcePaths: new Set() };
   try {
-    const books = getExportBooks();
+    const books = BackupModel.getExportBooks();
     const manifestBooks = [];
     for (const book of books) {
       const base = `assets/book-${book.archiveIndex}`;
@@ -498,107 +458,11 @@ async function importBackup(window) {
     }
 
     const activeTeacher = UserModel.getActiveTeacher();
-    const systemUser = db.prepare(`
-      SELECT id_usuario FROM usuario WHERE es_sistema = 1 ORDER BY id_usuario LIMIT 1
-    `).get();
-    const ownerId = activeTeacher?.id_usuario || systemUser?.id_usuario;
+    const systemUserId = UserModel.getSystemUser();
+    const ownerId = activeTeacher?.id_usuario || systemUserId;
     if (!ownerId && books.length) throw new Error('No hay un perfil disponible para importar los libros.');
 
-    const counts = db.transaction(() => {
-      db.prepare(`
-        UPDATE actividad SET fecha_eliminacion = CURRENT_TIMESTAMP
-        WHERE fecha_eliminacion IS NULL
-      `).run();
-      db.prepare(`
-        UPDATE libro SET fecha_eliminacion = CURRENT_TIMESTAMP
-        WHERE fecha_eliminacion IS NULL
-      `).run();
-
-      const categoryId = (name) => {
-        db.prepare('INSERT OR IGNORE INTO categoria (nombre) VALUES (?)').run(name);
-        return db.prepare('SELECT id_categoria FROM categoria WHERE nombre = ?').get(name).id_categoria;
-      };
-      const gradeId = (name) => {
-        const grade = db.prepare('SELECT id_grado FROM grado WHERE nombre = ?').get(name);
-        if (!grade) throw new Error(`El grado "${name}" no existe en esta instalación.`);
-        return grade.id_grado;
-      };
-      const insertBook = db.prepare(`
-        INSERT INTO libro (
-          id_categoria, titulo, autor, ilustrador, descripcion, portada_url,
-          archivo_url, tipo_contenido, paginas, minutos_lectura, estado, id_usuario
-        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
-      `);
-      const insertPage = db.prepare(`
-        INSERT INTO pagina_libro (id_libro, orden, imagen_url, texto) VALUES (?, ?, ?, ?)
-      `);
-      const insertGrade = db.prepare('INSERT INTO libro_grado (id_libro, id_grado) VALUES (?, ?)');
-      const insertSeed = db.prepare(`
-        INSERT INTO libro_seed (seed_key, id_libro) VALUES (?, ?)
-        ON CONFLICT(seed_key) DO UPDATE SET id_libro = excluded.id_libro
-      `);
-      const insertActivity = db.prepare(`
-        INSERT INTO actividad (id_libro, titulo, instrucciones, minutos, tipo, contenido, id_usuario_creador)
-        VALUES (?, ?, ?, ?, ?, ?, ?)
-      `);
-      const insertQuestion = db.prepare(`
-        INSERT INTO pregunta (id_actividad, enunciado, tipo, orden) VALUES (?, ?, ?, ?)
-      `);
-      const insertOption = db.prepare(`
-        INSERT INTO opcion (id_pregunta, texto, es_correcta, orden) VALUES (?, ?, ?, ?)
-      `);
-      let activityCount = 0;
-
-      books.forEach((book) => {
-        const result = insertBook.run(
-          categoryId(book.categoria),
-          book.titulo,
-          book.autor,
-          book.ilustrador,
-          book.descripcion,
-          book.portada ? savedAssetUrls.get(book.portada) : null,
-          book.archivo ? savedAssetUrls.get(book.archivo) : '',
-          book.tipo_contenido,
-          book.paginas,
-          book.minutos_lectura,
-          book.estado,
-          ownerId
-        );
-        const bookId = Number(result.lastInsertRowid);
-        book.grados.forEach((grade) => insertGrade.run(bookId, gradeId(grade)));
-        book.paginas_contenido.forEach((page) => {
-          insertPage.run(bookId, page.orden, savedAssetUrls.get(page.asset), page.texto);
-        });
-        if (book.seed_key) insertSeed.run(book.seed_key, bookId);
-
-        book.actividades.forEach((activity) => {
-          const activityResult = insertActivity.run(
-            bookId,
-            activity.titulo,
-            activity.instrucciones,
-            activity.minutos,
-            activity.tipo,
-            JSON.stringify(activity.contenido),
-            ownerId
-          );
-          const activityId = Number(activityResult.lastInsertRowid);
-          activity.preguntas.forEach((question) => {
-            const questionResult = insertQuestion.run(
-              activityId,
-              question.enunciado,
-              question.tipo,
-              question.orden
-            );
-            const questionId = Number(questionResult.lastInsertRowid);
-            question.opciones.forEach((option) => {
-              insertOption.run(questionId, option.texto, option.es_correcta, option.orden);
-            });
-          });
-          activityCount += 1;
-        });
-      });
-      return activityCount;
-    })();
+    const counts = BackupModel.replaceLibrary(books, savedAssetUrls, ownerId);
 
     return { success: true, data: { bookCount: books.length, activityCount: counts } };
   } catch (error) {
@@ -614,6 +478,7 @@ async function importBackup(window) {
 }
 
 async function resetApp() {
+  const db = BackupModel.getDatabase();
   if (!db.name || db.name === ':memory:') {
     throw new Error('No se pudo localizar la base de datos de la aplicación.');
   }
