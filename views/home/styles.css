@@ -1130,6 +1130,33 @@
     padding: 0 10px;
 }
 
+.catlogo-de-lecturas .campo2 .entrada {
+    position: relative;
+    padding: 0;
+    cursor: pointer;
+}
+
+.catlogo-de-lecturas .campo2 .entrada:focus-within {
+    border-color: #6f957f;
+    box-shadow: 0 0 0 2px rgb(111 149 127 / 18%);
+}
+
+.catlogo-de-lecturas #catalog-grade {
+    position: absolute;
+    z-index: 1;
+    inset: 0;
+    height: 100%;
+    padding: 0 40px 0 23px;
+    cursor: pointer;
+}
+
+.catlogo-de-lecturas .campo2 .chevron-down-icon {
+    position: absolute;
+    z-index: 2;
+    right: 13px;
+    pointer-events: none;
+}
+
 .catlogo-de-lecturas .libros-del-catlogo {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
