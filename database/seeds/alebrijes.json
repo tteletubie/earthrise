@@ -22,6 +22,59 @@
           "type": "recordar"
         }
       ]
+    },
+    {
+      "title": "Pistas de los alebrijes",
+      "instructions": "Busquen en las páginas una pista que ayude a responder cada pregunta y expliquen qué parte del texto los ayudó.",
+      "minutes": 8,
+      "type": "busca-pista",
+      "content": [],
+      "questions": [
+        {
+          "prompt": "¿En qué comunidades se elaboran alebrijes?",
+          "answer": "San Antonio Arrazola, San Martín Tilcajete y la unión Tejalapam.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Qué relación tienen los alebrijes con los nahuales?",
+          "answer": "El texto cuenta que los artesanos se inspiran en la creencia de que los nahuales pueden transformarse en animales.",
+          "type": "comprender"
+        },
+        {
+          "prompt": "¿Qué animal representa la sanación y qué pista del texto lo confirma?",
+          "answer": "El búho; aparece en la lista de animales asociados con la sanación.",
+          "type": "recordar"
+        }
+      ]
+    },
+    {
+      "title": "Animales y cualidades",
+      "instructions": "Encuentren las parejas y expliquen qué cualidad o grupo relaciona cada animal con su descripción.",
+      "minutes": 8,
+      "type": "memorama",
+      "content": [
+        {
+          "frente": "Jaguar",
+          "reverso": "Animal del poder"
+        },
+        {
+          "frente": "Iguana",
+          "reverso": "Animal de enseñanza"
+        },
+        {
+          "frente": "Mariposa",
+          "reverso": "Animal del movimiento"
+        },
+        {
+          "frente": "Colibrí",
+          "reverso": "Animal de consejo"
+        },
+        {
+          "frente": "Búho",
+          "reverso": "Animal de sanación"
+        }
+      ],
+      "questions": []
     }
   ],
   "pages": [

@@ -37,6 +37,44 @@
         }
       ],
       "questions": []
+    },
+    {
+      "title": "De los huevos al árbol Tule",
+      "instructions": "Ordenen los momentos de la leyenda y expliquen qué relación hay entre el bastón y el árbol.",
+      "minutes": 8,
+      "type": "ordena-historia",
+      "content": [
+        "Los abuelos encuentran y cuidan dos huevos.",
+        "De un huevo nace un niño y del otro una serpiente.",
+        "El niño crece y se convierte en el rey Kong Oy.",
+        "El rey defiende al pueblo mixe y llega al Tule.",
+        "Clava su bastón en la tierra y este se convierte en un gran árbol."
+      ],
+      "questions": []
+    },
+    {
+      "title": "La leyenda que recuerda el pueblo",
+      "instructions": "Respondan con detalles de la leyenda y conversen sobre cómo las historias transmiten recuerdos.",
+      "minutes": 8,
+      "type": "conversacion",
+      "content": [],
+      "questions": [
+        {
+          "prompt": "¿A quién cuidaba y defendía el rey Kong Oy?",
+          "answer": "Cuidaba a su pueblo, los mixes, y lo defendía de los invasores.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Cómo se formó el gran árbol Tule según la leyenda?",
+          "answer": "El bastón que el rey clavó en la tierra se convirtió en el árbol.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Qué señal esperan los mixes para saber que el rey dejó de existir?",
+          "answer": "Que el árbol Tule se seque.",
+          "type": "recordar"
+        }
+      ]
     }
   ],
   "pages": [

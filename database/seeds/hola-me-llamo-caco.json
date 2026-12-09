@@ -37,6 +37,54 @@
         }
       ],
       "questions": []
+    },
+    {
+      "title": "Conozcamos al cacomixtle",
+      "instructions": "Busquen pistas del texto para describir al cacomixtle y las necesidades de su hábitat.",
+      "minutes": 8,
+      "type": "busca-pista",
+      "content": [],
+      "questions": [
+        {
+          "prompt": "¿Qué rasgo de la cola comparte con los mapaches?",
+          "answer": "Tiene anillos en la cola.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Qué características le ayudan a buscar comida de noche y a trepar?",
+          "answer": "Tiene ojos grandes para ver de noche y puede subir a las ramas con facilidad.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Qué pide Caco que hagan las personas para cuidar su hogar?",
+          "answer": "Que no le den comida preparada y que no destruyan el bosque.",
+          "type": "recordar"
+        }
+      ]
+    },
+    {
+      "title": "Cuidemos el bosque de Caco",
+      "instructions": "Conversen sobre las características del cacomixtle y las acciones que protegen el lugar donde vive.",
+      "minutes": 8,
+      "type": "conversacion",
+      "content": [],
+      "questions": [
+        {
+          "prompt": "¿Qué alimentos forman parte de la dieta de Caco?",
+          "answer": "Frutas, verduras, ratones y lagartijas.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿En qué regiones vive el cacomixtle según el texto?",
+          "answer": "En bosques del centro y del sur de México.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Por qué destruir el bosque afectaría a Caco?",
+          "answer": "Porque ahí vive y encuentra alimento.",
+          "type": "comprender"
+        }
+      ]
     }
   ],
   "pages": [

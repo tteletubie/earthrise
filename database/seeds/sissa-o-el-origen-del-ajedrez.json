@@ -22,6 +22,44 @@
           "type": "recordar"
         }
       ]
+    },
+    {
+      "title": "La idea de Sissa",
+      "instructions": "Ordenen los hechos para explicar cómo el juego ayudó al rey y cómo una petición aparentemente pequeña reveló la sabiduría de Sissa.",
+      "minutes": 8,
+      "type": "ordena-historia",
+      "content": [
+        "El rey está triste aunque tiene riqueza y un gran palacio.",
+        "Sissa inventa un juego con un tablero de 64 casillas.",
+        "El rey juega con sus ministros y vuelve a sonreír.",
+        "Sissa pide granos de trigo que se duplican en cada casilla.",
+        "Los matemáticos descubren que el reino no tiene suficiente trigo."
+      ],
+      "questions": []
+    },
+    {
+      "title": "Una petición que crece",
+      "instructions": "Conversen sobre cómo cambia la opinión del rey cuando conoce el juego y escucha la petición completa de Sissa.",
+      "minutes": 8,
+      "type": "conversacion",
+      "content": [],
+      "questions": [
+        {
+          "prompt": "¿Qué representaban las piezas del juego de Sissa?",
+          "answer": "Los integrantes de un reino: el rey, los ministros, los caballos, las torres y los soldados.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Por qué el rey creyó que la petición de trigo era pequeña?",
+          "answer": "Porque pidió solo un grano en la primera casilla y el doble en cada casilla siguiente.",
+          "type": "comprender"
+        },
+        {
+          "prompt": "¿Qué aprendió el rey cuando los matemáticos hicieron las cuentas?",
+          "answer": "Que la cantidad se volvía enorme y no alcanzaba todo el trigo del reino.",
+          "type": "comprender"
+        }
+      ]
     }
   ],
   "pages": [

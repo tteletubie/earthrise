@@ -22,6 +22,39 @@
           "type": "recordar"
         }
       ]
+    },
+    {
+      "title": "Así llegó la lluvia",
+      "instructions": "Ordenen los momentos del relato. Después, cuenten cómo colaboró la comunidad para ayudar a los animales y a la tierra.",
+      "minutes": 8,
+      "type": "ordena-historia",
+      "content": [
+        "La tierra está seca y los animales no encuentran agua.",
+        "La comunidad decide llamar a la lluvia entre todos.",
+        "Una persona enciende una fogata con hojas de pino y zacate.",
+        "Otra persona canta y baila yúmare durante la noche.",
+        "El humo forma nubes y al tercer día cae la lluvia."
+      ],
+      "questions": []
+    },
+    {
+      "title": "Una comunidad que ayuda",
+      "instructions": "Al cerrar la lectura, cada estudiante comparte una idea sobre la colaboración y el cuidado del agua.",
+      "minutes": 6,
+      "type": "ticket-salida",
+      "content": [],
+      "questions": [
+        {
+          "prompt": "¿Qué hicieron entre todos para ayudar a los animales?",
+          "answer": "Se reunieron y organizaron acciones para llamar a la lluvia.",
+          "type": "comprender"
+        },
+        {
+          "prompt": "¿Qué cambió en la tierra después de la lluvia?",
+          "answer": "La tierra se mojó, las plantas crecieron de nuevo y los animales tuvieron agua.",
+          "type": "recordar"
+        }
+      ]
     }
   ],
   "pages": [

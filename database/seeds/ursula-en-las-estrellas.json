@@ -27,6 +27,44 @@
           "type": "recordar"
         }
       ]
+    },
+    {
+      "title": "El próximo destino de Úrsula",
+      "instructions": "Antes de continuar la historia, imaginen qué podría encontrar Úrsula en el lugar desconocido del universo al que se dirige.",
+      "minutes": 8,
+      "type": "prediccion",
+      "content": [],
+      "questions": [
+        {
+          "prompt": "¿Qué crees que encontrará Úrsula si explora un planeta desconocido?",
+          "answer": "Respuesta abierta; después comparen la idea con las estrellas, galaxias y aventuras que ya aparecen en el relato.",
+          "type": "conectar"
+        },
+        {
+          "prompt": "¿Qué podría hacer Úrsula con las estrellas que guarda en el frasco?",
+          "answer": "Respuesta abierta; puede relacionarse con su deseo de compartirlas con sus amigas.",
+          "type": "conectar"
+        }
+      ]
+    },
+    {
+      "title": "Una aventura para recordar",
+      "instructions": "Al terminar, compartan un detalle del viaje de Úrsula y una idea sobre lo que le gustaría descubrir después.",
+      "minutes": 6,
+      "type": "ticket-salida",
+      "content": [],
+      "questions": [
+        {
+          "prompt": "¿Qué lugares o fenómenos del universo conoció Úrsula?",
+          "answer": "Conoció estrellas, constelaciones y galaxias.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Qué parte de la aventura te gustaría explorar y por qué?",
+          "answer": "Respuesta abierta; debe mencionar una escena o elemento del viaje.",
+          "type": "conectar"
+        }
+      ]
     }
   ],
   "pages": [

@@ -33,6 +33,49 @@
         }
       ],
       "questions": []
+    },
+    {
+      "title": "Pistas para proteger a la vaquita",
+      "instructions": "Busquen en las páginas datos que describan a la vaquita marina y expliquen por qué necesita protección.",
+      "minutes": 8,
+      "type": "busca-pista",
+      "content": [],
+      "questions": [
+        {
+          "prompt": "¿Dónde vive la vaquita marina?",
+          "answer": "En el Golfo de California.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿A qué animales pertenece su familia?",
+          "answer": "A la misma familia que los delfines y las marsopas.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Qué peligro ha causado que queden pocas vaquitas?",
+          "answer": "Quedan atrapadas en redes de pesca.",
+          "type": "recordar"
+        }
+      ]
+    },
+    {
+      "title": "Acciones para cuidar la vaquita",
+      "instructions": "Relacionen los datos del texto con una acción concreta para proteger a la vaquita y su hábitat.",
+      "minutes": 6,
+      "type": "ticket-salida",
+      "content": [],
+      "questions": [
+        {
+          "prompt": "¿Qué dato del texto te ayuda a entender por qué la vaquita es especial?",
+          "answer": "Es uno de los animales marinos más pequeños y vive en el Golfo de California.",
+          "type": "comprender"
+        },
+        {
+          "prompt": "¿Qué acción puede ayudar a cuidar a la vaquita y el lugar donde vive?",
+          "answer": "Respuesta abierta; debe relacionarse con protegerla y cuidar su hábitat.",
+          "type": "conectar"
+        }
+      ]
     }
   ],
   "pages": [

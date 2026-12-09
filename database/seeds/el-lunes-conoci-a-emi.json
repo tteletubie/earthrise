@@ -27,6 +27,44 @@
           "type": "recordar"
         }
       ]
+    },
+    {
+      "title": "Una semana para conocerse",
+      "instructions": "Ordenen los momentos del relato y cuenten cómo cambia la amistad entre la narradora y Emi.",
+      "minutes": 8,
+      "type": "ordena-historia",
+      "content": [
+        "La narradora y Emi se conocen en la escuela y sienten pena.",
+        "Empiezan a hacerse preguntas para conocerse.",
+        "Descubren gustos compartidos y también deportes diferentes.",
+        "Inventan un juego secreto con las manos.",
+        "Se consuelan cuando alguna extraña a su familia y terminan valorando sus semejanzas y diferencias."
+      ],
+      "questions": []
+    },
+    {
+      "title": "Amistad con semejanzas y diferencias",
+      "instructions": "Conversen sobre las acciones que ayudan a construir la amistad entre las dos niñas.",
+      "minutes": 8,
+      "type": "conversacion",
+      "content": [],
+      "questions": [
+        {
+          "prompt": "¿Qué preguntas les ayudaron a empezar a conocerse?",
+          "answer": "Se preguntaron qué cosas les gustaban.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Qué actividades compartían y en qué eran distintas?",
+          "answer": "Compartían el gusto por las brujas, las hadas y girar; preferían deportes distintos, como natación y fútbol.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Cómo se apoyaban cuando una extrañaba a su familia?",
+          "answer": "La otra se quedaba con ella y la consolaba.",
+          "type": "comprender"
+        }
+      ]
     }
   ],
   "pages": [

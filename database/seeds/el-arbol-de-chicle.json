@@ -22,6 +22,43 @@
           "type": "recordar"
         }
       ]
+    },
+    {
+      "title": "Del chicozapote al chicle",
+      "instructions": "Ordenen el proceso que describe el texto y expliquen quiénes participan en la recolección.",
+      "minutes": 8,
+      "type": "ordena-historia",
+      "content": [
+        "Los chicleros recorren la selva buscando árboles adecuados.",
+        "Hacen pequeños cortes en la corteza del chicozapote.",
+        "Recolectan el líquido blanco y pegajoso que sale del árbol.",
+        "Hierven la resina hasta formar una masa para fabricar chicle."
+      ],
+      "questions": []
+    },
+    {
+      "title": "Pistas sobre el chicozapote",
+      "instructions": "Localicen en el texto las pistas que expliquen de dónde viene el chicle y cómo se obtiene.",
+      "minutes": 8,
+      "type": "busca-pista",
+      "content": [],
+      "questions": [
+        {
+          "prompt": "¿Qué sustancia natural se obtiene del chicozapote?",
+          "answer": "La resina que se conoce como chicle.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Cómo se llama a las personas que recolectan el chicle?",
+          "answer": "Chicleros.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Qué hacen con el líquido recolectado para obtener una masa?",
+          "answer": "Lo hierven.",
+          "type": "recordar"
+        }
+      ]
     }
   ],
   "pages": [

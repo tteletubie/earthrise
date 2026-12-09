@@ -21,6 +21,49 @@
         "El tlacuache va con los dioses."
       ],
       "questions": []
+    },
+    {
+      "title": "El plan del tlacuache",
+      "instructions": "Conversen sobre el problema, el plan y las consecuencias de las decisiones del tlacuache.",
+      "minutes": 8,
+      "type": "conversacion",
+      "content": [],
+      "questions": [
+        {
+          "prompt": "¿Por qué decidió el tlacuache buscar a los dioses?",
+          "answer": "Quería ayudar a las personas que sufrían por la oscuridad y el frío.",
+          "type": "comprender"
+        },
+        {
+          "prompt": "¿Cómo logró acercarse a la hoguera sin que los dioses sospecharan?",
+          "answer": "Fingió estar cansado y tener frío, y pidió acercarse para calentarse.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Qué sacrificio hizo para compartir el fuego con la gente?",
+          "answer": "Tomó una brasa con la cola, que se quemó y quedó pelona.",
+          "type": "comprender"
+        }
+      ]
+    },
+    {
+      "title": "El tlacuache y los dioses",
+      "instructions": "Representen la situación desde dos puntos de vista y usen detalles del relato para explicar sus decisiones.",
+      "minutes": 8,
+      "type": "perspectivas",
+      "content": [],
+      "questions": [
+        {
+          "prompt": "¿Qué pensaba el tlacuache al acercarse a la hoguera?",
+          "answer": "Quería conseguir una brasa para llevar el fuego a las personas.",
+          "type": "comprender"
+        },
+        {
+          "prompt": "¿Qué podrían haber pensado los dioses cuando descubrieron que faltaba una brasa?",
+          "answer": "Pueden imaginar su sorpresa o enojo y explicar qué detalle del relato apoya esa idea.",
+          "type": "conectar"
+        }
+      ]
     }
   ],
   "pages": [

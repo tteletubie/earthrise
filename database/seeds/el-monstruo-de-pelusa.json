@@ -32,6 +32,49 @@
           "type": "recordar"
         }
       ]
+    },
+    {
+      "title": "Pistas de valentía y cuidado",
+      "instructions": "Encuentren en el texto las acciones que muestran miedo, valentía y cuidado entre los hermanos.",
+      "minutes": 8,
+      "type": "busca-pista",
+      "content": [],
+      "questions": [
+        {
+          "prompt": "¿Qué hizo Camilo cuando apareció el monstruo?",
+          "answer": "Se asustó mucho y se escondió.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Qué hizo Juana para ayudar primero a su hermano?",
+          "answer": "Se acercó al monstruo y le dijo que se fuera.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Qué le explicó Juana a Camilo sobre tener miedo?",
+          "answer": "Que no está mal sentir miedo y que es importante contárselo a alguien que pueda ayudar.",
+          "type": "comprender"
+        }
+      ]
+    },
+    {
+      "title": "Una solución distinta para el monstruo",
+      "instructions": "Imaginen otro desenlace que mantenga el cuidado de Camilo y expliquen qué decisión lo haría posible.",
+      "minutes": 8,
+      "type": "final-alternativo",
+      "content": [],
+      "questions": [
+        {
+          "prompt": "¿Qué otra solución podría proponer Juana para que todos estuvieran tranquilos?",
+          "answer": "Respuesta abierta; debe proponer una solución respetuosa y explicar cómo ayudaría a Camilo.",
+          "type": "conectar"
+        },
+        {
+          "prompt": "¿Cómo cambiaría el final si Camilo le contara su miedo a Juana desde el principio?",
+          "answer": "Respuesta abierta; puede explicar cómo el apoyo de Juana ayudaría a Camilo a sentirse acompañado.",
+          "type": "conectar"
+        }
+      ]
     }
   ],
   "pages": [

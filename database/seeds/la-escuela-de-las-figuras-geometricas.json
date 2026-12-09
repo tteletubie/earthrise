@@ -22,6 +22,39 @@
           "type": "recordar"
         }
       ]
+    },
+    {
+      "title": "De la soledad al trabajo en equipo",
+      "instructions": "Ordenen las escenas y observen cómo cambia la relación entre Círculo y las demás figuras.",
+      "minutes": 8,
+      "type": "ordena-historia",
+      "content": [
+        "Cada grupo de figuras cree ser mejor que los demás.",
+        "Círculo llega y los otros grupos no lo aceptan.",
+        "La maestra estrella pide crear una figura que pueda rodar.",
+        "Círculo demuestra que puede rodar y después todos se mezclan.",
+        "Las figuras crean juntas una cara y un cohete."
+      ],
+      "questions": []
+    },
+    {
+      "title": "Una idea para incluir",
+      "instructions": "Cada estudiante responde brevemente y propone una acción amable para el recreo.",
+      "minutes": 6,
+      "type": "ticket-salida",
+      "content": [],
+      "questions": [
+        {
+          "prompt": "¿Qué pudieron hacer los demás para que Círculo no se quedara solo?",
+          "answer": "Invitarlo a jugar y valorar lo que podía aportar.",
+          "type": "conectar"
+        },
+        {
+          "prompt": "¿Qué lograron al combinar distintas figuras?",
+          "answer": "Crear una cara y un cohete, cosas que no podían hacer solos.",
+          "type": "recordar"
+        }
+      ]
     }
   ],
   "pages": [

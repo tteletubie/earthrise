@@ -22,6 +22,39 @@
           "type": "recordar"
         }
       ]
+    },
+    {
+      "title": "Las sorpresas del sombrero",
+      "instructions": "Ordenen las sorpresas y decisiones del hombre para reconstruir cómo descubre una forma de compartir la magia.",
+      "minutes": 8,
+      "type": "ordena-historia",
+      "content": [
+        "El hombre compra un sombrero de mago en oferta.",
+        "Al ponérselo, salen conejos, palomas y pañuelos.",
+        "También aparecen globos con forma de perrito.",
+        "El hombre decide usar la magia en cumpleaños del barrio.",
+        "Los niños se divierten con sus trucos."
+      ],
+      "questions": []
+    },
+    {
+      "title": "¿Qué más puede salir del sombrero?",
+      "instructions": "Antes de imaginar una nueva sorpresa, recuerden qué objetos salieron y cómo el hombre decidió usar el sombrero.",
+      "minutes": 8,
+      "type": "prediccion",
+      "content": [],
+      "questions": [
+        {
+          "prompt": "¿Qué objeto mágico podría salir después y a quién le gustaría verlo?",
+          "answer": "Respuesta abierta; después comparen la predicción con los conejos, palomas, pañuelos y globos del cuento.",
+          "type": "conectar"
+        },
+        {
+          "prompt": "¿Qué podría hacer el hombre con su sombrero en otra celebración?",
+          "answer": "Respuesta abierta; puede inspirarse en los trucos que hizo en los cumpleaños del barrio.",
+          "type": "conectar"
+        }
+      ]
     }
   ],
   "pages": [

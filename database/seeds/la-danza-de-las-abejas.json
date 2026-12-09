@@ -22,6 +22,41 @@
           "type": "recordar"
         }
       ]
+    },
+    {
+      "title": "El mensaje de la danza",
+      "instructions": "Ordenen cómo la abeja encuentra alimento y comunica a las demás dónde buscarlo.",
+      "minutes": 8,
+      "type": "ordena-historia",
+      "content": [
+        "Una abeja sale de la colmena a buscar néctar.",
+        "Encuentra alimento en las flores.",
+        "Regresa a la colmena y baila para dar un mensaje.",
+        "Los círculos indican que la comida está cerca y el ocho que está lejos.",
+        "La posición del sol ayuda a indicar la dirección."
+      ],
+      "questions": []
+    },
+    {
+      "title": "Palabras de la colmena",
+      "instructions": "Relacionen cada palabra con su significado en el texto y expliquen cómo ayuda a entender la danza.",
+      "minutes": 8,
+      "type": "vocabulario",
+      "content": [
+        {
+          "frente": "Néctar",
+          "reverso": "Alimento que la abeja busca en las flores"
+        },
+        {
+          "frente": "Colmena",
+          "reverso": "Lugar al que vuelve la abeja para comunicar el hallazgo"
+        },
+        {
+          "frente": "Danza en ocho",
+          "reverso": "Movimiento que avisa que el alimento está lejos"
+        }
+      ],
+      "questions": []
     }
   ],
   "pages": [

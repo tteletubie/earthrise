@@ -22,6 +22,44 @@
           "type": "recordar"
         }
       ]
+    },
+    {
+      "title": "¿Qué busca el pirata?",
+      "instructions": "Antes de revelar qué desea el pirata, hagan predicciones usando las pistas y posibilidades que aparecen en la historia.",
+      "minutes": 8,
+      "type": "prediccion",
+      "content": [],
+      "questions": [
+        {
+          "prompt": "Al principio, ¿qué crees que busca el pirata por su apariencia?",
+          "answer": "Puede parecer que busca un tesoro o un barco; después comparen con las otras posibilidades del cuento.",
+          "type": "conectar"
+        },
+        {
+          "prompt": "¿Qué deseo distinto de encontrar oro podría tener?",
+          "answer": "El texto propone que podría querer convertirse en un niño educado al que le guste leer o encontrar amigos.",
+          "type": "recordar"
+        }
+      ]
+    },
+    {
+      "title": "El pirata y sus nuevos amigos",
+      "instructions": "Imaginen cómo ven al pirata los personajes que deciden invitarlo y expliquen qué cambia cuando lo conocen.",
+      "minutes": 8,
+      "type": "perspectivas",
+      "content": [],
+      "questions": [
+        {
+          "prompt": "¿Qué podría pensar el pirata cuando los demás lo invitan a compartir?",
+          "answer": "Respuesta abierta; puede señalar que deja de estar solo y encuentra compañía.",
+          "type": "conectar"
+        },
+        {
+          "prompt": "¿Por qué los personajes descubren que el pirata busca algo más que oro?",
+          "answer": "Porque consideran que quizá quiere leer o compartir aventuras con nuevos amigos.",
+          "type": "comprender"
+        }
+      ]
     }
   ],
   "pages": [
