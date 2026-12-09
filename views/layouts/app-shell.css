@@ -276,6 +276,235 @@ body {
     color: #263d34;
 }
 
+#app > .app-layout > .navegacin-lateral .herramientas-del-sidebar {
+    align-self: stretch;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 18px;
+    animation: sidebar-insights-enter 360ms cubic-bezier(0.2, 0.75, 0.3, 1) both;
+}
+
+@keyframes sidebar-insights-enter {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+#app > .app-layout > .navegacin-lateral .retomar-del-sidebar,
+#app > .app-layout > .navegacin-lateral .consejo-del-sidebar,
+#app > .app-layout > .navegacin-lateral .calendario-del-sidebar {
+    width: 100%;
+    border: 1px solid #e1e3da;
+    border-radius: 8px;
+    background: #f8f7f1;
+}
+
+#app > .app-layout > .navegacin-lateral .retomar-del-sidebar {
+    min-height: 74px;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 8px;
+}
+
+#app > .app-layout > .navegacin-lateral .retomar-portada {
+    width: 48px;
+    height: 58px;
+    flex: 0 0 48px;
+    overflow: hidden;
+    border-radius: 5px;
+    background: #e6ede3;
+    color: #285344;
+    text-decoration: none;
+}
+
+#app > .app-layout > .navegacin-lateral .retomar-portada img,
+#app > .app-layout > .navegacin-lateral .retomar-portada span {
+    width: 100%;
+    height: 100%;
+}
+
+#app > .app-layout > .navegacin-lateral .retomar-portada img {
+    display: block;
+    object-fit: cover;
+}
+
+#app > .app-layout > .navegacin-lateral .retomar-portada span {
+    display: grid;
+    place-items: center;
+}
+
+#app > .app-layout > .navegacin-lateral .retomar-portada span svg {
+    width: 18px;
+    height: 18px;
+}
+
+#app > .app-layout > .navegacin-lateral .retomar-copia {
+    min-width: 0;
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 2px;
+}
+
+#app > .app-layout > .navegacin-lateral .retomar-etiqueta {
+    font-size: 9px;
+    line-height: 1.2;
+    font-weight: 700;
+    color: #728078;
+}
+
+#app > .app-layout > .navegacin-lateral .retomar-copia strong {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    font-size: 12px;
+    line-height: 1.25;
+    color: #263d34;
+}
+
+#app > .app-layout > .navegacin-lateral .retomar-copia a {
+    align-self: flex-start;
+    margin-top: 2px;
+    color: #285344;
+    font-size: 11px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+#app > .app-layout > .navegacin-lateral .consejo-del-sidebar {
+    min-height: 54px;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 9px;
+    border: 1px solid #e1e3da;
+    color: #728078;
+    font: 600 11px/1.35 "Source Sans 3", sans-serif;
+    text-align: left;
+    cursor: pointer;
+    transition: border-color 180ms ease, background 180ms ease, transform 180ms ease;
+}
+
+#app > .app-layout > .navegacin-lateral .consejo-del-sidebar:hover {
+    border-color: #9aafa0;
+    background: #f1f4ed;
+    transform: translateY(-1px);
+}
+
+#app > .app-layout > .navegacin-lateral .consejo-del-sidebar:focus-visible {
+    outline: 2px solid #285344;
+    outline-offset: 2px;
+}
+
+#app > .app-layout > .navegacin-lateral .consejo-del-sidebar svg {
+    width: 15px;
+    height: 15px;
+    flex: 0 0 15px;
+    color: #285344;
+}
+
+#app > .app-layout > .navegacin-lateral .calendario-del-sidebar {
+    overflow: hidden;
+}
+
+#app > .app-layout > .navegacin-lateral .calendario-encabezado {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 9px 6px;
+}
+
+#app > .app-layout > .navegacin-lateral .calendario-encabezado > div {
+    display: flex;
+    flex-direction: column;
+}
+
+#app > .app-layout > .navegacin-lateral .calendario-encabezado span {
+    font-size: 8px;
+    font-weight: 700;
+    color: #728078;
+}
+
+#app > .app-layout > .navegacin-lateral .calendario-encabezado strong {
+    font-size: 11px;
+    color: #263d34;
+}
+
+#app > .app-layout > .navegacin-lateral .calendario-encabezado > svg {
+    width: 14px;
+    height: 14px;
+}
+
+#app > .app-layout > .navegacin-lateral .dias-del-sidebar {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 2px;
+    padding: 0 7px 7px;
+}
+
+#app > .app-layout > .navegacin-lateral .dia-del-sidebar {
+    min-width: 0;
+    height: 38px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px;
+    color: #728078;
+}
+
+#app > .app-layout > .navegacin-lateral .dia-del-sidebar span {
+    font-size: 8px;
+}
+
+#app > .app-layout > .navegacin-lateral .dia-del-sidebar strong {
+    font-size: 11px;
+    line-height: 1.1;
+}
+
+#app > .app-layout > .navegacin-lateral .dia-del-sidebar.is-today {
+    background: #285344;
+    color: #fffefa;
+}
+
+#app > .app-layout > .navegacin-lateral .materiales-del-sidebar {
+    max-height: 52px;
+    overflow: hidden;
+    border-top: 1px solid #e1e3da;
+    display: flex;
+    flex-direction: column;
+}
+
+#app > .app-layout > .navegacin-lateral .materiales-del-sidebar > a,
+#app > .app-layout > .navegacin-lateral .materiales-del-sidebar > span {
+    min-height: 26px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    overflow: hidden;
+    padding: 4px 9px;
+    color: #728078;
+    font-size: 9px;
+    text-decoration: none;
+}
+
+#app > .app-layout > .navegacin-lateral .materiales-del-sidebar > a {
+    border-bottom: 1px solid #ecece4;
+}
+
+#app > .app-layout > .navegacin-lateral .materiales-del-sidebar > a:last-child {
+    border-bottom: 0;
+}
+
+#app > .app-layout > .navegacin-lateral .materiales-del-sidebar svg {
+    width: 11px;
+    height: 11px;
+    flex: 0 0 11px;
+    color: #285344;
+}
+
 #app > .app-layout > .navegacin-lateral .sesin {
     align-self: stretch;
     display: flex;
@@ -885,6 +1114,12 @@ body {
     opacity: 0.7;
 }
 
+@media (max-height: 760px) {
+    #app > .app-layout > .navegacin-lateral .herramientas-del-sidebar {
+        display: none;
+    }
+}
+
 @media (max-width: 640px) {
     #app > .app-layout > .navegacin-lateral {
         flex-basis: 76px;
@@ -900,6 +1135,7 @@ body {
     #app > .app-layout > .navegacin-lateral .men > .etiqueta,
     #app > .app-layout > .navegacin-lateral .men .etiqueta2,
     #app > .app-layout > .navegacin-lateral .informacin-de-la-escuela,
+    #app > .app-layout > .navegacin-lateral .herramientas-del-sidebar,
     #app > .app-layout > .navegacin-lateral .usuario .cuenta {
         display: none;
     }

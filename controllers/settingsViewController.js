@@ -1,5 +1,100 @@
 (function () {
+    function initializeSidebarInsights(app) {
+        const sidebar = app.querySelector('.navegacin-lateral');
+        if (!sidebar) return;
+
+        const tips = [
+            'Lee una página y deja un momento para escuchar al grupo.',
+            'Antes de continuar, pregunta qué creen que ocurrirá después.',
+            'Destaca una palabra nueva y busca dónde aparece otra vez.',
+            'Al terminar, invita a cada persona a compartir una idea breve.',
+            'Usa una imagen para recordar el personaje, lugar o problema principal.'
+        ];
+        const tipButton = sidebar.querySelector('[data-sidebar-tip]');
+        const tipText = sidebar.querySelector('[data-sidebar-tip-text]');
+        let tipIndex = Number(localStorage.getItem('earthrise-sidebar-tip-index') || 0);
+
+        tipButton?.addEventListener('click', () => {
+            tipIndex = (tipIndex + 1) % tips.length;
+            localStorage.setItem('earthrise-sidebar-tip-index', String(tipIndex));
+            if (tipText) {
+                tipText.animate(
+                    [{ opacity: 0, transform: 'translateY(3px)' }, { opacity: 1, transform: 'translateY(0)' }],
+                    { duration: 220, easing: 'ease-out' }
+                );
+                tipText.textContent = tips[tipIndex];
+            }
+        });
+        if (tipText) tipText.textContent = tips[tipIndex % tips.length];
+
+        const resume = sidebar.querySelector('[data-sidebar-resume]');
+        const resumeTitle = sidebar.querySelector('[data-sidebar-resume-title]');
+        const resumeCover = sidebar.querySelector('[data-sidebar-resume-cover]');
+        const resumePlaceholder = sidebar.querySelector('[data-sidebar-resume-placeholder]');
+        const resumeLinks = [...sidebar.querySelectorAll('[data-sidebar-resume-link]')];
+
+        try {
+            const lastReader = JSON.parse(localStorage.getItem('earthrise-last-reader') || 'null');
+            if (lastReader?.bookId && resume) {
+                resume.hidden = false;
+                resumeTitle.textContent = lastReader.title;
+                if (lastReader.cover) {
+                    resumeCover.src = lastReader.cover;
+                    resumeCover.hidden = false;
+                    if (resumePlaceholder) resumePlaceholder.hidden = true;
+                }
+                resumeLinks.forEach((link) => {
+                    link.href = `#reader?bookId=${encodeURIComponent(lastReader.bookId)}`;
+                });
+            }
+        } catch {}
+
+        const dayContainer = sidebar.querySelector('[data-sidebar-days]');
+        const calendarLabel = sidebar.querySelector('[data-sidebar-calendar-label]');
+        if (dayContainer) {
+            const today = new Date();
+            const formatter = new Intl.DateTimeFormat('es', { weekday: 'narrow' });
+            dayContainer.replaceChildren();
+            for (let index = 0; index < 7; index += 1) {
+                const date = new Date(today);
+                date.setDate(today.getDate() + index);
+                const day = document.createElement('div');
+                day.className = 'dia-del-sidebar';
+                if (index === 0) day.classList.add('is-today');
+                day.title = date.toLocaleDateString('es', { weekday: 'long', day: 'numeric', month: 'long' });
+                day.innerHTML = `<span>${formatter.format(date)}</span><strong>${date.getDate()}</strong>`;
+                dayContainer.append(day);
+            }
+            if (calendarLabel) {
+                calendarLabel.textContent = today.toLocaleDateString('es', { month: 'long', year: 'numeric' });
+            }
+        }
+
+        window.api?.catalog.list().then((result) => {
+            if (!result.success) return;
+            const prepared = result.data
+                .filter((book) => book.estado === 'Publicado' && book.id_actividad)
+                .slice(0, 3);
+            const materials = sidebar.querySelector('[data-sidebar-materials]');
+            if (!materials) return;
+            if (!prepared.length) {
+                materials.innerHTML = '<span>Sin actividades preparadas</span>';
+                return;
+            }
+            materials.replaceChildren(...prepared.map((book) => {
+                const link = document.createElement('a');
+                link.href = `#book?bookId=${encodeURIComponent(book.id_libro)}`;
+                link.innerHTML = `<i data-lucide="circle-check" aria-hidden="true"></i><span>${book.titulo}</span>`;
+                return link;
+            }));
+            window.lucide?.createIcons({ attrs: { 'aria-hidden': 'true' } });
+        }).catch(() => {});
+
+        window.addEventListener('beforeunload', () => {}, { once: true });
+    }
+
     function initialize(app, navigate) {
+        initializeSidebarInsights(app);
         const dialog = app.querySelector("#settings-dialog");
         const form = dialog?.querySelector("[data-settings-form]");
         const openButton = app.querySelector("[data-settings-open]");

@@ -122,6 +122,16 @@
         const updateProgress = (index) => {
             currentPage = Math.max(0, Math.min(pages.length - 1, index));
             localStorage.setItem(storageKey, String(currentPage));
+            const title = app.querySelector('.lector-titulo strong')?.textContent?.trim();
+            const cover = app.querySelector('.lector-ilustracion img')?.getAttribute('src') || '';
+            localStorage.setItem('earthrise-last-reader', JSON.stringify({
+                bookId: params.get('bookId'),
+                title: title || 'Libro',
+                cover,
+                page: currentPage + 1,
+                total: pages.length,
+                updatedAt: Date.now()
+            }));
             pages.forEach((page, pageIndex) => {
                 page.classList.toggle('is-active', pageIndex === currentPage);
             });

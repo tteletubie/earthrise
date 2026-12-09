@@ -60,6 +60,40 @@
             </div>
             {% endif %}
         </nav>
+        <div class="herramientas-del-sidebar" aria-label="Herramientas de lectura">
+            <article class="retomar-del-sidebar" data-sidebar-resume hidden>
+                <a class="retomar-portada" data-sidebar-resume-link href="#home" aria-label="Retomar último libro">
+                    <img data-sidebar-resume-cover alt="" hidden>
+                    <span data-sidebar-resume-placeholder>
+                        <i data-lucide="book-open" aria-hidden="true"></i>
+                    </span>
+                </a>
+                <div class="retomar-copia">
+                    <span class="retomar-etiqueta">ÚLTIMA LECTURA</span>
+                    <strong data-sidebar-resume-title>Continuar leyendo</strong>
+                    <a data-sidebar-resume-link href="#home">Retomar</a>
+                </div>
+            </article>
+
+            <button class="consejo-del-sidebar" type="button" data-sidebar-tip>
+                <i data-lucide="lightbulb" aria-hidden="true"></i>
+                <span data-sidebar-tip-text>Lee una página y escucha al grupo antes de continuar.</span>
+            </button>
+
+            <section class="calendario-del-sidebar" aria-labelledby="sidebar-calendar-title">
+                <div class="calendario-encabezado">
+                    <div>
+                        <span>MINI CALENDARIO</span>
+                        <strong id="sidebar-calendar-title" data-sidebar-calendar-label>Esta semana</strong>
+                    </div>
+                    <i data-lucide="calendar-days" aria-hidden="true"></i>
+                </div>
+                <div class="dias-del-sidebar" data-sidebar-days></div>
+                <div class="materiales-del-sidebar" data-sidebar-materials>
+                    <span>Preparando materiales…</span>
+                </div>
+            </section>
+        </div>
     </div>
     <div class="sesin">
         <div class="informacin-de-la-escuela">
