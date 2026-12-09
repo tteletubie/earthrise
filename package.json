@@ -1,5 +1,6 @@
 {
   "name": "earthrise-desktop",
+  "desktopName": "org.earthrise.desktop",
   "version": "1.0.0",
   "description": "A basic Electron desktop application",
   "main": "main.js",
@@ -7,7 +8,10 @@
     "start": "electron .",
     "dev": "electronmon .",
     "leo-fix": "electron-fix start",
-    "postinstall": "electron-rebuild -f -w better-sqlite3"
+    "postinstall": "electron-rebuild -f -w better-sqlite3",
+    "build:linux": "electron-builder --linux AppImage",
+    "build:windows": "electron-builder --win nsis",
+    "build:mac": "electron-builder --mac dmg"
   },
   "keywords": [
     "electron",
@@ -17,6 +21,7 @@
   "devDependencies": {
     "@electron/rebuild": "^4.2.1",
     "electron": "^33.4.11",
+    "electron-builder": "^26.18.0",
     "electronmon": "^2.0.4"
   },
   "allowScripts": {
@@ -48,5 +53,41 @@
   "bugs": {
     "url": "https://github.com/tteletubie/earthrise/issues"
   },
-  "homepage": "https://github.com/tteletubie/earthrise#readme"
+  "homepage": "https://github.com/tteletubie/earthrise#readme",
+  "build": {
+    "appId": "org.earthrise.desktop",
+    "productName": "EarthRise",
+    "directories": {
+      "output": "dist"
+    },
+    "linux": {
+      "target": [
+        "AppImage"
+      ],
+      "category": "Education",
+      "icon": "assets/icon.png",
+      "syncDesktopName": true
+    },
+    "win": {
+      "target": [
+        "nsis"
+      ],
+      "icon": "assets/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true
+    },
+    "mac": {
+      "target": [
+        "dmg"
+      ],
+      "icon": "assets/icon.icns",
+      "category": "public.app-category.education"
+    },
+    "asarUnpack": [
+      "assets/voices/**/*.onnx"
+    ]
+  }
 }

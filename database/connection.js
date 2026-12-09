@@ -1,8 +1,12 @@
 const Database = require('better-sqlite3');
+const { app } = require('electron');
 const path = require('path');
 const fs = require('fs');
 
-const dbPath = process.env.EARTHRISE_DATABASE_PATH || path.join(__dirname, '..', 'db.db');
+const dbPath = process.env.EARTHRISE_DATABASE_PATH
+  || (app.isPackaged
+    ? path.join(app.getPath('userData'), 'db.db')
+    : path.join(__dirname, '..', 'db.db'));
 const db = new Database(dbPath);
 
 // Enable foreign keys and Write-Ahead Logging
