@@ -891,7 +891,8 @@ input {
     color: #8d3f32;
 }
 
-.gestin-del-catlogo #book-rows {
+.gestin-del-catlogo #book-rows,
+.gestin-del-catlogo #activity-rows {
     align-self: stretch;
 }
 
