@@ -28,7 +28,7 @@
 
 .actividad-de-comprensin{
     width: 100%;
-    height: 1080px;
+    height: calc(100vh - 74px);
     position: relative;
     background-color: #f6f4ed;
     overflow: hidden;
@@ -53,6 +53,71 @@
     justify-content: space-between;
     padding: 0px 32px;
     gap: 20px;
+}
+
+.actividad-de-comprensin .selector-de-actividades{
+    align-self: stretch;
+    min-height: 68px;
+    border-bottom: 1px solid #dddcd1;
+    box-sizing: border-box;
+    overflow-x: auto;
+    overflow-y: hidden;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 32px;
+    scrollbar-width: thin;
+    scrollbar-color: #9aafa0 transparent;
+}
+
+.actividad-de-comprensin .actividad-selector{
+    min-width: 220px;
+    max-width: 280px;
+    height: 46px;
+    border: 1px solid #dddcd1;
+    border-radius: 6px;
+    background: #fffefa;
+    color: #263d34;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 6px 10px;
+    cursor: pointer;
+    font-family: inherit;
+    text-align: left;
+}
+
+.actividad-de-comprensin .actividad-selector:hover,
+.actividad-de-comprensin .actividad-selector:focus-visible{
+    border-color: #9aafa0;
+}
+
+.actividad-de-comprensin .actividad-selector.is-selected{
+    border-color: #285344;
+    background: #e6ede3;
+}
+
+.actividad-de-comprensin .actividad-selector-numero{
+    width: 28px;
+    height: 28px;
+    border-radius: 5px;
+    background: #285344;
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    font-weight: 700;
+}
+
+.actividad-de-comprensin .actividad-selector-texto{
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-size: 15px;
+    font-weight: 600;
 }
 
 .actividad-de-comprensin .contexto-de-actividad{
@@ -107,6 +172,12 @@
     padding: 0px 18px;
     gap: 8px;
     cursor: pointer;
+    border: 0;
+    font-family: inherit;
+}
+
+.actividad-de-comprensin .botn:hover{
+    background-color: #edf1e9;
 }
 
 .actividad-de-comprensin .arrow-left-icon{
@@ -127,6 +198,20 @@
     box-sizing: border-box;
     gap: 8px;
     color: #fff;
+    border: 0;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.actividad-de-comprensin .botn2:hover,
+.actividad-de-comprensin .botn7:hover{
+    background-color: #1f4438;
+}
+
+.actividad-de-comprensin .botn2:focus-visible,
+.actividad-de-comprensin .botn7:focus-visible{
+    outline: 3px solid rgb(111 149 127 / 35%);
+    outline-offset: 2px;
 }
 
 .actividad-de-comprensin .actividad-y-gua-docente{
@@ -142,7 +227,12 @@
 
 .actividad-de-comprensin .preguntas-para-el-grupo{
     flex: 1;
-    overflow: hidden;
+    min-height: 0;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding-right: 6px;
+    scrollbar-width: thin;
+    scrollbar-color: #9aafa0 transparent;
     display: flex;
     flex-direction: column;
     align-items: flex-start;
@@ -274,7 +364,11 @@
 
 .actividad-de-comprensin .controles-del-maestro{
     width: 320px;
-    overflow: hidden;
+    min-height: 0;
+    overflow-y: auto;
+    overflow-x: hidden;
+    scrollbar-width: thin;
+    scrollbar-color: #9aafa0 transparent;
     flex-shrink: 0;
     display: flex;
     flex-direction: column;
@@ -447,6 +541,13 @@
     box-sizing: border-box;
     gap: 8px;
     color: #fff;
+    border: 0;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.actividad-de-comprensin .botn7:hover{
+    background-color: #1f4438;
 }
 
 .actividad-de-comprensin .informacin-de-sesin{
@@ -475,8 +576,40 @@
 
     /* The original fixes 1080px of height: fit the window instead */
     .actividad-de-comprensin{
-        height: 100vh;
+        height: calc(100vh - 74px);
         min-height: 0;
+        display: grid;
+        grid-template-rows: 58px minmax(0, 1fr) 38px;
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .actividad-de-comprensin:has(.selector-de-actividades){
+        grid-template-rows: 58px 68px minmax(0, 1fr) 38px;
+    }
+
+    .actividad-de-comprensin .barra-de-actividad{
+        grid-row: 1;
+    }
+
+    .actividad-de-comprensin .selector-de-actividades{
+        grid-row: 2;
+        height: 68px;
+    }
+
+    .actividad-de-comprensin:has(.selector-de-actividades) .actividad-y-gua-docente{
+        grid-row: 3;
+    }
+
+    .actividad-de-comprensin:has(.selector-de-actividades) .informacin-de-sesin{
+        grid-row: 4;
+    }
+
+    .actividad-de-comprensin:not(:has(.selector-de-actividades)) .actividad-y-gua-docente{
+        grid-row: 2;
+    }
+
+    .actividad-de-comprensin:not(:has(.selector-de-actividades)) .informacin-de-sesin{
+        grid-row: 3;
     }
 
     /* --- Top bar --- */
@@ -513,16 +646,33 @@
 
     /* --- Body: the bar and footer stay fixed, the content scrolls --- */
     .actividad-de-comprensin .actividad-y-gua-docente{
+        align-self: stretch;
         min-height: 0;
-        overflow-x: hidden;
+        height: auto;
+        max-height: none;
         overflow-y: auto;
+        overflow-x: hidden;
+        overscroll-behavior: contain;
+        scrollbar-gutter: stable;
         padding: 18px 28px 16px;
         gap: 18px;
+    }
+
+    .actividad-de-comprensin .actividad-y-gua-docente::-webkit-scrollbar{
+        width: 12px;
+    }
+
+    .actividad-de-comprensin .actividad-y-gua-docente::-webkit-scrollbar-thumb{
+        background: #9aafa0;
+        border: 3px solid #f6f4ed;
+        border-radius: 8px;
     }
 
     /* --- Questions column --- */
     .actividad-de-comprensin .preguntas-para-el-grupo{
         min-width: 0;
+        height: auto;
+        max-height: none;
         overflow: visible;
         gap: 14px;
     }
@@ -584,6 +734,8 @@
     /* --- Teacher controls: 320px → 280px --- */
     .actividad-de-comprensin .controles-del-maestro{
         width: 280px;
+        height: auto;
+        max-height: none;
         overflow: visible;
         gap: 14px;
         font-size: 14px;
@@ -646,6 +798,10 @@
 
 /* Short heights (768px with the browser bar): compact a little more */
 @media (max-height: 800px) and (min-width: 1025px){
+    .actividad-de-comprensin{
+        height: calc(100vh - 74px);
+    }
+
     .actividad-de-comprensin .barra-de-actividad{
         height: 52px;
     }

@@ -169,10 +169,18 @@
 
                 const actions = element('div', 'acciones-del-libro');
                 actions.classList.add('activity-row-actions');
+                if (book.id_actividad) {
+                    actions.append(createLink(
+                        'Nueva actividad',
+                        'plus',
+                        `#activity-form?bookId=${book.id_libro}&mode=activity&new=1`,
+                        'botn2'
+                    ));
+                }
                 actions.append(createLink(
                     book.id_actividad ? 'Editar actividad' : 'Agregar actividad',
                     book.id_actividad ? 'pencil' : 'plus',
-                    `#activity-form?bookId=${book.id_libro}&mode=activity`,
+                    `#activity-form?bookId=${book.id_libro}&mode=activity${book.id_actividad ? `&activityId=${book.id_actividad}` : ''}`,
                     'botn2'
                 ));
                 row.append(actions);

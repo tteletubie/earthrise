@@ -8,6 +8,51 @@
   "grade": "4°",
   "minutes": null,
   "cover": "cover.jpg",
+  "activities": [
+    {
+      "title": "Comprendemos el fantasma",
+      "instructions": "Conversen sobre las decisiones de la familia Otis y de Virginia. Expliquen sus respuestas con detalles del cuento.",
+      "minutes": 12,
+      "type": "conversacion",
+      "questions": [
+        { "prompt": "¿Por qué el señor Otis no temía a los rumores sobre el castillo embrujado?", "answer": "Porque era práctico y moderno, y no daba importancia a las leyendas.", "type": "comprender" },
+        { "prompt": "¿Cómo reaccionaron los gemelos ante las apariciones del fantasma?", "answer": "No se asustaron; le lanzaron almohadas, cerbatanas y agua.", "type": "recordar" },
+        { "prompt": "¿Qué información quería compartir Virginia con sus hermanos respecto al fantasma?", "answer": "Les pidió compasión y que no lo molestaran, pues estaba triste y cansado.", "type": "comprender" },
+        { "prompt": "¿Qué hubiera ocurrido si Virginia no hubiera ayudado al fantasma?", "answer": "Probablemente habría seguido atrapado sin poder encontrar descanso.", "type": "conectar" },
+        { "prompt": "¿Qué significado tiene que Virginia sea compasiva con Sir Simon?", "answer": "Su compasión permite el perdón y transforma el miedo en paz.", "type": "conectar" }
+      ]
+    },
+    {
+      "title": "Memorama de personajes y objetos",
+      "instructions": "Encuentren las parejas que relacionan a cada personaje con una acción u objeto importante del cuento.",
+      "minutes": 8,
+      "type": "memorama",
+      "content": [
+        { "frente": "Señor Otis", "reverso": "Aceite quitarrechinidos" },
+        { "frente": "Virginia", "reverso": "Compasión por Sir Simon" },
+        { "frente": "Los gemelos", "reverso": "Bromas y cerbatanas" },
+        { "frente": "Sir Simon", "reverso": "Cadenas y disfraz de vampiro" },
+        { "frente": "Duque de Chesire", "reverso": "Novio de Virginia" },
+        { "frente": "Mancha de sangre", "reverso": "Líquido quitamanchas" }
+      ]
+    },
+    {
+      "title": "Ordena la historia",
+      "instructions": "Seleccionen los momentos en el orden correcto, desde la llegada de la familia hasta el descanso del fantasma.",
+      "minutes": 10,
+      "type": "ordena-historia",
+      "content": [
+        "La familia Otis compra el castillo de Canterville.",
+        "Aparece la mancha roja junto a la chimenea.",
+        "Los gemelos derrotan los intentos de susto del fantasma.",
+        "El fantasma prepara un ataque como vampiro.",
+        "Virginia conversa con Sir Simon junto a la ventana.",
+        "Virginia acepta ayudarlo y encuentra el Jardín de la Muerte.",
+        "Virginia recibe un cofre de joyas como agradecimiento.",
+        "Virginia se casa con el duque de Chesire."
+      ]
+    }
+  ],
   "pages": [
     {
       "image": "page-01.jpg",

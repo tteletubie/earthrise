@@ -31,9 +31,9 @@ function registerCatalogController() {
     }
   });
 
-  ipcMain.handle('catalog:get', async (event, id) => {
+  ipcMain.handle('catalog:get', async (event, id, activityId) => {
     try {
-      return { success: true, data: CatalogModel.getBook(id) };
+      return { success: true, data: CatalogModel.getBook(id, activityId) };
     } catch (error) {
       return { success: false, error: error.message || 'No se pudo cargar el libro.' };
     }

@@ -13,13 +13,35 @@
             }
         });
 
+        const activityId = params.get('activityId') || app.querySelector('[data-select-activity][aria-pressed="true"]')?.dataset.selectActivity;
+        app.querySelectorAll('[data-select-activity]').forEach((button) => {
+            button.addEventListener('click', () => {
+                const selectedActivityId = button.dataset.selectActivity;
+                navigate(`${bookRoute('#reading-session')}&activityId=${encodeURIComponent(selectedActivityId)}`);
+            });
+        });
+
         const projectActivity = app.querySelector('#projectActivity');
-        const openStudentActivity = () => navigate(bookRoute('#activity-students'));
+        const openStudentActivity = () => navigate(`${bookRoute('#activity-students')}${activityId ? `&activityId=${encodeURIComponent(activityId)}` : ''}`);
         projectActivity?.addEventListener('click', openStudentActivity);
         projectActivity?.addEventListener('keydown', (event) => {
             if (event.key === 'Enter' || event.key === ' ') {
                 event.preventDefault();
                 openStudentActivity();
+            }
+        });
+
+        const activityBody = app.querySelector('.actividad-y-gua-docente');
+        const questionsColumn = app.querySelector('.preguntas-para-el-grupo');
+        questionsColumn?.addEventListener('keydown', (event) => {
+            if (!activityBody) return;
+            if (event.key === 'PageDown' || event.key === 'ArrowDown') {
+                event.preventDefault();
+                activityBody.scrollBy({ top: event.key === 'PageDown' ? 320 : 80, behavior: 'smooth' });
+            }
+            if (event.key === 'PageUp' || event.key === 'ArrowUp') {
+                event.preventDefault();
+                activityBody.scrollBy({ top: event.key === 'PageUp' ? -320 : -80, behavior: 'smooth' });
             }
         });
 

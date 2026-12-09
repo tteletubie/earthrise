@@ -24,6 +24,59 @@ function getOwnerId(db, gradeId) {
   return Number(result.lastInsertRowid);
 }
 
+function seedActivities(db, bookId, story) {
+  if (!Array.isArray(story.activities) || !story.activities.length) return;
+
+  const ownerId = db.prepare(`SELECT id_usuario FROM usuario WHERE es_sistema = 1 ORDER BY id_usuario LIMIT 1`).get()
+    || db.prepare(`SELECT id_usuario FROM usuario WHERE es_sistema = 0 ORDER BY id_usuario DESC LIMIT 1`).get();
+  if (!ownerId) return;
+
+  const titles = story.activities.map((activity) => activity.title);
+  if (!titles.length) return;
+
+  const placeholders = titles.map(() => '?').join(', ');
+  db.prepare(`DELETE FROM actividad WHERE id_libro = ? AND titulo IN (${placeholders})`).run(bookId, ...titles);
+
+  const insertActivity = db.prepare(`
+    INSERT INTO actividad (id_libro, titulo, instrucciones, minutos, tipo, contenido, id_usuario_creador)
+    VALUES (?, ?, ?, ?, ?, ?, ?)
+  `);
+  const insertQuestion = db.prepare(`
+    INSERT INTO pregunta (id_actividad, enunciado, tipo, orden)
+    VALUES (?, ?, ?, ?)
+  `);
+  const insertAnswer = db.prepare(`
+    INSERT INTO opcion (id_pregunta, texto, es_correcta, orden)
+    VALUES (?, ?, 0, 1)
+  `);
+
+  story.activities.forEach((activity) => {
+    const type = activity.type;
+    const content = ['memorama', 'vocabulario', 'ordena-historia'].includes(type)
+      ? activity.content
+      : [];
+    const result = insertActivity.run(
+      bookId,
+      activity.title,
+      activity.instructions,
+      activity.minutes || 8,
+      type,
+      JSON.stringify(content),
+      ownerId.id_usuario
+    );
+    const activityId = Number(result.lastInsertRowid);
+
+    if (Array.isArray(activity.questions)) {
+      activity.questions.forEach((question, index) => {
+        const questionResult = insertQuestion.run(activityId, question.prompt, question.type || 'recordar', index + 1);
+        if (question.answer) {
+          insertAnswer.run(Number(questionResult.lastInsertRowid), question.answer);
+        }
+      });
+    }
+  });
+}
+
 function seedStory(db, story) {
   if (!story.key || !story.title || !story.author || !Array.isArray(story.pages) || !story.pages.length) {
     throw new Error(`[Database] Invalid story seed: ${story.title || 'unknown story'}`);
@@ -68,14 +121,24 @@ function seedStory(db, story) {
 
   db.prepare('DELETE FROM libro_grado WHERE id_libro = ?').run(bookId);
   db.prepare('INSERT INTO libro_grado (id_libro, id_grado) VALUES (?, ?)').run(bookId, grade.id_grado);
-  db.prepare('INSERT INTO libro_seed (seed_key, id_libro) VALUES (?, ?)').run(story.key, bookId);
+  db.prepare('INSERT OR IGNORE INTO libro_seed (seed_key, id_libro) VALUES (?, ?)').run(story.key, bookId);
+  seedActivities(db, bookId, story);
 }
 
 function seedBooks(db) {
   const seed = db.transaction(() => {
     for (const story of stories) {
-      const alreadySeeded = db.prepare('SELECT 1 FROM libro_seed WHERE seed_key = ?').get(story.key);
-      if (!alreadySeeded) seedStory(db, story);
+      const alreadySeeded = db.prepare(`
+        SELECT l.id_libro
+        FROM libro_seed ls
+        JOIN libro l ON l.id_libro = ls.id_libro
+        WHERE ls.seed_key = ? AND l.fecha_eliminacion IS NULL
+      `).get(story.key);
+      if (!alreadySeeded) {
+        seedStory(db, story);
+      } else {
+        seedActivities(db, alreadySeeded.id_libro, story);
+      }
     }
   });
 

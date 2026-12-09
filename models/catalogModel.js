@@ -176,23 +176,23 @@ function getBooks() {
       c.nombre AS categoria,
       g.nombre AS grado,
       lg.id_grado,
-      a.id_actividad,
-      a.tipo AS actividad_tipo,
-      a.contenido AS actividad_contenido,
-      a.titulo AS actividad_titulo,
-      a.minutos AS actividad_minutos,
-      (SELECT COUNT(*) FROM pregunta p WHERE p.id_actividad = a.id_actividad) AS cantidad_preguntas
+      (SELECT a.id_actividad FROM actividad a WHERE a.id_libro = l.id_libro AND a.fecha_eliminacion IS NULL ORDER BY a.id_actividad DESC LIMIT 1) AS id_actividad,
+      (SELECT a.tipo FROM actividad a WHERE a.id_libro = l.id_libro AND a.fecha_eliminacion IS NULL ORDER BY a.id_actividad DESC LIMIT 1) AS actividad_tipo,
+      (SELECT a.contenido FROM actividad a WHERE a.id_libro = l.id_libro AND a.fecha_eliminacion IS NULL ORDER BY a.id_actividad DESC LIMIT 1) AS actividad_contenido,
+      (SELECT a.titulo FROM actividad a WHERE a.id_libro = l.id_libro AND a.fecha_eliminacion IS NULL ORDER BY a.id_actividad DESC LIMIT 1) AS actividad_titulo,
+      (SELECT a.minutos FROM actividad a WHERE a.id_libro = l.id_libro AND a.fecha_eliminacion IS NULL ORDER BY a.id_actividad DESC LIMIT 1) AS actividad_minutos,
+      (SELECT COUNT(*) FROM actividad a WHERE a.id_libro = l.id_libro AND a.fecha_eliminacion IS NULL) AS cantidad_actividades,
+      (SELECT COUNT(*) FROM pregunta p JOIN actividad a ON a.id_actividad = p.id_actividad WHERE a.id_libro = l.id_libro AND a.fecha_eliminacion IS NULL) AS cantidad_preguntas
     FROM libro l
     LEFT JOIN categoria c ON c.id_categoria = l.id_categoria
     LEFT JOIN libro_grado lg ON lg.id_libro = l.id_libro
     LEFT JOIN grado g ON g.id_grado = lg.id_grado
-    LEFT JOIN actividad a ON a.id_libro = l.id_libro AND a.fecha_eliminacion IS NULL
     WHERE l.fecha_eliminacion IS NULL
     ORDER BY l.id_libro DESC
   `).all();
 }
 
-function getBook(id) {
+function getBook(id, activityId) {
   const bookId = requiredId(id, 'El libro');
   const book = db.prepare(`
     SELECT
@@ -229,17 +229,19 @@ function getBook(id) {
     ORDER BY orden
   `).all(bookId);
 
-  const activity = db.prepare(`
+  const activityRows = db.prepare(`
     SELECT id_actividad, titulo, instrucciones, minutos, tipo, contenido
     FROM actividad
     WHERE id_libro = ? AND fecha_eliminacion IS NULL
-    ORDER BY id_actividad DESC
-    LIMIT 1
-  `).get(bookId);
+    ORDER BY id_actividad ASC
+  `).all(bookId);
 
-  if (!activity) return { ...book, paginas_contenido: pages, activity: null };
+  if (!activityRows.length) {
+    return { ...book, paginas_contenido: pages, activity: null, activities: [] };
+  }
 
-  const questions = db.prepare(`
+  const loadActivity = (activity) => {
+    const questions = db.prepare(`
     SELECT
       p.id_pregunta,
       p.enunciado,
@@ -253,16 +255,25 @@ function getBook(id) {
     FROM pregunta p
     WHERE p.id_actividad = ?
     ORDER BY p.orden
-  `).all(activity.id_actividad);
+    `).all(activity.id_actividad);
+    return {
+      ...activity,
+      contenido: JSON.parse(activity.contenido || '[]'),
+      preguntas: questions
+    };
+  };
+
+  const activities = activityRows.map(loadActivity);
+  const requestedActivityId = activityId ? Number(activityId) : null;
+  const activity = requestedActivityId
+    ? activities.find((item) => item.id_actividad === requestedActivityId) || activities[0]
+    : activities[0];
 
   return {
     ...book,
     paginas_contenido: pages,
-    activity: {
-      ...activity,
-      contenido: JSON.parse(activity.contenido || '[]'),
-      preguntas: questions
-    }
+    activity,
+    activities
   };
 }
 
@@ -406,13 +417,18 @@ function saveActivity(bookId, payload, activeUser) {
     || db.prepare('SELECT id_usuario FROM usuario WHERE es_sistema = 1 ORDER BY id_usuario LIMIT 1').get()?.id_usuario;
   if (!ownerId) throw new Error('Primero debes registrar un perfil de maestro.');
 
-  const currentActivity = db.prepare(`
-    SELECT id_actividad FROM actividad
-    WHERE id_libro = ? AND fecha_eliminacion IS NULL
-    ORDER BY id_actividad DESC LIMIT 1
-  `).get(id);
+  const requestedActivityId = payload?.id_actividad
+    ? Number(payload.id_actividad)
+    : null;
+  const currentActivity = requestedActivityId
+    ? db.prepare(`
+        SELECT id_actividad FROM actividad
+        WHERE id_actividad = ? AND id_libro = ? AND fecha_eliminacion IS NULL
+      `).get(requestedActivityId, id)
+    : null;
 
   if (payload == null) {
+    if (!requestedActivityId) return getBook(id);
     if (!currentActivity) return getBook(id);
     db.prepare('UPDATE actividad SET fecha_eliminacion = CURRENT_TIMESTAMP WHERE id_actividad = ?')
       .run(currentActivity.id_actividad);

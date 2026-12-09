@@ -62,7 +62,10 @@
         });
 
         const readingSession = app.querySelector('#readingSession');
-        const openActivity = () => navigate(bookRoute('#reading-session'));
+        const openActivity = () => {
+            const activityId = params.get('activityId');
+            navigate(`${bookRoute('#reading-session')}${activityId ? `&activityId=${encodeURIComponent(activityId)}` : ''}`);
+        };
         readingSession?.addEventListener('click', openActivity);
 
         const manualPages = [...app.querySelectorAll('[data-manual-page]')];

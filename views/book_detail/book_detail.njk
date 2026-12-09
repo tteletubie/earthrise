@@ -80,6 +80,23 @@
                                 <div class="etiqueta5" id="proyectarGrupo">Proyectar al grupo</div>
                             </div>
                         </div>
+                        {% if libro.activities | length %}
+                        <div class="lista-de-actividades">
+                            {% for actividad in libro.activities %}
+                            <a class="botn2 actividad-selector" href="#reading-session?bookId={{ libro.id_libro }}&amp;activityId={{ actividad.id_actividad }}">
+                                <i class="messages-square-icon" data-lucide="list-checks" aria-hidden="true"></i>
+                                <div>
+                                    <div class="etiqueta5">{{ actividad.titulo }}</div>
+                                    <div class="descripcin10">
+                                        {% if actividad.tipo == 'memorama' or actividad.tipo == 'vocabulario' %}{{ actividad.contenido | length }} parejas
+                                        {% elif actividad.tipo == 'ordena-historia' %}{{ actividad.contenido | length }} escenas
+                                        {% else %}{{ actividad.preguntas | length }} preguntas{% endif %} · {{ actividad.minutos }} min
+                                    </div>
+                                </div>
+                            </a>
+                            {% endfor %}
+                        </div>
+                        {% endif %}
                         <div class="informacin-de-proyeccin">
                             <i class="monitor-icon" data-lucide="monitor" aria-hidden="true"></i>
 

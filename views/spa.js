@@ -243,7 +243,8 @@
 
       const bookId = new URLSearchParams(query).get('bookId');
       const mode = new URLSearchParams(query).get('mode');
-      const result = await window.api.templates.render(route.template, bookId, mode);
+      const activityId = new URLSearchParams(query).get('activityId');
+      const result = await window.api.templates.render(route.template, bookId, mode, activityId);
       if (renderId !== latestRender) return;
       if (!result || result.success !== true) {
         discardViewStylesheet(stylesheetRequest);

@@ -5,6 +5,23 @@ body {
     margin: 0;
 }
 
+[role="link"],
+[role="button"],
+[class*="botn"] {
+    cursor: pointer;
+}
+
+button[class*="botn"] {
+    font-family: inherit;
+}
+
+button[class*="botn"]:focus-visible,
+[role="button"]:focus-visible,
+[role="link"]:focus-visible {
+    outline: 3px solid rgb(111 149 127 / 35%);
+    outline-offset: 2px;
+}
+
 #app {
     width: 100%;
     height: 100vh;
@@ -627,7 +644,7 @@ body {
     min-width: 0;
     height: 100%;
     min-height: 0;
-    overflow: auto;
+    overflow: hidden;
     display: flex;
     flex-direction: column;
     align-items: stretch;

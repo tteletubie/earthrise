@@ -325,7 +325,7 @@ function verifyTemplates() {
   }
 }
 
-ipcMain.handle('templates:render', async (event, templateName, bookId, mode) => {
+ipcMain.handle('templates:render', async (event, templateName, bookId, mode, activityId) => {
   try {
     if (typeof templateName !== 'string') {
       throw new Error('The template name must be a string.');
@@ -355,7 +355,7 @@ ipcMain.handle('templates:render', async (event, templateName, bookId, mode) => 
       'reading_session/reading_session.html',
       'activity_students/activity_students.html'
     ].includes(templateName)) {
-      context.libro = CatalogModel.getBook(bookId);
+      context.libro = CatalogModel.getBook(bookId, activityId);
     }
     const html = nunjucks.render(templateName, {
       ...context

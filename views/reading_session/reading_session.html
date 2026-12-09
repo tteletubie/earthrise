@@ -13,24 +13,36 @@
                 </div>
             </div>
             <div class="acciones-de-actividad">
-                <div class="botn" id="backToBook">
+                <button class="botn" id="backToBook" type="button">
                     <i class="arrow-left-icon" data-lucide="arrow-left" aria-hidden="true"></i>
 
                     <div class="subttulo">Volver al libro</div>
-                </div>
+                </button>
                 {% if libro.activity %}
-                <div class="botn2" id="projectActivity" role="link" tabindex="0"
+                <button class="botn2" id="projectActivity" type="button"
                     aria-label="Proyectar actividad">
                     <i class="arrow-left-icon" data-lucide="projector" aria-hidden="true"></i>
 
                     <div class="subttulo">Proyectar actividad</div>
-                </div>
+                </button>
                 {% endif %}
             </div>
         </div>
+        {% if libro.activities | length > 1 %}
+        <nav class="selector-de-actividades" aria-label="Seleccionar actividad del libro">
+            {% for actividad in libro.activities %}
+            <button class="actividad-selector {{ 'is-selected' if actividad.id_actividad == libro.activity.id_actividad else '' }}"
+                type="button" data-select-activity="{{ actividad.id_actividad }}"
+                aria-pressed="{{ 'true' if actividad.id_actividad == libro.activity.id_actividad else 'false' }}">
+                <span class="actividad-selector-numero">{{ loop.index }}</span>
+                <span class="actividad-selector-texto">{{ actividad.titulo }}</span>
+            </button>
+            {% endfor %}
+        </nav>
+        {% endif %}
         {% if libro.activity %}
         <div class="actividad-y-gua-docente">
-            <div class="preguntas-para-el-grupo">
+            <div class="preguntas-para-el-grupo" tabindex="0" aria-label="Preguntas de la actividad">
                 <div class="introduccin-a-la-actividad">
                     <div class="etiqueta5">{{ libro.titulo }} ·
                         {% if libro.activity.tipo == 'memorama' %}MEMORAMA
@@ -145,12 +157,12 @@
                     <p>Este libro no tiene una actividad asociada.</p>
                 </div>
                 {% endif %}
-                <div class="botn7" id="finishActivity" role="link" tabindex="0"
+                <button class="botn7" id="finishActivity" type="button"
                     aria-label="Finalizar actividad y volver al libro">
                     <i class="arrow-left-icon" data-lucide="arrow-left" aria-hidden="true"></i>
 
                     <div class="subttulo">Finalizar actividad</div>
-                </div>
+                </button>
             </div>
         </div>
         <div class="informacin-de-sesin">

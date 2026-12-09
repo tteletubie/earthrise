@@ -18,14 +18,14 @@ contextBridge.exposeInMainWorld('api', {
   catalog: {
     getOptions: () => ipcRenderer.invoke('catalog:options'),
     list: () => ipcRenderer.invoke('catalog:list'),
-    get: (id) => ipcRenderer.invoke('catalog:get', id),
+    get: (id, activityId) => ipcRenderer.invoke('catalog:get', id, activityId),
     save: (data) => ipcRenderer.invoke('catalog:save', data),
     saveActivity: (bookId, data) => ipcRenderer.invoke('catalog:activity-save', bookId, data),
     delete: (id) => ipcRenderer.invoke('catalog:delete', id),
     selectAsset: (type) => ipcRenderer.invoke('catalog:select-asset', type)
   },
   templates: {
-    render: (templateName, bookId, mode) => ipcRenderer.invoke('templates:render', templateName, bookId, mode)
+    render: (templateName, bookId, mode, activityId) => ipcRenderer.invoke('templates:render', templateName, bookId, mode, activityId)
   },
   speech: {
     synthesize: (data) => ipcRenderer.invoke('speech:synthesize', data),

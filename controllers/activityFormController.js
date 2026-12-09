@@ -431,6 +431,8 @@
         const manualModeRadios = [...app.querySelectorAll('[name="book-source-mode"]')];
         const bookId = params.get('bookId');
         const activityMode = params.get('mode') === 'activity';
+        const activityId = params.get('activityId');
+        const newActivity = params.get('new') === '1';
         let activityEnabled = true;
         let manualPages = [];
         app.classList.toggle('activity-only-editor', activityMode);
@@ -483,7 +485,7 @@
         const load = async () => {
             let book = null;
             if (bookId) {
-                const bookResult = await window.api.catalog.get(bookId);
+                const bookResult = await window.api.catalog.get(bookId, activityId);
                 if (!bookResult.success) throw new Error(bookResult.error);
                 book = bookResult.data;
             }
@@ -539,7 +541,9 @@
             }
 
             if (activityMode) {
-                if (book.activity) {
+                if (newActivity) {
+                    addQuestion(app);
+                } else if (book.activity) {
                     setField(form, 'activity-title', book.activity.titulo);
                     setField(form, 'activity-minutes', book.activity.minutos);
                     setField(form, 'activity-instructions', book.activity.instrucciones);
@@ -646,6 +650,7 @@
                     titulo: fields.get('activity-title'),
                     instrucciones: fields.get('activity-instructions'),
                     minutos: fields.get('activity-minutes'),
+                    id_actividad: activityId ? Number(activityId) : undefined,
                     tipo: type,
                     contenido: content,
                     preguntas: questions

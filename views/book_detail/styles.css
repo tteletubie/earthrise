@@ -557,6 +557,29 @@
     color: #fff;
 }
 
+.ficha-de-lectura .lista-de-actividades{
+    align-self: stretch;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+}
+
+.ficha-de-lectura .actividad-selector{
+    height: auto;
+    min-height: 58px;
+    justify-content: flex-start;
+    text-decoration: none;
+}
+
+.ficha-de-lectura .actividad-selector > div{
+    min-width: 0;
+}
+
+.ficha-de-lectura .actividad-selector .etiqueta5,
+.ficha-de-lectura .actividad-selector .descripcin10{
+    overflow-wrap: anywhere;
+}
+
 .ficha-de-lectura .informacin-de-proyeccin{
     align-self: stretch;
     overflow: hidden;
@@ -828,6 +851,10 @@
 
     .ficha-de-lectura .acciones-de-lectura{
         gap: 10px;
+    }
+
+    .ficha-de-lectura .lista-de-actividades{
+        grid-template-columns: 1fr;
     }
 
     .ficha-de-lectura .botn,
