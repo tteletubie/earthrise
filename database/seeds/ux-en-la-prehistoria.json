@@ -1,0 +1,76 @@
+{
+  "key": "ux-en-la-prehistoria",
+  "title": "Ux en la prehistoria",
+  "author": "Mayán Cervantes",
+  "illustrator": "Iker Larrauri",
+  "description": "Ux, un pequeño integrante de los Hombres Tigre, es capturado por una banda rival durante la búsqueda de alimentos. Mientras su familia intenta rescatarlo, un acontecimiento inesperado demuestra a ambos grupos que trabajar juntos es la mejor manera de sobrevivir en el difícil mundo de la prehistoria.",
+  "category": "Ciencia",
+  "grade": "3°",
+  "minutes": 7,
+  "cover": "cover.jpeg",
+  "pages": [
+    {
+      "image": "page-01.jpeg",
+      "text": "Cuando Ux, el pequeño Hombre Tigre, despertó, se dio cuenta de que aún estaba en la cueva de los Hombres Caballo.\n\nObservó las escenas de caza pintadas en las paredes. Todo lo que lo rodeaba le parecía extraño y hostil.\n\nSentía hambre, extrañaba a su familia y comenzó a recordar cómo había llegado hasta aquel lugar."
+    },
+    {
+      "image": "page-02.jpeg",
+      "text": "Los Hombres Tigre eran un pequeño grupo de familias que sobrevivían cazando, pescando y recolectando alimentos.\n\nComo las montañas estaban cubiertas de nieve, viajaban constantemente en busca de tierras más cálidas.\n\nUx ayudaba a recolectar semillas y frutos, aunque su mayor sueño era participar algún día en la caza de un enorme mamut."
+    },
+    {
+      "image": "page-03.jpeg",
+      "text": "Después de caminar durante muchos días, los Hombres Tigre encontraron un hermoso valle con una gran cueva.\n\nDentro descubrieron una familia de osos dormidos. Los cazadores consiguieron ahuyentarlos y convirtieron la cueva en su nuevo hogar.\n\nContentos por su descubrimiento, se reunieron para planear la búsqueda de alimentos del día siguiente."
+    },
+    {
+      "image": "page-04.jpeg",
+      "text": "A la mañana siguiente, Ux salió a recolectar frutos. Encontró unas deliciosas bayas rojas y comenzó a recogerlas.\n\nDe repente, dos desconocidos lo atraparon y lo llevaron hasta una cueva donde descansaban varios ancianos.\n\nUno de ellos se acercó y le dijo:\n\n—Desde este momento trabajarás para nosotros, los Hombres Caballo."
+    },
+    {
+      "image": "page-05.jpeg",
+      "text": "Preocupados por su desaparición, los Hombres Tigre buscaron a Ux hasta encontrar la cueva de los Hombres Caballo.\n\nSu abuelo pidió que liberaran al muchacho y propuso que ambos grupos trabajaran juntos para sobrevivir.\n\nSin embargo, los Hombres Caballo rechazaron la propuesta y amenazaron con expulsarlos del valle.\n\nAmbos grupos se prepararon para luchar."
+    },
+    {
+      "image": "page-06.jpeg",
+      "text": "Al amanecer, los Hombres Tigre llegaron a la orilla de una laguna, donde los esperaban sus rivales.\n\nUx observaba preocupado mientras comenzaba el enfrentamiento.\n\nDe repente, varias mujeres gritaron:\n\n—¡Mamut! ¡Mamut!\n\nUn enorme mamut había quedado atrapado en el fango. Los guerreros olvidaron sus diferencias y corrieron hacia el animal."
+    },
+    {
+      "image": "page-07.jpeg",
+      "text": "Gracias al esfuerzo de ambos grupos, los cazadores consiguieron capturar al mamut.\n\nAunque al principio discutieron sobre quién debía quedarse con él, finalmente comprendieron que lo más justo era compartir su alimento.\n\nUx aprovechó aquel momento de tranquilidad para regresar con su familia. Esta vez, nadie intentó impedírselo."
+    },
+    {
+      "image": "page-08.jpeg",
+      "text": "Aquella tarde, todos comieron juntos alrededor del fuego. Al caer la noche, el abuelo de Ux volvió a proponer una alianza.\n\nLos Hombres Caballo comprendieron que unidos podrían conseguir más alimentos y enfrentar mejor los peligros de la naturaleza.\n\nDesde aquel día formaron un nuevo grupo: los Hombres Tigre Caballo.\n\n¡Habían descubierto la importancia de trabajar juntos!"
+    }
+  ],
+  "activities": [
+    {
+      "title": "Un futuro diferente para Ux",
+      "instructions": "Invite a los alumnos a imaginar diferentes desenlaces para la historia de Ux. Pídales explicar qué acontecimientos cambiarían y cómo sus decisiones afectarían a los Hombres Tigre y a los Hombres Caballo. Escuche las propuestas y fomente la creatividad, el diálogo y la cooperación.",
+      "minutes": 8,
+      "type": "final-alternativo",
+      "content": [],
+      "questions": [
+        {
+          "prompt": "¿Cómo terminaría la historia si el mamut nunca hubiera aparecido?",
+          "answer": "Los ancianos de ambos grupos podrían dialogar, llegar a un acuerdo y permitir que Ux regresara con su familia.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Por qué comenzaron a enfrentarse los Hombres Tigre y los Hombres Caballo?",
+          "answer": "Porque los Hombres Caballo habían capturado a Ux y existía una disputa por el territorio.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Qué acontecimiento hizo que ambos grupos dejaran de luchar?",
+          "answer": "La aparición de un mamut atrapado en el fango, que los llevó a trabajar juntos.",
+          "type": "comprender"
+        },
+        {
+          "prompt": "¿Cómo terminarías el cuento si el mamut nunca hubiera aparecido?",
+          "answer": "Los grupos podrían llegar a un acuerdo pacífico, liberar a Ux y compartir el territorio. Se aceptan otros finales coherentes.",
+          "type": "conectar"
+        }
+      ]
+    }
+  ]
+}

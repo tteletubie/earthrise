@@ -1,0 +1,61 @@
+{
+  "key": "el-misterio-de-la-familia-pelobates",
+  "title": "El misterio de la familia Pelobates",
+  "author": "Ángeles Bustillo",
+  "illustrator": "Alfonso Nombela",
+  "description": "Angelina McBustillo, una detective especializada en resolver misterios, recibe la visita de un sapo preocupado por el descubrimiento de un antiguo fósil. Entre rocas, pistas y descubrimientos científicos, Angelina deberá averiguar qué le ocurrió a un renacuajo que vivió hace millones de años.",
+  "category": "Ciencia",
+  "grade": "3°",
+  "minutes": 7,
+  "cover": "cover.jpeg",
+  "pages": [
+    {
+      "image": "page-01.jpeg",
+      "text": "Una lluviosa tarde de otoño, la detective Angelina McBustillo revisaba sus investigaciones en un oscuro despacho cuando alguien llamó a la puerta.\n\nEra un sapo de grandes ojos saltones que sostenía nerviosamente su sombrero empapado.\n\n—¡Necesito su ayuda! —exclamó el visitante.\n\nAngelina lo invitó a pasar y escuchó atentamente su historia."
+    },
+    {
+      "image": "page-02.jpeg",
+      "text": "El sapo, llamado Ceferino Pelobates, explicó que habían encontrado un fósil de renacuajo en la Sierra de la Almenara, donde sus antepasados habían vivido durante millones de años.\n\nSospechaba que pertenecía a algún familiar y deseaba descubrir qué le había ocurrido.\n\n—¡Vayamos a examinar las pruebas! —respondió Angelina."
+    },
+    {
+      "image": "page-03.jpeg",
+      "text": "Ambos llegaron al Museo Nacional de Ciencias Naturales. Allí, Angelina examinó el fósil con un microscopio y comparó sus características con las fotografías de la familia Pelobates.\n\nLa cola, los ojos y la boca eran muy parecidos.\n\n—¡Tenía usted razón! Parece que hemos encontrado a uno de sus antiguos familiares."
+    },
+    {
+      "image": "page-04.jpeg",
+      "text": "En el laboratorio, Angelina descubrió unas algas antiguas que indicaban que el renacuajo había vivido en una pequeña laguna.\n\nDespués de varios días de investigación, encontró una pista sorprendente: ¡una muela de roedor!\n\nCon ayuda de los científicos del Museo, descubrió que pertenecía a un animal que había vivido hacía cinco o seis millones de años."
+    },
+    {
+      "image": "page-05.jpeg",
+      "text": "Al conocer la noticia, Ceferino consultó sus archivos familiares. Según las memorias de su tía Rosalía, una rata llamada Paca había perdido una muela en aquella época.\n\n—¡Entonces debe ser mi primo Marcelino Pelobates! —exclamó emocionado.\n\nSin embargo, todavía quedaba un misterio por resolver: ¿cómo había terminado convertido en fósil?"
+    },
+    {
+      "image": "page-06.jpeg",
+      "text": "Angelina volvió a examinar el fósil. Descubrió que Marcelino había comido abundantes algas y no encontró señales claras de enfermedad.\n\nTambién observó que su cuerpo había quedado en el fondo de la laguna, lejos de la orilla donde vivían los renacuajos.\n\nPero lo más extraño era una misteriosa herida de forma triangular."
+    },
+    {
+      "image": "page-07.jpeg",
+      "text": "Sin encontrar respuestas, Angelina decidió dar un paseo por el bosque. Al llegar a una laguna, observó unas aves que introducían sus picos en el agua para buscar alimento.\n\nDe repente, tuvo una brillante idea.\n\n—¿Y si un ave atrapó a Marcelino?\n\nEntusiasmada, regresó rápidamente al Museo para comprobar su teoría."
+    },
+    {
+      "image": "page-08.jpeg",
+      "text": "Tras comparar la herida con los picos de distintas aves, Angelina encontró una coincidencia: ¡una garceta común!\n\nProbablemente, el ave había atrapado a Marcelino y lo había dejado caer mientras volaba sobre la laguna.\n\nAllí permaneció durante millones de años, hasta que la ingeniosa detective consiguió resolver el misterio.\n\n¡Otro caso resuelto para Angelina McBustillo!"
+    }
+  ],
+  "activities": [
+    {
+      "title": "Detectives del pasado",
+      "instructions": "Invite a los alumnos a convertirse en detectives científicos. Proyecte nuevamente las escenas del museo y del laboratorio para identificar las pistas que ayudaron a Angelina a resolver el misterio.",
+      "minutes": 10,
+      "type": "busca-pista",
+      "content": [],
+      "questions": [
+        {
+          "prompt": "¿Qué descubrieron gracias a la muela del roedor?",
+          "answer": "La antigüedad aproximada del fósil, de entre cinco y seis millones de años.",
+          "type": "recordar"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "key": "el-jaguar-castigado",
+  "title": "El jaguar castigado",
+  "author": "Arturo Ortega Cuenca",
+  "illustrator": "Gerardo Suzán",
+  "description": "Hace mucho tiempo, el jaguar poseía un hermoso pelaje amarillo del que se sentía muy orgulloso. Sin embargo, una tarde pierde el control de su enojo y lastima a uno de sus compañeros. Al enterarse de lo sucedido, el Señor del Monte decide castigarlo, cambiando para siempre su apariencia.",
+  "category": "Convivencia",
+  "grade": "3°",
+  "minutes": 5,
+  "cover": "cover.jpeg",
+  "pages": [
+    {
+      "image": "page-01.jpeg",
+      "text": "Hace mucho tiempo, todos los animales de la selva vivían en armonía y se alimentaban de plantas y frutos.\n\nEntre ellos destacaba el jaguar, cuyo pelaje era completamente amarillo y brillante como el oro. Se sentía tan orgulloso de su belleza que pasaba gran parte del día arreglándose."
+    },
+    {
+      "image": "page-02.jpeg",
+      "text": "Una tarde, mientras el jaguar jugaba con unos monos, uno de ellos le arrojó un mamey maduro que manchó su hermoso pelaje.\n\nEl jaguar se enfureció tanto que atacó al pequeño mono y terminó devorándolo. Sus compañeros, asustados por lo sucedido, huyeron en busca de ayuda."
+    },
+    {
+      "image": "page-03.jpeg",
+      "text": "Los monos acudieron al Señor del Monte, protector de los animales de la selva, y le contaron lo sucedido.\n\nAl escuchar aquella historia, decidió que el jaguar debía recibir un castigo por su comportamiento.\n\nPara ello, pidió la colaboración de los monos y los jabalíes."
+    },
+    {
+      "image": "page-04.jpeg",
+      "text": "Los monos treparon a unos árboles cargados de ahuacatillos, mientras los jabalíes hicieron salir al jaguar de su refugio.\n\nCuando pasó bajo las ramas, comenzaron a caer numerosas frutas sobre su cuerpo.\n\n¡Su hermoso pelaje amarillo quedó cubierto de manchas!"
+    },
+    {
+      "image": "page-05.jpeg",
+      "text": "El jaguar intentó limpiarse desesperadamente, pero ninguna de las manchas desapareció.\n\nDesde aquel día, según cuenta la leyenda, su piel quedó marcada para siempre. El orgulloso animal nunca olvidó lo sucedido y comenzó a perseguir a los monos y los jabalíes."
+    },
+    {
+      "image": "page-06.jpeg",
+      "text": "Para protegerlos, el Señor del Monte concedió largas colas a los monos, permitiéndoles escapar entre los árboles. A los jabalíes les dio una piel resistente y les aconsejó permanecer unidos.\n\nAsí explica esta antigua leyenda el origen de las manchas del jaguar."
+    }
+  ],
+  "activities": [
+    {
+      "title": "Recuerda al jaguar castigado",
+      "instructions": "Invite al grupo a leer las tarjetas y encontrar las parejas correctas según el cuento. Explique que cada pareja une un personaje, acción o elemento importante con su descripción o consecuencia dentro de la historia. Al terminar, converse con los alumnos sobre la enseñanza del cuento y sobre cómo las malas acciones pueden traer consecuencias.",
+      "minutes": 8,
+      "type": "memorama",
+      "content": [
+        {
+          "frente": "El jaguar",
+          "reverso": "Es el personaje principal del cuento."
+        },
+        {
+          "frente": "Orgullo y abuso",
+          "reverso": "Fueron la causa del castigo del jaguar."
+        },
+        {
+          "frente": "Los otros animales",
+          "reverso": "Sufrían o se daban cuenta del comportamiento del jaguar."
+        },
+        {
+          "frente": "El castigo",
+          "reverso": "Fue la consecuencia de actuar mal."
+        },
+        {
+          "frente": "La lección del cuento",
+          "reverso": "Debemos tratar bien a los demás y no abusar de nuestra fuerza."
+        },
+        {
+          "frente": "Cambio en el jaguar",
+          "reverso": "Cambio en el jaguar"
+        }
+      ],
+      "questions": []
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "key": "la-noche-que-brillaron-los-corales",
+  "title": "La noche que brillaron los corales",
+  "author": "Eugenia Pallares",
+  "illustrator": "Víctor Solís",
+  "description": "Don Pulpo invita a la doctora Oliva a presenciar un extraordinario espectáculo submarino: la reproducción de los corales. Durante su viaje descubren las maravillas de los arrecifes y las sorprendentes criaturas que los habitan.",
+  "category": "Naturaleza",
+  "grade": "4°",
+  "minutes": 6,
+  "cover": "cover.jpeg",
+  "pages": [
+    {
+      "image": "page-01.jpeg",
+      "text": "—¿Por qué tienen todos esas caritas tan tristes? —preguntó don Pulpo, conocido como el artista.\n\nLa señorita Aplycia y las gemelas Almejas le aseguraron que algo terrible estaba sucediendo.\n\nPara distraer a la doctora Oliva, don Pulpo la invitó a presenciar un espectáculo que solamente ocurría una vez al año.\n\nLe habló de aguas cálidas y transparentes, llenas de colores y maravillosas criaturas marinas. Finalmente, Oliva aceptó acompañarlo."
+    },
+    {
+      "image": "page-02.jpeg",
+      "text": "Durante el viaje, la doctora Oliva descubrió grandes cantidades de basura acumulada en el fondo del mar.\n\n—¿Qué es todo esto? ¡El olor es insoportable! —exclamó preocupada.\n\nDon Pulpo le explicó que cada año encontraba más objetos extraños en los caminos marinos.\n\nOliva recordó que el océano produce oxígeno, proporciona alimento y da hogar a miles de criaturas. Aquella contaminación resultaba verdaderamente alarmante."
+    },
+    {
+      "image": "page-03.jpeg",
+      "text": "Finalmente, llegaron al arrecife. Oliva quedó maravillada por la cantidad de colores, formas y organismos diferentes.\n\nAl acercarse a lo que parecía una roca, don Pulpo le presentó al pólipo y a la zooxantela.\n\nLa doctora explicó que los pólipos son pequeños animales que forman colonias. En sus tejidos viven diminutas algas que utilizan la luz para producir alimento y contribuyen a darles color.\n\nEsta relación se conoce como simbiosis."
+    },
+    {
+      "image": "page-04.jpeg",
+      "text": "Don Pulpo condujo a Oliva hacia el centro del arrecife. Allí encontraron al pez Cirujano, que había cambiado su color amarillo de juventud por un hermoso azul.\n\nElena la Morena terminaba de limpiar cuando se anunció el comienzo del espectáculo.\n\nLas últimas luces del sol desaparecieron y Lady Anémona agitó sus tentáculos. Como por arte de magia, apareció el pez Payaso.\n\nDe pronto, alguien gritó:\n\n—¡Peligro, peligro!"
+    },
+    {
+      "image": "page-05.jpeg",
+      "text": "La doctora Oliva advirtió que, si aquel extraño objeto avanzaba unos metros más, podría destruir el arrecife y dejar a sus habitantes sin hogar ni alimento.\n\nDon Pulpo intentó tranquilizarla mientras el espectáculo continuaba.\n\nEl señor Erizo mostró sus sorprendentes habilidades, la manta gigante realizó una magnífica voltereta y los peces Ángel formaron figuras en el agua.\n\nTambién aparecieron el Cangrejo Ermitaño y los musicales peces Trompeteros."
+    },
+    {
+      "image": "page-06.jpeg",
+      "text": "Finalmente, se anunció el momento más esperado: la reproducción de los corales.\n\nEl agua se volvió cálida, las olas se tranquilizaron y el mar quedó en calma. Entonces comenzaron a aparecer miles de diminutos puntos de colores.\n\nLos corales estaban liberando sus células reproductoras para dar origen a nuevas generaciones.\n\nDon Pulpo contempló emocionado aquel maravilloso espectáculo, conocido como la noche que brillaron los corales."
+    },
+    {
+      "image": "page-07.jpeg",
+      "text": "El espectáculo terminó, pero todo permanecía oscuro. Extrañada, la doctora Oliva preguntó:\n\n—¿Por qué no amanece?\n\nElena la Morena salió de su cueva y anunció enfadada que una enorme mancha de aceite cubría el agua.\n\nTodos miraron alarmados hacia el barco que había encallado en otra parte del arrecife.\n\nLa alegría de aquella maravillosa noche se había transformado en preocupación por el futuro de su hogar."
+    },
+    {
+      "image": "page-08.jpeg",
+      "text": "La doctora Oliva explicó que aquellas amenazas no solamente afectaban a los arrecifes, sino también a las praderas marinas, los manglares y las selvas.\n\nDon Pulpo recordó que doña Águila Pescadora había partido en busca de una respuesta.\n\nMientras tanto, ellos contarían su historia sin perder la esperanza, para que todos comprendieran que los arrecifes no solamente son lugares hermosos: son valiosos e irremplazables."
+    }
+  ],
+  "activities": [
+    {
+      "title": "Palabras bajo el mar",
+      "instructions": "Presente las palabras y sus significados en desorden. Pida a los alumnos que encuentren las parejas correctas utilizando las pistas del cuento. Después, converse con el grupo sobre la importancia de los arrecifes y la protección de los ecosistemas marinos.",
+      "minutes": 8,
+      "type": "vocabulario",
+      "content": [
+        {
+          "frente": "Arrecife",
+          "reverso": "Estructura marina que sirve de hogar a numerosas especies."
+        },
+        {
+          "frente": "Pólipo",
+          "reverso": "Pequeño animal marino que puede formar parte de un coral."
+        },
+        {
+          "frente": "Zooxantela",
+          "reverso": "Alga microscópica que vive dentro de los corales y les proporciona alimento."
+        },
+        {
+          "frente": "Manglar",
+          "reverso": "Conjunto de árboles que crecen en zonas costeras, cerca del agua salada."
+        },
+        {
+          "frente": "Fecundación",
+          "reverso": "Unión de células reproductoras que permite el desarrollo de un nuevo ser vivo."
+        }
+      ],
+      "questions": []
+    }
+  ]
+}

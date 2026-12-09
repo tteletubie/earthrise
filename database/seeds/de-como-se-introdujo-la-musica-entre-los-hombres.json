@@ -1,0 +1,67 @@
+{
+  "key": "de-como-se-introdujo-la-musica-entre-los-hombres",
+  "title": "De cómo se introdujo la música entre los hombres",
+  "author": "Marinés Medero",
+  "illustrator": "Fanny Rabel",
+  "description": "Desde los primeros tiempos de la humanidad, la Música desea formar parte de la vida de los hombres. Impaciente ante los consejos de la Madre Naturaleza, comienza a esconderse en diferentes objetos, despertando en las personas el deseo de producir sonidos y melodías.",
+  "category": "Lenguaje",
+  "grade": "3°",
+  "minutes": 6,
+  "cover": "cover.jpeg",
+  "pages": [
+    {
+      "image": "page-01.jpeg",
+      "text": "Era cuando el mundo se estaba inventando sobre la Tierra. Los hombres estaban casi desnudos, los animales los atemorizaban y todo era vivir y sobrevivir.\n\nEntonces, la Música se acercó a la Madre Naturaleza y le preguntó:\n\n—Estoy aquí, señora mía, y formo parte de un sueño no soñado... ¿Cuándo comenzaré a vivir, dime, cuándo?\n\nLa Madre Naturaleza, que era muy calmada, le pidió que no se apresurara. Los hombres todavía estaban ocupados buscando su alimento entre los árboles, cazando animales y tratando de encontrar un hogar lejos de aquella nieve tan profunda."
+    },
+    {
+      "image": "page-02.jpeg",
+      "text": "La Música, triste, tuvo que esperar. Mientras tanto, el hombre caminó, tropezó, descubrió el fuego, hizo herramientas y aprendió a sembrar.\n\n—Ya esperé mucho. El hombre vive en sus casas. Aguarda las cosechas... ¿No será tiempo ya? —preguntó la Música.\n\nLa Madre Naturaleza intentó retenerla, pero no tuvo tiempo. La Música, impaciente, se escondió debajo de un tronco hueco y se quedó allí, acurrucada.\n\nUn joven que pasaba por aquel lugar sintió un deseo irresistible de golpear una y otra vez el tronco. Su toque se hizo llamada, se hizo ritmo, y todos los que lo escucharon experimentaron una enorme alegría.\n\nLa Música, allí escondida, se reía para sus adentros."
+    },
+    {
+      "image": "page-03.jpeg",
+      "text": "—Ya lo ves, Madre —decía la Música—. He logrado algo, pero no es suficiente.\n\nLa Madre Naturaleza, con su acostumbrada calma, le aseguró que todo llegaría a su debido tiempo. Sin embargo, la Música no le hizo caso y se escondió, la pícara, dentro de una pequeña caña hueca.\n\nUn pastor de cabras que pasaba por allí sintió un deseo muy fuerte de llevarse la caña a la boca y soplar. Cuando lo hizo, descubrió que sonaba tan bonito como el mismísimo canto de los pájaros.\n\nTodos los que lo escuchaban sentían algo dulce por dentro, alegre y triste a la vez.\n\nY la Música, allí escondida, se reía para sus adentros."
+    },
+    {
+      "image": "page-04.jpeg",
+      "text": "Una vez más, la Música regresó ante la Madre Naturaleza para contarle lo que había conseguido. Aunque estaba contenta con sus descubrimientos, sentía que todavía no era suficiente.\n\n—Aguarda. Aguarda un poco —le decía la Madre Naturaleza—. ¡Los hombres están tan ocupados!\n\nPor aquel entonces, los hombres inventaban las leyes para vivir de un modo más ordenado. Construían grandes palacios para cobijar a sus gobernantes y hermosos templos para adorar a sus dioses.\n\nPero la Música seguía deseando formar parte de sus vidas. Así que, sin esperar más, se escondió en la casa de un habilidoso carpintero, quien sintió un deseo irresistible de construir un instrumento muy hermoso."
+    },
+    {
+      "image": "page-05.jpeg",
+      "text": "El carpintero trabajó cuidadosamente en aquel extraño instrumento. Lo hizo, lo pulió, lo barnizó y le puso unas cuerdas bien estiradas.\n\nCuando terminó, contempló orgullosamente su creación, aunque estaba un poco perplejo porque no sabía para qué servía.\n\nLa Música, escondida dentro del instrumento, le suplicaba:\n\n—¡Tócame, tócame!\n\nPero como el carpintero era un poco sordo, no conseguía escucharla. La Música se moría de impaciencia.\n\nAl día siguiente, un joven pasó por el taller del carpintero. La Música volvió a clamar y el muchacho sintió unos deseos muy fuertes de tocar aquel maravilloso instrumento."
+    },
+    {
+      "image": "page-06.jpeg",
+      "text": "El joven tomó el instrumento entre sus brazos y comenzó a rasguear sus cuerdas. Aquello sonaba verdaderamente dulce y melodioso.\n\nSatisfecha con lo que había conseguido, la Música salió en busca de la Madre Naturaleza. Como ahora existían grandes ciudades, tardó un poco más en encontrarla.\n\nCuando finalmente estuvo en su presencia, le dijo emocionada:\n\n—Ya lo ves, Madre. Ya lo ves. Ahora sí estoy satisfecha.\n\nHabía conseguido despertar en los hombres el deseo de crear ritmos, sonidos y hermosas melodías. Ahora ellos se encargarían de lo demás.\n\n—Ahora estoy entre los hombres para siempre. ¿No oyes? ¿No me oyes?"
+    },
+    {
+      "image": "cover.jpeg",
+      "text": "PÁGINA 7 PENDIENTE DE EDICIÓN\n\nAgrega aquí el texto corregido correspondiente a esta página de «De cómo se introdujo la música entre los hombres». La portada se utiliza como imagen temporal; selecciona después la ilustración que corresponda."
+    }
+  ],
+  "activities": [
+    {
+      "title": "La música cobra vida",
+      "instructions": "Converse con los alumnos sobre cómo la Música fue descubriendo diferentes maneras de manifestarse entre los seres humanos. Invite al grupo a identificar los instrumentos del cuento, expresar las emociones que les transmite la música y reflexionar sobre su importancia en la vida cotidiana.",
+      "minutes": 10,
+      "type": "conversacion",
+      "content": [],
+      "questions": [
+        {
+          "prompt": "¿Por qué la Madre Naturaleza le pedía a la Música que esperara?",
+          "answer": "Porque los hombres estaban ocupados buscando alimento, refugio y formas de sobrevivir.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Cómo descubrieron los hombres los diferentes sonidos?",
+          "answer": "Golpeando el tronco, soplando la caña y rasgueando las cuerdas.",
+          "type": "comprender"
+        },
+        {
+          "prompt": "¿Qué objetos cotidianos podrías utilizar para crear música?",
+          "answer": "Vasos, cajas, botellas, cucharas o incluso nuestras propias manos.",
+          "type": "conectar"
+        }
+      ]
+    }
+  ]
+}

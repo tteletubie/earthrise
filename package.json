@@ -5,7 +5,7 @@
   "description": "A basic Electron desktop application",
   "main": "main.js",
   "scripts": {
-    "start": "electron .",
+    "start": "electron . --ozone-platform=x11",
     "dev": "electronmon .",
     "leo-fix": "electron-fix start",
     "postinstall": "electron-rebuild -f -w better-sqlite3",

@@ -1,0 +1,61 @@
+{
+  "key": "el-caminante-de-los-pies-grandes",
+  "title": "El caminante de los pies grandes",
+  "author": "Gloria Morales Veyra",
+  "illustrator": "Claudia de Teresa",
+  "description": "Un viajero de enormes pies recorre el mundo hasta que una sencilla pregunta despierta su curiosidad por conocer sus orígenes. Durante su búsqueda descubrirá la historia de sus antepasados y comprenderá que ser diferente también puede hacerlo especial.",
+  "category": "Convivencia",
+  "grade": "3°",
+  "minutes": 5,
+  "cover": "cover.jpeg",
+  "pages": [
+    {
+      "image": "page-01.jpeg",
+      "text": "Hace mucho tiempo existió un hombre de piernas tan largas y pies tan enormes que podía recorrer grandes distancias sin cansarse. Le encantaba viajar, descubrir nuevos paisajes y conocer las costumbres de diferentes pueblos.\n\nLlevaba consigo una bolsa en la que guardaba pequeñas piedras, conchas y otros recuerdos de sus aventuras. Aunque su apariencia sorprendía a muchas personas, él estaba orgulloso de ser diferente."
+    },
+    {
+      "image": "page-02.jpeg",
+      "text": "Durante uno de sus viajes, el caminante encontró a un pastor que descansaba junto a su rebaño. Ambos comenzaron a conversar sobre los lugares que conocían.\n\nEl pastor le contó que en su tierra existían peces capaces de saltar sobre el agua como si volaran.\n\n—¿Y cómo es el lugar donde naciste? —le preguntó.\n\nEl caminante intentó recordarlo, pero habían pasado tantos años que no pudo responder.\n\nEl caminante se quedó pensativo. Había viajado durante tanto tiempo que ya no recordaba su lugar de nacimiento."
+    },
+    {
+      "image": "page-03.jpeg",
+      "text": "Al observar su preocupación, el pastor decidió acompañarlo hasta la cueva de un anciano conocido por su gran sabiduría.\n\nDespués de escuchar su historia, el anciano contempló detenidamente sus enormes pies.\n\n—En algún lugar existen unas piedras que conservan las huellas de seres semejantes a ti. Búscalas y no tengas miedo de lo que puedas encontrar.\n\nEl caminante agradeció su consejo y emprendió una nueva aventura."
+    },
+    {
+      "image": "page-04.jpeg",
+      "text": "Recorrió playas donde las olas golpeaban las rocas, atravesó bosques llenos de árboles y subió montañas desde las que podía contemplar extensos valles.\n\nCada vez que encontraba una piedra grande, se detenía para examinarla cuidadosamente.\n\nSin embargo, ninguna tenía las huellas que buscaba. Los días pasaban y sus enormes pies comenzaban a dolerle. Por primera vez, viajar había dejado de parecerle divertido."
+    },
+    {
+      "image": "page-05.jpeg",
+      "text": "Una tarde, la oscuridad llegó antes de lo esperado. El caminante decidió descansar entre unas grandes rocas para continuar su búsqueda al amanecer.\n\nMientras intentaba dormir, escuchó unos extraños murmullos que parecían viajar con el viento.\n\nMiró a su alrededor, pero no encontró a nadie. Recordó las palabras del anciano y, aunque sentía miedo, decidió permanecer allí.\n\nPoco después, el cansancio lo venció."
+    },
+    {
+      "image": "page-06.jpeg",
+      "text": "En sus sueños aparecieron dos gigantes mucho más altos que él. Sus rostros le resultaban familiares y sus pies eran enormes.\n\nLos gigantes le explicaron que, mucho tiempo atrás, habían existido numerosos seres como ellos. Sin embargo, habían dejado de ayudarse y el egoísmo había provocado la desaparición de su pueblo.\n\nEl caminante escuchó sorprendido. Finalmente estaba descubriendo la historia de sus antepasados."
+    },
+    {
+      "image": "page-07.jpeg",
+      "text": "Antes de desaparecer, los gigantes le encomendaron una importante misión: continuar recorriendo el mundo y utilizar sus capacidades para ayudar a quienes lo necesitaran.\n\nCuando despertó, los primeros rayos del sol iluminaban las rocas que lo rodeaban.\n\nEntonces descubrió unas enormes huellas marcadas sobre la piedra. Colocó uno de sus pies sobre ellas y comprendió que había encontrado el lugar que tanto buscaba."
+    },
+    {
+      "image": "page-08.jpeg",
+      "text": "El caminante permaneció allí durante un largo rato, contemplando las huellas de sus antepasados. Después recogió una pequeña piedra y la guardó junto a los recuerdos de sus anteriores viajes.\n\nYa no se sentía perdido. Había descubierto sus orígenes y comprendido que sus diferencias eran parte de su identidad.\n\nCon una sonrisa, emprendió nuevamente el camino, dispuesto a compartir su bondad con todas las personas que encontrara."
+    }
+  ],
+  "activities": [
+    {
+      "title": "¿Adónde nos llevarán esas huellas?",
+      "instructions": "Muestre la portada y lea el título del cuento sin revelar su contenido. Invite a los alumnos a observar al personaje e imaginar quién es, hacia dónde se dirige y qué aventuras podría vivir. Al finalizar la lectura, comparen sus predicciones con los acontecimientos de la historia.",
+      "minutes": 7,
+      "type": "prediccion",
+      "content": [],
+      "questions": [
+        {
+          "prompt": "¿Por qué crees que el caminante tiene unos pies tan grandes?",
+          "answer": "Pertenece a una familia de gigantes",
+          "type": "recordar"
+        }
+      ]
+    }
+  ]
+}

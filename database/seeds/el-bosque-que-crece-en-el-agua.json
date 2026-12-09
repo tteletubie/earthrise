@@ -1,0 +1,76 @@
+{
+  "key": "el-bosque-que-crece-en-el-agua",
+  "title": "El bosque que crece en el agua",
+  "author": "Eugenia Pallares",
+  "illustrator": "Víctor Solís",
+  "description": "El señor Mapache emprende un viaje en busca de un misterioso bosque que crece en el agua. Acompañado de varios animales y con ayuda del profesor Búho, descubrirá las características de los manglares, su extraordinaria biodiversidad y la importancia de proteger estos ecosistemas.",
+  "category": "Naturaleza",
+  "grade": "4°",
+  "minutes": 6,
+  "cover": "cover.jpeg",
+  "pages": [
+    {
+      "image": "page-01.jpeg",
+      "text": "—¿Un bosque que crece en el agua, cerca del mar? Yo creo que eso no existe —dijo el señor Oso.\n\nEl señor Mapache insistió en que la señorita Garza Gris le había hablado de aquel maravilloso lugar. Aunque el Oso no estaba convencido, le aconsejó dirigirse hacia la costa.\n\nEl señor Mapache se despidió y continuó su camino. De repente, tuvo una gran idea: subir a un enorme árbol para buscar en el horizonte la línea del mar."
+    },
+    {
+      "image": "page-02.jpeg",
+      "text": "Mientras observaba el horizonte, una rama verde golpeó la nariz del señor Mapache. Al jalarla, descubrió sorprendido que tenía cuatro patas, una cabeza y una larga cresta. ¡Era doña Iguana!\n\n—Disculpe usted, su color se confunde completamente con las ramas —dijo Mapache.\n\nEn ese momento apareció don Martín Pescador, quien les contó que las señoras Cangrejo y Langosta buscaban aquel bosque, pues era el lugar perfecto para que sus pequeños crecieran antes de vivir en el mar."
+    },
+    {
+      "image": "page-03.jpeg",
+      "text": "Los tres emprendieron el viaje, pero don Martín volaba demasiado rápido y doña Iguana apenas conseguía seguir al señor Mapache. Decidieron encontrarse junto a un tronco que se veía a lo lejos.\n\nCuriosamente, cada vez que se acercaban, el tronco parecía alejarse.\n\nEntonces escucharon la voz del profesor Búho, que se asomaba desde el hueco de un árbol.\n\n—¡Eso pasa cuando no ponemos atención! No es un tronco, sino el señor Cocodrilo Moreleti tomando el sol."
+    },
+    {
+      "image": "page-04.jpeg",
+      "text": "El profesor Búho les explicó que el cocodrilo se dirigía al mismo lugar que ellos: el manglar.\n\n—¿Un manglar? ¿Qué es un manglar? —preguntó don Martín.\n\nEra un bosque cuyos árboles se llamaban mangles. Tenían raíces largas y enmarañadas que crecían dentro y fuera del agua.\n\n—¿Entonces es un bosque que flota? —preguntó Mapache.\n\nEl profesor explicó que sus raíces llegaban hasta el fondo y se sujetaban firmemente a la tierra. Después, los animales continuaron su viaje."
+    },
+    {
+      "image": "page-05.jpeg",
+      "text": "Durante el camino surgieron muchas preguntas. Don Martín quería saber cómo llegaban las semillas a la tierra sin perderse en el agua. Doña Iguana se preguntaba por qué las olas no arrastraban los árboles.\n\nAl anochecer, el profesor Búho volvió a acompañarlos. Les explicó que las semillas de muchos mangles germinan en el propio árbol. Después se desprenden y flotan con las corrientes hasta encontrar un lugar adecuado donde echar raíces y crecer."
+    },
+    {
+      "image": "page-06.jpeg",
+      "text": "Al amanecer, una enorme nube rosa pasó sobre los viajeros. Era una parvada de flamencos que también se dirigía hacia los manglares.\n\nEl profesor Búho les explicó que las largas raíces de los mangles atrapan el suelo y ayudan a resistir las grandes olas y los fuertes vientos de los huracanes.\n\nEstos árboles también poseen adaptaciones especiales que les permiten respirar en suelos inundados y sobrevivir en ambientes con agua salada."
+    },
+    {
+      "image": "page-07.jpeg",
+      "text": "—¡Allí está! —gritó don Martín agitando sus alas—. ¡Llegamos al bosque que crece en el agua!\n\nLos animales contemplaron maravillados los hermosos manglares. Comprendieron que aquellos bosques proporcionaban alimento y refugio, producían oxígeno, ayudaban a limpiar el agua y regulaban la temperatura.\n\nUn joven manatí asomó la cabeza para darles la bienvenida.\n\n—Los manglares no sólo son hermosos. Son el hogar de todos nosotros y, por el bien de todos, espero que existan siempre."
+    }
+  ],
+  "activities": [
+    {
+      "title": "Encuentra las parejas del manglar",
+      "instructions": "Presente las tarjetas boca abajo y permita que los alumnos participen por turnos, descubriendo dos tarjetas cada vez. Cuando encuentren una pareja correcta, deberán explicar su relación con el cuento. Gana quien consiga reunir más parejas.",
+      "minutes": 8,
+      "type": "memorama",
+      "content": [
+        {
+          "frente": "Mapache",
+          "reverso": "Busca un bosque que crece en el agua."
+        },
+        {
+          "frente": "Oso",
+          "reverso": "Duda de que puedan existir árboles en el agua."
+        },
+        {
+          "frente": "Iguana",
+          "reverso": "El Oso confunde su cola con una rama."
+        },
+        {
+          "frente": "Búho",
+          "reverso": "Explica las características de los mangles."
+        },
+        {
+          "frente": "Mangle",
+          "reverso": "Árbol adaptado para vivir en zonas de agua salada."
+        },
+        {
+          "frente": "Manatí",
+          "reverso": "Mamífero acuático que habita en este ecosistema."
+        }
+      ],
+      "questions": []
+    }
+  ]
+}

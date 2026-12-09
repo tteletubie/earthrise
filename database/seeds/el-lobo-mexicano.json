@@ -1,0 +1,62 @@
+{
+  "key": "el-lobo-mexicano",
+  "title": "El lobo mexicano",
+  "author": "Arturo Ortega Cuenca",
+  "illustrator": "Alejandra González A.",
+  "description": "En lo profundo de los bosques mexicanos, un hombre se encuentra con un lobo al que considera peligroso. Después de conversar, ambos acuerdan respetarse y continuar sus caminos. Sin embargo, un inesperado accidente demostrará que aquel animal es muy diferente de lo que el hombre imaginaba. Una antigua ley",
+  "category": "Naturaleza",
+  "grade": "3°",
+  "minutes": 7,
+  "cover": "cover.jpeg",
+  "pages": [
+    {
+      "image": "page-01.jpeg",
+      "text": "Se cuenta que los lobos aúllan a la luna cuando está grande y redonda. Su voz se escucha a muchos kilómetros, atravesando las montañas y los bosques.\n\n¡Auuuu! ¡Auuuu!\n\nHace muchos años era común escuchar sus aullidos en diferentes regiones de México. Los lobos habitaban principalmente en los bosques del norte y del centro del país, donde encontraban alimento y refugio entre los altos pinos y encinos.\n\nSobre el enfrentamiento entre el hombre y el lobo se han creado muchas historias, pero ninguna tan vieja como ésta."
+    },
+    {
+      "image": "page-02.jpeg",
+      "text": "Hace muchos años, un hombre caminaba por el bosque cargando unos guajolotes. De pronto, escuchó un fuerte ruido que nunca antes había oído.\n\nSintió miedo y se detuvo para descubrir de dónde provenía aquel extraño sonido. Esperaba encontrarse con un demonio, pero lo que vio fue un animal de hermoso pelaje y profundos ojos claros. Era un lobo.\n\nEl hombre desconfió del animal y apuntó su lanza contra él.\n\n—¿Por qué me quieres matar? —preguntó el lobo con voz tranquila.\n\n—Porque si no te mato, tú me comerás a mí y a mis animales —respondió el hombre"
+    },
+    {
+      "image": "page-03.jpeg",
+      "text": "El lobo le explicó que solamente se alimentaba de los animales que habitaban en el bosque.\n\n—¿Quién sabe si eres tú el que me quiere comer? —preguntó el lobo.\n\n—No, yo solamente como lo que he criado —aseguró el hombre.\n\nEntonces, ambos comprendieron que no tenían motivos para hacerse daño. El hombre y el lobo se saludaron de corazón y cada uno siguió su camino.\n\nCon el paso del tiempo, el hombre olvidó aquel encuentro. Un mal día decidió perseguir a un venado por las montañas, pues deseaba quitarle su hermosa piel."
+    },
+    {
+      "image": "page-04.jpeg",
+      "text": "El hombre corría detrás del venado, intentando alcanzarlo entre los árboles y las rocas. Sin embargo, al pasar demasiado cerca de un barranco, se resbaló y cayó hasta el fondo.\n\nEl lobo, que había observado todo lo sucedido, descendió por la montaña para buscarlo.\n\nCuando finalmente llegó hasta donde se encontraba el hombre, descubrió que había perdido la vida y que su cuerpo estaba destrozado.\n\nEl lobo se sentó a su lado y comenzó a aullar más claro que nunca. Su aullido era tan profundo y triste que parecía un llanto.\n\nEntonces ocurrió algo extraordinario: los huesos del hombre comenzaron a unirse nuevamente."
+    },
+    {
+      "image": "page-05.jpeg",
+      "text": "El lobo continuó ayudando al hombre. Mediante sus misteriosos poderes, consiguió reunir las partes de su cuerpo y, mirando hacia el cielo, volvió a lanzar un poderoso aullido.\n\nPoco a poco, el cuerpo del hombre recuperó su forma. El lobo aulló una vez más y entonces el hombre volvió a respirar.\n\nPor eso se dice que el lobo aúlla por las noches, tratando, con sus aullidos, de juntar las cosas que se han separado: la noche con el día, los lobos hermanos y el corazón del hombre con el bosque."
+    },
+    {
+      "image": "page-06.jpeg",
+      "text": "Para sobrevivir, el lobo necesita del bosque y de los animales que allí viven. Cuando los seres humanos comenzaron a destruir los bosques, muchos lobos perdieron sus hogares y tuvieron dificultades para encontrar alimento.\n\nTambién fueron perseguidos por cazadores y ganaderos, por lo que su población disminuyó considerablemente.\n\nEl lobo no es bueno ni malo, es solamente un animal que debe seguir viviendo. Imagínate cómo sería el lugar donde vives si un día desaparecieran para siempre los perros o los caballos. Así de vacío sería el mundo sin los lobos.\n\nPor eso debemos respetarlos, y también proteger los bosques, si queremos seguir escuchando el aullido de un lobo en las noches de luna."
+    },
+    {
+      "image": "cover.jpeg",
+      "text": "PÁGINA 7 PENDIENTE DE EDICIÓN\n\nAgrega aquí el texto corregido correspondiente a esta página de «El lobo mexicano». La portada se utiliza como imagen temporal; selecciona después la ilustración que corresponda."
+    }
+  ],
+  "activities": [
+    {
+      "title": "Una decisión en el bosque",
+      "instructions": "Detenga la lectura en los momentos indicados e invite a los alumnos a imaginar qué harían en el lugar de los personajes. Permita que expresen sus opiniones y expliquen sus decisiones. Continúe la lectura y compare sus propuestas con lo que sucede en el cuento.",
+      "minutes": 8,
+      "type": "pausa",
+      "content": [],
+      "questions": [
+        {
+          "prompt": "Si fueras el hombre y encontraras al lobo en el bosque, ¿qué harías?",
+          "answer": "Mantendría la calma, respetaría su espacio y evitaría hacerle daño.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "Si fueras responsable de proteger a los lobos mexicanos, ¿qué harías para ayudarlos?",
+          "answer": "Protegería los bosques, evitaría la caza de lobos y enseñaría a otras personas a respetar a los animales silvestres.",
+          "type": "conectar"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "key": "la-culebra-ratonera",
+  "title": "La culebra ratonera",
+  "author": "Óscar Muñoz",
+  "illustrator": "Marisol Fernández",
+  "description": "Los habitantes del campo enfrentan un gran problema cuando los ratones comienzan a destruir sus cosechas de maíz. Desesperados, acuden al Señor de los Montes, quien encuentra en la víbora cincuate una solución que permitirá mantener el equilibrio entre los seres humanos y la naturaleza.",
+  "category": "Ciencia",
+  "grade": "1°",
+  "minutes": 5,
+  "cover": "cover.jpeg",
+  "pages": [
+    {
+      "image": "page-01.jpeg",
+      "text": "Cuentan que hace mucho tiempo, una vez que los hombres y los animales fueron creados, los hombres comenzaron a cosechar milpa para alimentarse.\n\nPero pronto se encontraron con un gran problema: a los ratones les encantaba el maíz, y andaban merodeando constantemente por las plantaciones de milpa."
+    },
+    {
+      "image": "page-02.jpeg",
+      "text": "Estropeaban y echaban a perder toda la cosecha, y los hombres intentaban ahuyentarlas de forma desesperada.\n\nPero por más que instalaban trampas y las perseguían para asustarlos, los ratones conseguían burlar todos sus trucos y escapar de sus manos."
+    },
+    {
+      "image": "page-03.jpeg",
+      "text": "Sin saber cómo solucionar ese problema, los hombres decidieron acudir al Señor de los Montes:\n\n– Por favor, Señor de los Montes, necesitamos ayuda. Los ratones se comen todo nuestro maíz, y nosotros pasamos mucha hambre."
+    },
+    {
+      "image": "page-04.jpeg",
+      "text": "El Señor de los Montes se quedó pensativo. ¿Qué animal podría ayudarles? Pensó en algún animal grande, pero tal vez era peor… Los ratones escaparían con facilidad a ellos.\n\nNecesitaba un animal sigiloso, para que pudiera atrapar a los roedores sin que apenas se dieran cuenta."
+    },
+    {
+      "image": "page-05.jpeg",
+      "text": "– ¡Ya lo tengo!- dijo al fin, entusiasmado, el Señor de los Montes. Entonces, ordenó llamar a la víbora cincuate.\n\n– ¿Para qué me llamas?- preguntó ella- ¿En qué puedo yo ayudar?"
+    },
+    {
+      "image": "page-06.jpeg",
+      "text": "– A partir de ahora dejarás de estar ociosa- le dijo entonces el Señor de los Montes- Y tendrás a cambio un nuevo alimento. Tu tarea será la de atrapar a los ratones que intenten comerse el maíz de las milpas."
+    },
+    {
+      "image": "page-07.jpeg",
+      "text": "Desde entonces, los hombres conviven en el campo con la víbora cincuate, a la que todos conocemos como la ‘culebra ratonera’.\n\nElla limpia el campo de pequeños roedores y a cambio, los hombres la dejan vivir tranquila y no la golpean."
+    }
+  ],
+  "activities": [
+    {
+      "title": "Una ayudante de la naturaleza",
+      "instructions": "Converse con el grupo sobre el problema de los agricultores y la solución propuesta por el Señor de los Montes. Relacione el cuento con la importancia de respetar a los animales silvestres.",
+      "minutes": 7,
+      "type": "conversacion",
+      "content": [],
+      "questions": [
+        {
+          "prompt": "¿Qué animales se comían el maíz?",
+          "answer": "Los ratones.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Por qué el Señor de los Montes eligió a la víbora cincuate?",
+          "answer": "Porque podía acercarse sigilosamente y atrapar a los ratones.",
+          "type": "comprender"
+        },
+        {
+          "prompt": "¿Qué debemos hacer si encontramos una serpiente en el campo?",
+          "answer": "Mantener distancia, no lastimarla y avisar a un adulto.",
+          "type": "conectar"
+        }
+      ]
+    }
+  ]
+}

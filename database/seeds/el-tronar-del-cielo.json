@@ -1,0 +1,53 @@
+{
+  "key": "el-tronar-del-cielo",
+  "title": "El tronar del cielo",
+  "author": "Macario Matus",
+  "illustrator": "Felipe de Jesús Morales",
+  "description": "El señor Sabino sale al campo como cualquier otro día para recoger leña. Todo parecía normal, hasta que escucha un extraño lamento que lo conduce hasta un mezquite. Allí descubre que el señor Rayo está atrapado y necesita ayuda para volver al cielo.",
+  "category": "Lenguaje",
+  "grade": "4°",
+  "minutes": 5,
+  "cover": "cover.jpeg",
+  "pages": [
+    {
+      "image": "page-01.jpeg",
+      "text": "Un día, el señor Sabino fue al campo con su carreta para recoger leña. Salió de casa sin preocupación alguna, como lo hacía siempre que tenía trabajo entre los árboles y los troncos secos.\n\nEl camino era tranquilo y el aire del campo soplaba con suavidad. Sabino conocía muy bien aquel lugar, por eso avanzó con calma hasta llegar al sitio donde había dejado parte de la leña que había cortado el día anterior.\n\nSe dispuso a trabajar desde temprano, confiado en que sería una jornada como cualquier otra."
+    },
+    {
+      "image": "page-02.jpeg",
+      "text": "Primero recogió la leña que ya tenía preparada. Después comenzó a rajar otros troncos con paciencia y fuerza, concentrado en su tarea.\n\nTodo marchaba con normalidad hasta que, de pronto, escuchó un grito. No era un sonido cualquiera: parecía un quejido, un lamento que venía de muy lejos.\n\nEl señor Sabino se quedó quieto por un momento. Miró a su alrededor, intentando descubrir de dónde venía aquella voz.\n\nComo el quejido volvió a escucharse, dejó su trabajo y decidió caminar hacia el lugar de donde parecía salir el extraño sonido."
+    },
+    {
+      "image": "page-03.jpeg",
+      "text": "El leñador avanzó con cautela entre los árboles y las piedras. Cerca de una arboleda volvió a escuchar el lamento, esta vez con mayor claridad.\n\nEntonces descubrió que la voz salía de un árbol de mezquite, uno de esos árboles fuertes y espinosos que crecen en el campo. Aquel mezquite tenía forma de horqueta, y desde allí parecía venir el quejido.\n\nSabino se aproximó con miedo. No sabía qué podía encontrar, pero también pensó que, quizá, quien se quejaba necesitaba ayuda.\n\nCuando llegó hasta el árbol, vio algo sorprendente: el señor Rayo estaba atrapado entre el ángulo de la horqueta y una piedra.\n\nEn ese momento comprendió que aquella voz misteriosa pertenecía nada menos que al mismo señor Rayo."
+    },
+    {
+      "image": "page-04.jpeg",
+      "text": "—Oye, Sabino —dijo el señor Rayo—, mira esta desgracia mía. Me encuentro aquí desde hace muchas horas y la luz se me está acabando. No sé cómo me atrapó el árbol.\n\nEl señor Rayo se veía débil y triste.\n\n—Estoy muy preocupado porque no puedo salir al mundo para continuar mi labor. Tú sabes: hacer tronar el cielo, anunciar lluvias y tempestades.\n\nEl señor Sabino lo escuchó con atención, pero también sintió temor.\n\n—¿Y si tu electricidad me mata? —preguntó con desconfianza.\n\nEl señor Rayo respondió con voz cansada:\n\n—No te preocupes. A estas alturas he perdido gran parte de mi fuerza.\n\nSabino lo pensó por un instante. Aún tenía miedo, pero al ver al señor Rayo en aquella situación decidió actuar.\n\n—¡Bien, te ayudaré! —asintió por fin el leñador."
+    },
+    {
+      "image": "page-05.jpeg",
+      "text": "Con mucho cuidado, el señor Sabino se acercó al lugar donde el Rayo estaba atrapado. Vio la piedra que lo aprisionaba y se preparó para moverla.\n\nNo fue sencillo, porque todavía temía que la electricidad pudiera lastimarlo. Aun así, reunió valor y retiró la piedra que estaba encima del señor Rayo.\n\nEn ese momento sintió apenas un leve toque, como una pequeña descarga, pero nada más.\n\nApenas quedó libre, el señor Rayo lanzó un fuerte chiflido y se elevó rápidamente hacia el cielo.\n\nSabino alzó la vista y lo siguió con los ojos hasta verlo perderse en lo alto. Entonces comprendió que había hecho algo muy importante."
+    },
+    {
+      "image": "page-06.jpeg",
+      "text": "Así fue como, gracias al señor Sabino, el Rayo siguió existiendo en la tierra. De no haber sido por la ayuda del leñador, habría quedado atrapado para siempre en aquel árbol de mezquite.\n\nDesde entonces, cada vez que el señor Rayo ve a Sabino, lo saluda desde el cielo con relámpagos y truenos.\n\nPor eso, cuando en tiempos de lluvia el cielo se ilumina y truena con fuerza, algunos dicen que el señor Rayo se acuerda de aquel hombre valiente que no lo abandonó cuando más lo necesitaba.\n\nY el señor Sabino, al escuchar el tronar del cielo, sabe que su amigo sigue allá arriba, cumpliendo su trabajo y agradeciéndole con cada relámpago el favor que un día le hizo."
+    }
+  ],
+  "activities": [
+    {
+      "title": "El misterio del hombre Rayo",
+      "instructions": "Muestre la portada y lea el título del cuento. Invite a los alumnos a imaginar qué relación tendrá la historia con los rayos, los truenos y los fenómenos naturales. Escuche sus predicciones sin revelar el contenido y, al finalizar la lectura, compárenlas con lo sucedido.",
+      "minutes": 8,
+      "type": "prediccion",
+      "content": [],
+      "questions": [
+        {
+          "prompt": "¿Crees que Rayo será amigo o enemigo del protagonista?",
+          "answer": "Amigo",
+          "type": "recordar"
+        }
+      ]
+    }
+  ]
+}

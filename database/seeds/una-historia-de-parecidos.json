@@ -1,0 +1,81 @@
+{
+  "key": "una-historia-de-parecidos",
+  "title": "Una historia de parecidos",
+  "author": "Annie Machordom",
+  "illustrator": "Alfonso Nombela",
+  "description": "Desde pequeña, Annie siente curiosidad por los parecidos entre las personas, los animales y las plantas. Años después, convertida en científica, se reúne con un antiguo amigo para investigar unos misteriosos caracoles marinos. Juntos realizan un sorprendente descubrimiento que demuestra que las aparienci",
+  "category": "Ciencia",
+  "grade": "3°",
+  "minutes": 7,
+  "cover": "cover.jpeg",
+  "pages": [
+    {
+      "image": "page-01.jpeg",
+      "text": "Annie nació en Montevideo, Uruguay. Su padre era español y su madre francesa. Desde pequeña, sentía curiosidad por saber a quién se parecía más.\n\nUn día, su madre le explicó:\n\n—Tienes los ojos como los míos porque has heredado parte de mis genes. ¡Todos llevamos información de nuestros antepasados!\n\nAquella explicación despertó la curiosidad de Annie."
+    },
+    {
+      "image": "page-02.jpeg",
+      "text": "En la escuela, su maestra le enseñó que todos los seres vivos compartimos antepasados comunes y que hemos cambiado a lo largo de millones de años.\n\nAnnie comenzó a reflexionar:\n\n—Entonces, los perros y los lobos son parientes cercanos, mientras que los árboles y las jirafas son parientes muy lejanos.\n\n¡Había todo un mundo por descubrir!"
+    },
+    {
+      "image": "page-03.jpeg",
+      "text": "Tiempo después, Annie y su familia se mudaron a España. Durante unas vacaciones en la playa, conoció a Pepe, un niño que coleccionaba conchas y pequeños animales marinos.\n\nJuntos encontraron una extraña criatura que parecía un gusano y un caracol al mismo tiempo.\n\n—Quizá las apariencias engañan —dijo Pepe.\n\nDesde entonces, ambos compartieron su curiosidad por la naturaleza."
+    },
+    {
+      "image": "page-04.jpeg",
+      "text": "Pasaron los años y Annie estudió biología, especializándose en genética. Consiguió trabajo en el Museo Nacional de Ciencias Naturales de Madrid, donde se reencontró con Pepe.\n\n—¡Ahora estudio los genes de los animales! —exclamó Annie.\n\nPepe, por su parte, se había convertido en un experto en pequeñas criaturas marinas.\n\n¡Su antigua aventura estaba a punto de continuar!"
+    },
+    {
+      "image": "page-05.jpeg",
+      "text": "Una mañana, Pepe recibió una muestra de caracoles-gusano procedente de las costas del Líbano. Eran aparentemente iguales a otros que habitaban en diferentes lugares del Mediterráneo.\n\n—¿Cómo pueden ser los mismos animales si viven tan lejos unos de otros? —preguntó Pepe.\n\nAnnie sonrió y respondió:\n\n—¡Estudiaremos sus genes para descubrirlo!"
+    },
+    {
+      "image": "page-06.jpeg",
+      "text": "Annie, Pepe y su equipo emprendieron una expedición por el mar Mediterráneo. Visitaron las costas de España, Marruecos, Italia y Líbano.\n\nDurante su viaje descubrieron que los caracoles-gusano construían pequeños arrecifes donde habitaban muchos otros animales.\n\nEran como auténticas ciudades marinas. Los investigadores recogieron varias muestras y regresaron al laboratorio para estudiarlas."
+    },
+    {
+      "image": "page-07.jpeg",
+      "text": "En el laboratorio, Annie y su equipo utilizaron sustancias y máquinas especiales para analizar la información genética de los caracoles.\n\nDespués de muchas investigaciones, realizaron un descubrimiento sorprendente: ¡existían cuatro especies diferentes!\n\nAunque todos aquellos caracoles parecían iguales, sus genes revelaban diferencias.\n\n—¡Las apariencias engañan y los genes hablan! —exclamaron Annie y Pepe."
+    },
+    {
+      "image": "page-08.jpeg",
+      "text": "Gracias a su descubrimiento, los científicos comprendieron mejor a estos pequeños animales, cuyos arrecifes sirven de hogar a otras criaturas y protegen las costas del oleaje.\n\nAnnie continuó investigando los secretos de la naturaleza, convencida de que todos los seres vivos formamos parte de una gran familia.\n\n¡Todavía quedaban innumerables misterios por descubrir!"
+    }
+  ],
+  "activities": [
+    {
+      "title": "Detectando parecidos",
+      "instructions": "Después de la lectura, converse con los alumnos sobre la curiosidad de Annie y Pepe por descubrir el parentesco entre los seres vivos. Explique la importancia de los genes y motive al grupo a reflexionar sobre por qué las apariencias no siempre son suficientes para conocer las características de un organismo.",
+      "minutes": 8,
+      "type": "conversacion",
+      "content": [],
+      "questions": [
+        {
+          "prompt": "¿Qué les gustaba investigar a Annie y Pepe cuando eran niños?",
+          "answer": "Los animales de la playa, sus semejanzas, diferencias y parentescos.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Qué son los genes?",
+          "answer": "Son partes del ADN que contienen información hereditaria de los seres vivos.",
+          "type": "comprender"
+        },
+        {
+          "prompt": "¿Qué descubrieron Annie y Pepe al estudiar los caracoles que parecían gusanos?",
+          "answer": "Que, aunque parecían iguales, pertenecían a cuatro especies diferentes.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Por qué no siempre podemos clasificar a los animales por su apariencia?",
+          "answer": "Porque algunos animales parecen iguales, pero pueden tener diferencias genéticas importantes.",
+          "type": "comprender"
+        },
+        {
+          "prompt": "¿Con quién comparten ADN ustedes?",
+          "answer": "Libre",
+          "type": "conectar"
+        }
+      ]
+    }
+  ]
+}

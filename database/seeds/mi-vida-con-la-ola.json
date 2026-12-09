@@ -1,0 +1,57 @@
+{
+  "key": "mi-vida-con-la-ola",
+  "title": "Mi vida con la ola",
+  "author": "Octavio Paz",
+  "illustrator": "Elena Poniatowska",
+  "description": "Un hombre que regresa del mar descubre que una pequeña ola desea acompañarlo a la ciudad. Aunque al principio su presencia llena de alegría y color su hogar, con el paso del tiempo la convivencia se vuelve complicada.",
+  "category": "Imaginación",
+  "grade": "3°",
+  "minutes": 8,
+  "cover": "cover.jpeg",
+  "pages": [
+    {
+      "image": "page-01.jpeg",
+      "text": "Cuando dejé aquel mar, una ola se adelantó entre todas. Era esbelta y ligera. A pesar de que las otras intentaban detenerla por su vestido flotante, se colgó de mi brazo y se fue conmigo, saltando alegremente.\n\nCuando llegamos al pueblo, le expliqué que la vida en la ciudad no era como ella imaginaba. Nunca había salido del mar y desconocía las dificultades que encontraríamos. Sin embargo, la Ola lloró, gritó y se negó a regresar.\n\nAl día siguiente comenzaron mis problemas. ¿Cómo subiríamos al tren sin que nos vieran los pasajeros o la policía?\n\nDespués de pensarlo mucho, llegué temprano a la estación, ocupé mi asiento y, cuando nadie me observaba, vacié el depósito de agua para los pasajeros y allí vertí cuidadosamente a mi amiga."
+    },
+    {
+      "image": "page-02.jpeg",
+      "text": "Durante el viaje, una señora tomó un vasito de papel, se acercó al depósito y abrió la llave. Apenas había llenado la mitad del vaso cuando la empujé para que lo tirara. Mientras intentaba disculparme, un niño también quiso beber del depósito y tuve que cerrar rápidamente la llave.\n\nLa señora probó el agua y exclamó:\n\n—¡Ay, el agua está salada!\n\nLos pasajeros comenzaron a murmurar. El conductor llamó al inspector, quien avisó a la policía. Lo que había comenzado como una pequeña confusión terminó convirtiéndose en una grave acusación.\n\nTres agentes me llevaron a un vagón solitario y, al llegar a la primera estación, me condujeron a la cárcel.\n\nDurante varios días intenté explicar lo sucedido, pero nadie creía mi extraordinaria historia."
+    },
+    {
+      "image": "page-03.jpeg",
+      "text": "Finalmente, llegó el día de mi libertad. Aquella misma tarde tomé el tren, después un taxi y regresé a casa. Al acercarme a la puerta de mi departamento, escuché risas y cantos que me resultaban familiares.\n\n¡La Ola estaba allí, cantando y riendo como siempre!\n\n—Ola, ¿cómo regresaste? —pregunté sorprendido.\n\nMe explicó que, después de comprobar que solamente era agua salada, alguien la había arrojado dentro de la locomotora. Durante el viaje se había convertido unas veces en vapor y otras en una lluvia fina que caía sobre la máquina.\n\n—Adelgacé mucho. Perdí muchas gotas —me contó.\n\nDesde aquel momento, su presencia cambió mi vida. Mi antigua casa, de pasillos oscuros y muebles empolvados, se llenó de aire, luz y hermosos reflejos verdes y azules."
+    },
+    {
+      "image": "page-04.jpeg",
+      "text": "Todo en mi casa parecía sonreír. El Sol entraba con gusto en las viejas habitaciones y permanecía allí durante horas, incluso cuando ya había abandonado las demás casas de la ciudad.\n\nVarias noches, las sorprendidas estrellas lo vieron salir de mi hogar a escondidas.\n\nCuando abrazaba a la Ola, ella se levantaba como el tallo líquido de un árbol y, de pronto, se convertía en un chorro de espuma blanca que caía sobre mi cabeza y mi espalda. Otras veces se extendía frente a mí, infinita y tranquila como el horizonte.\n\nPero no todos los días eran felices. En ocasiones, la Ola se volvía oscura y amarga. A horas inesperadas suspiraba, rugía y se agitaba, transformando la tranquilidad de nuestra casa en una verdadera tormenta."
+    },
+    {
+      "image": "page-05.jpeg",
+      "text": "Intenté alegrar a mi amiga llenando la casa de caracolas, conchas y pequeños barcos veleros. Sin embargo, durante sus días de furia, la Ola hacía naufragar aquellos pequeños tesoros.\n\nTambién llevé varios peces para que nadaran en sus aguas, pero nada conseguía animarla. Por las noches aullaba largamente y durante el día desgastaba los muros y desmoronaba las paredes.\n\nEntonces comencé a salir con mayor frecuencia, a visitar a mis amigos y a permanecer cada vez menos tiempo en casa.\n\nFinalmente llegó el invierno. El cielo se volvió gris, la niebla cubrió la ciudad y comenzó a caer una lluvia helada. Una noche nevó y la Ola se refugió en un rincón.\n\nA la mañana siguiente, la encontré convertida en una hermosa estatua de hielo."
+    },
+    {
+      "image": "page-06.jpeg",
+      "text": "Coloqué a la Ola dentro de un gran saco de lona y salí a la calle. En la estación compré un boleto hacia el puerto más cercano, procurando que mi compañera no se derritiera durante el viaje.\n\nMi intención era devolverla al mar, pero pesaba tanto que, mientras caminaba hacia la playa, me detuve frente a una pequeña tienda donde estaban vaciando una hielera.\n\n—¿No me comprarían este bloque de hielo? —pregunté, mientras escuchaba la protesta furiosa de mi amiga.\n\nEl comerciante examinó la hermosa figura helada y aceptó comprarla por tres pesos con setenta y cinco centavos.\n\nMe alejé del lugar, pero antes de dar vuelta a la esquina alcancé a ver cómo el hombre sacaba su picahielo y comenzaba a hacerla pedazos."
+    },
+    {
+      "image": "cover.jpeg",
+      "text": "PÁGINA 7 PENDIENTE DE EDICIÓN\n\nAgrega aquí el texto corregido correspondiente a esta página de «Mi vida con la ola». La portada se utiliza como imagen temporal; selecciona después la ilustración que corresponda."
+    }
+  ],
+  "activities": [
+    {
+      "title": "Una última reflexión sobre la ola",
+      "instructions": "Al finalizar la lectura, pida a los alumnos responder brevemente en su cuaderno la siguiente pregunta. Invite a algunos voluntarios a compartir sus respuestas y reflexione con el grupo sobre el respeto, la convivencia y la importancia de comprender las emociones de los demás.",
+      "minutes": 5,
+      "type": "ticket-salida",
+      "content": [],
+      "questions": [
+        {
+          "prompt": "¿Qué habrías hecho tú en lugar del protagonista cuando la Ola comenzó a sentirse triste y enojada?",
+          "answer": "Habría intentado comprender sus sentimientos, buscar una solución juntos o ayudarla a regresar al mar, donde podía sentirse libre y feliz.",
+          "type": "recordar"
+        }
+      ]
+    }
+  ]
+}
