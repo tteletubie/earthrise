@@ -63,9 +63,10 @@
     }
   };
   let activeViewStylesheet = null;
+  const viewStylesheets = new Map();
   let latestStylesheetRequest = 0;
-  let preparedViewStylesheet = null;
   let latestRender = 0;
+  let activeViewAnimation = null;
 
   function showLoading() {
     app.setAttribute('aria-busy', 'true');
@@ -150,6 +151,13 @@
     if (activeViewStylesheet?.href === stylesheetUrl) {
       return Promise.resolve({ stylesheetUrl, link: null, requestId });
     }
+    if (viewStylesheets.has(stylesheetUrl)) {
+      return Promise.resolve({
+        stylesheetUrl,
+        link: viewStylesheets.get(stylesheetUrl),
+        requestId
+      });
+    }
 
     return new Promise((resolve, reject) => {
       if (!stylesheetUrl) {
@@ -162,12 +170,7 @@
       link.media = 'not all';
       link.href = stylesheetUrl;
       link.onload = () => {
-        if (requestId !== latestStylesheetRequest) {
-          link.remove();
-          resolve({ stylesheetUrl, link: null, requestId });
-          return;
-        }
-        preparedViewStylesheet = link;
+        viewStylesheets.set(stylesheetUrl, link);
         resolve({ stylesheetUrl, link, requestId });
       };
       link.onerror = () => {
@@ -181,27 +184,39 @@
   function activateViewStylesheet(stylesheetRequest) {
     if (stylesheetRequest.requestId !== latestStylesheetRequest) return;
 
-    if (stylesheetRequest.stylesheetUrl === null) {
-      activeViewStylesheet?.remove();
-      activeViewStylesheet = null;
-      return;
-    }
-
     if (!stylesheetRequest.link) return;
 
     const previousStylesheet = activeViewStylesheet;
     stylesheetRequest.link.media = 'all';
     activeViewStylesheet = stylesheetRequest.link;
-    preparedViewStylesheet = null;
-    previousStylesheet?.remove();
+    if (previousStylesheet && previousStylesheet !== activeViewStylesheet) {
+      previousStylesheet.media = 'not all';
+    }
   }
 
   function discardViewStylesheet(stylesheetRequest) {
     if (!stylesheetRequest?.link || stylesheetRequest.link === activeViewStylesheet) return;
-    stylesheetRequest.link.remove();
-    if (preparedViewStylesheet === stylesheetRequest.link) {
-      preparedViewStylesheet = null;
-    }
+    stylesheetRequest.link.media = 'not all';
+  }
+
+  function animateView() {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+    const view = app.querySelector('.app-layout.projection-layout')
+      || app.querySelector('.app-layout > .rea-de-trabajo');
+    if (!view || typeof view.animate !== 'function') return;
+
+    activeViewAnimation?.cancel();
+    activeViewAnimation = view.animate(
+      [
+        { opacity: 0, transform: 'translateY(5px)' },
+        { opacity: 1, transform: 'translateY(0)' }
+      ],
+      { duration: 160, easing: 'ease-out' }
+    );
+    activeViewAnimation.onfinish = () => {
+      activeViewAnimation = null;
+    };
   }
 
   function navigate(hash) {
@@ -214,8 +229,6 @@
   async function renderCurrentRoute() {
     const renderId = ++latestRender;
     const stylesheetRequestId = ++latestStylesheetRequest;
-    preparedViewStylesheet?.remove();
-    preparedViewStylesheet = null;
     showLoading();
 
     let hash = window.location.hash;
@@ -234,18 +247,28 @@
 
     let stylesheetRequest;
     try {
-      stylesheetRequest = await loadViewStylesheet(route.stylesheet, stylesheetRequestId);
-      if (renderId !== latestRender) return;
-      if (route.loadSharedFonts) {
-        await window.loadFonts();
-        if (renderId !== latestRender) return;
-      }
-
       const bookId = new URLSearchParams(query).get('bookId');
       const mode = new URLSearchParams(query).get('mode');
       const activityId = new URLSearchParams(query).get('activityId');
-      const result = await window.api.templates.render(route.template, bookId, mode, activityId);
+      const stylesheetPromise = loadViewStylesheet(route.stylesheet, stylesheetRequestId);
+      const templatePromise = window.api.templates.render(route.template, bookId, mode, activityId);
+      if (route.loadSharedFonts) {
+        window.loadFonts().catch((error) => {
+          console.error('No se pudieron cargar las fuentes compartidas.', error);
+        });
+      }
+
+      const [stylesheetResult, templateResult] = await Promise.allSettled([
+        stylesheetPromise,
+        templatePromise
+      ]);
+      if (stylesheetResult.status === 'fulfilled') {
+        stylesheetRequest = stylesheetResult.value;
+      }
       if (renderId !== latestRender) return;
+      if (stylesheetResult.status === 'rejected') throw stylesheetResult.reason;
+      if (templateResult.status === 'rejected') throw templateResult.reason;
+      const result = templateResult.value;
       if (!result || result.success !== true) {
         discardViewStylesheet(stylesheetRequest);
         showError(result && result.error ? result.error : 'The view could not be rendered.');
@@ -254,6 +277,7 @@
       app.querySelector('.spa-route-error')?.remove();
       activateViewStylesheet(stylesheetRequest);
       replaceView(result.html);
+      animateView();
       app.removeAttribute('aria-busy');
       if (window.lucide) {
         window.lucide.createIcons();
