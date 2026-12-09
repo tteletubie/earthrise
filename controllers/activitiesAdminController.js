@@ -45,7 +45,15 @@
         const filter = app.querySelector('#activity-filter');
         const empty = app.querySelector('#activities-empty');
         const message = app.querySelector('#activities-message');
+        const pagination = app.querySelector('#activity-pagination');
+        const paginationRange = app.querySelector('#activity-pagination-range');
+        const pageNumbers = app.querySelector('#activity-page-numbers');
+        const previousPage = pagination?.querySelector('[data-page-previous]');
+        const nextPage = pagination?.querySelector('[data-page-next]');
         let books = [];
+        let filteredCount = 0;
+        let currentPage = 1;
+        let pageSize = 8;
 
         const showMessage = (text, isError = false) => {
             message.textContent = text;
@@ -53,7 +61,46 @@
             message.classList.toggle('is-error', isError);
         };
 
-        const render = () => {
+        const getPageSize = () => {
+            if (window.matchMedia('(max-width: 600px)').matches) return 4;
+            if (window.matchMedia('(max-width: 800px)').matches) return 6;
+            return 8;
+        };
+
+        const renderPageNumbers = (totalPages) => {
+            if (!pageNumbers) return;
+            const maxVisiblePages = window.matchMedia('(max-width: 600px)').matches ? 3 : 5;
+            let visiblePages;
+            if (totalPages <= maxVisiblePages) {
+                visiblePages = Array.from({ length: totalPages }, (_, index) => index + 1);
+            } else if (maxVisiblePages === 3) {
+                visiblePages = [...new Set([1, currentPage, totalPages])].sort((a, b) => a - b);
+            } else {
+                visiblePages = [...new Set([1, currentPage - 1, currentPage, currentPage + 1, totalPages])]
+                    .filter((page) => page >= 1 && page <= totalPages)
+                    .sort((a, b) => a - b);
+            }
+
+            const controls = [];
+            let previous = 0;
+            visiblePages.forEach((page) => {
+                if (page - previous > 1) {
+                    const ellipsis = element('span', 'admin-page-ellipsis', '…');
+                    ellipsis.setAttribute('aria-hidden', 'true');
+                    controls.push(ellipsis);
+                }
+                const button = element('button', null, String(page));
+                button.type = 'button';
+                button.dataset.page = String(page);
+                button.setAttribute('aria-label', `Página ${page}`);
+                if (page === currentPage) button.setAttribute('aria-current', 'page');
+                controls.push(button);
+                previous = page;
+            });
+            pageNumbers.replaceChildren(...controls);
+        };
+
+        const render = (animateRows = false) => {
             const query = search.value.trim().toLocaleLowerCase();
             const mode = filter.value;
             const filtered = books.filter((book) => {
@@ -65,8 +112,15 @@
                     && (mode !== 'without-activity' || !hasActivity);
             });
 
+            filteredCount = filtered.length;
+            const totalPages = Math.max(1, Math.ceil(filtered.length / pageSize));
+            currentPage = Math.min(currentPage, totalPages);
+            const firstIndex = filtered.length ? (currentPage - 1) * pageSize : 0;
+            const lastIndex = Math.min(firstIndex + pageSize, filtered.length);
+            const visibleBooks = filtered.slice(firstIndex, lastIndex);
+
             rows.replaceChildren();
-            filtered.forEach((book, index) => {
+            visibleBooks.forEach((book, index) => {
                 const row = element('div', index % 2 === 0 ? 'fila-de-libro' : 'fila-de-libro2');
                 const identity = element('div', 'identificacin-del-libro');
                 const cover = book.portada_url
@@ -123,14 +177,54 @@
                 ));
                 row.append(actions);
                 rows.append(row);
+                if (animateRows && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                    row.animate([
+                        { opacity: 0, transform: 'translateY(4px)' },
+                        { opacity: 1, transform: 'translateY(0)' }
+                    ], { duration: 160, easing: 'ease-out' });
+                }
             });
+
+            if (pagination) {
+                pagination.hidden = filtered.length <= pageSize;
+                if (paginationRange) {
+                    paginationRange.textContent = `Mostrando ${filtered.length ? firstIndex + 1 : 0}–${lastIndex} de ${filtered.length} libros`;
+                }
+                if (previousPage) previousPage.disabled = currentPage === 1;
+                if (nextPage) nextPage.disabled = currentPage === totalPages;
+                renderPageNumbers(totalPages);
+            }
 
             empty.hidden = filtered.length !== 0;
             if (window.lucide) window.lucide.createIcons({ attrs: { 'aria-hidden': 'true' } });
         };
 
-        search.addEventListener('input', render);
-        filter.addEventListener('change', render);
+        search.addEventListener('input', () => { currentPage = 1; render(); });
+        filter.addEventListener('change', () => { currentPage = 1; render(); });
+
+        previousPage?.addEventListener('click', () => {
+            if (currentPage > 1) { currentPage -= 1; render(true); }
+        });
+        nextPage?.addEventListener('click', () => {
+            const totalPages = Math.ceil(filteredCount / pageSize);
+            if (currentPage < totalPages) { currentPage += 1; render(true); }
+        });
+        pageNumbers?.addEventListener('click', (event) => {
+            const button = event.target.closest('button[data-page]');
+            if (!button) return;
+            currentPage = Number(button.dataset.page);
+            render(true);
+            pageNumbers.querySelector(`[data-page="${currentPage}"]`)?.focus();
+        });
+
+        window.addEventListener('resize', () => {
+            const nextPageSize = getPageSize();
+            if (nextPageSize !== pageSize) {
+                pageSize = nextPageSize;
+                currentPage = 1;
+                render();
+            }
+        });
 
         window.api.catalog.list()
             .then((booksResult) => {
@@ -144,6 +238,7 @@
                 app.querySelector('#books-without-activity-count').textContent = String(
                     books.length - activityBooks.length
                 );
+                pageSize = getPageSize();
                 render();
                 if (params.get('saved') === '1') showMessage('Los cambios de la actividad se guardaron correctamente.');
             })

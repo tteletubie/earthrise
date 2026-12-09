@@ -761,13 +761,54 @@ input {
     color: #728078;
 }
 
-.gestin-del-catlogo .pginas {
+ .gestin-del-catlogo .pginas {
     overflow: hidden;
     display: flex;
-    align-items: flex-start;
+    align-items: center;
     gap: 8px;
     font-size: 15px;
     color: #285344;
+}
+
+.gestin-del-catlogo .paginacin-de-la-tabla button {
+    border: 0;
+    color: inherit;
+    cursor: pointer;
+    font: inherit;
+}
+
+.gestin-del-catlogo .paginacin-de-la-tabla button:disabled {
+    cursor: default;
+    opacity: 0.45;
+}
+
+.gestin-del-catlogo .admin-page-numbers {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.gestin-del-catlogo .admin-page-numbers button {
+    min-width: 34px;
+    height: 34px;
+    border-radius: 6px;
+    background: transparent;
+}
+
+.gestin-del-catlogo .admin-page-numbers button[aria-current="page"] {
+    background: #285344;
+    color: #fffefa;
+}
+
+.gestin-del-catlogo .admin-page-numbers button:not([aria-current="page"]):hover,
+.gestin-del-catlogo .pginas .botn16:not(:disabled):hover {
+    background: #edf1e9;
+}
+
+.gestin-del-catlogo .admin-page-ellipsis {
+    display: inline-flex;
+    align-items: center;
+    padding: 0 2px;
 }
 
 .gestin-del-catlogo .botn15 {
@@ -902,6 +943,42 @@ input {
     .gestin-del-catlogo .campo3 {
         flex: 1 1 160px;
         width: auto;
+    }
+
+    .gestin-del-catlogo .paginacin-de-la-tabla {
+        height: auto;
+        min-height: 58px;
+        flex-wrap: wrap;
+        gap: 10px;
+        padding-block: 10px;
+    }
+}
+
+@media (max-width: 600px) {
+    .gestin-del-catlogo .paginacin-de-la-tabla {
+        justify-content: center;
+    }
+
+    #book-pagination-range,
+    #activity-pagination-range {
+        flex-basis: 100%;
+        text-align: center;
+    }
+
+    .gestin-del-catlogo .pginas {
+        width: 100%;
+        justify-content: center;
+        gap: 5px;
+    }
+
+    .gestin-del-catlogo .pginas .botn16 {
+        min-width: 0;
+        padding-inline: 8px;
+        font-size: 13px;
+    }
+
+    .gestin-del-catlogo .admin-page-numbers {
+        gap: 3px;
     }
 }
 
