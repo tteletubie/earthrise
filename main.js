@@ -11,6 +11,12 @@ const registerCatalogController = require('./controllers/catalogController');
 const UserModel = require('./models/userModel');
 const SettingsModel = require('./models/settingsModel');
 const CatalogModel = require('./models/catalogModel');
+const neuralVoice = require('./services/speech/neuralVoice');
+
+// Narrator engine: 'neural' (offline Piper voices in assets/voices) or 'legacy' (system voice, then eSpeak NG).
+// If the neural engine fails or its model files are missing, narration falls back to 'legacy' on its own.
+// The EARTHRISE_VOICE_ENGINE environment variable overrides this value without editing code.
+const VOICE_ENGINE = process.env.EARTHRISE_VOICE_ENGINE || 'neural';
 
 if (process.platform === 'darwin') {
   Menu.setApplicationMenu(Menu.buildFromTemplate([
@@ -258,6 +264,10 @@ $synth.Dispose()
 }
 
 ipcMain.handle('speech:voices', async () => {
+  if (VOICE_ENGINE === 'neural' && neuralVoice.isAvailable()) {
+    return neuralVoice.VOICE_NAMES.map((voice) => ({ ...voice, engine: 'Neuronal' }));
+  }
+
   const voices = [];
   if (process.platform === 'linux') {
     const rhvoiceClient = await new Promise((resolve) => execFile('sh', ['-c', 'command -v RHVoice-test || command -v rhvoice-test'], (error, stdout) => resolve(error ? null : stdout.trim())));
@@ -277,39 +287,52 @@ ipcMain.handle('speech:voices', async () => {
   return voices;
 });
 
+async function synthesizeWithLegacyEngine(data, text, profile, speed) {
+  const nativeWav = await synthesizeWithNativeVoice(text, profile, speed);
+  if (nativeWav) return { success: true, wavBase64: nativeWav.toString('base64') };
+
+  const worker = await getEspeakWorker();
+  const profiles = {
+    female: { variant: 'f3', pitch: 55, rate: 50, range: 45 },
+    male: { variant: 'm3', pitch: 38, range: 50 },
+    mysterious: { variant: 'f2', pitch: 30, range: 58 },
+    horror: { variant: 'm3', pitch: 18, range: 72 }
+  };
+  const profileSettings = profiles[profile] || profiles.female;
+  const rate = Math.round((profileSettings.rate || 48) * speed);
+  worker.set_voice('es-419', profileSettings.variant, profileSettings.pitch, rate, profileSettings.range);
+  const wordsPerMinute = Math.round(145 * speed);
+  worker.set_rate(Math.max(90, Math.min(220, wordsPerMinute)));
+
+  const chunks = [];
+  await new Promise((resolve, reject) => {
+    worker.synthesize(String(data?.text || ''), (audio) => {
+      if (audio.length) chunks.push(audio);
+      else resolve();
+      return false;
+    });
+  });
+
+  const wav = pcmToWav(chunks, worker.get_samplerate());
+  return { success: true, wavBase64: wav.toString('base64') };
+}
+
 ipcMain.handle('speech:synthesize', async (event, data) => {
   try {
     const text = String(data?.text || '').trim();
     const profile = String(data?.profile || 'female');
     const speed = Math.max(0.75, Math.min(1.5, Number(data?.speed) || 1));
 
-    const nativeWav = await synthesizeWithNativeVoice(text, profile, speed);
-    if (nativeWav) return { success: true, wavBase64: nativeWav.toString('base64') };
+    if (VOICE_ENGINE === 'neural') {
+      try {
+        const wav = await neuralVoice.synthesize(text, profile, speed);
+        return { success: true, wavBase64: wav.toString('base64') };
+      } catch (error) {
+        console.warn('[voz] El motor neuronal falló; se usa el motor anterior:', error.message);
+      }
+    }
 
-    const worker = await getEspeakWorker();
-    const profiles = {
-      female: { variant: 'f3', pitch: 55, rate: 50, range: 45 },
-      male: { variant: 'm3', pitch: 38, range: 50 },
-      mysterious: { variant: 'f2', pitch: 30, range: 58 },
-      horror: { variant: 'm3', pitch: 18, range: 72 }
-    };
-    const profileSettings = profiles[profile] || profiles.female;
-    const rate = Math.round((profileSettings.rate || 48) * speed);
-    worker.set_voice('es-419', profileSettings.variant, profileSettings.pitch, rate, profileSettings.range);
-    const wordsPerMinute = Math.round(145 * speed);
-    worker.set_rate(Math.max(90, Math.min(220, wordsPerMinute)));
-
-    const chunks = [];
-    await new Promise((resolve, reject) => {
-      worker.synthesize(String(data?.text || ''), (audio) => {
-        if (audio.length) chunks.push(audio);
-        else resolve();
-        return false;
-      });
-    });
-
-    const wav = pcmToWav(chunks, worker.get_samplerate());
-    return { success: true, wavBase64: wav.toString('base64') };
+    return await synthesizeWithLegacyEngine(data, text, profile, speed);
   } catch (error) {
     return { success: false, error: error.message || 'No se pudo generar la voz local.' };
   }
@@ -404,6 +427,10 @@ app.whenReady().then(() => {
       createWindow();
     }
   });
+});
+
+app.on('will-quit', () => {
+  neuralVoice.stop();
 });
 
 app.on('window-all-closed', () => {
