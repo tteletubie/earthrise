@@ -33,8 +33,10 @@
 
         let narrationQueue = [];
         let narrationIndex = 0;
+        let narrationRequestId = 0;
 
         function stopNarration() {
+            narrationRequestId += 1;
             if (narrationAudio) {
                 narrationAudio.pause();
                 narrationAudio.currentTime = 0;
@@ -48,6 +50,7 @@
             narrationAudio = null;
             app.querySelectorAll('.lector-texto.is-narrating').forEach((element) => element.classList.remove('is-narrating'));
             if (playButton) {
+                playButton.disabled = false;
                 playButton.classList.remove('is-playing');
                 playButton.innerHTML = '<i data-lucide="play" aria-hidden="true"></i><span>Escuchar página</span>';
                 window.lucide?.createIcons();
@@ -78,6 +81,7 @@
             }
 
             stopNarration();
+            const requestId = narrationRequestId;
             textElement.classList.add('is-narrating');
             if (playButton) {
                 playButton.disabled = true;
@@ -90,6 +94,9 @@
                 profile: profileSelect?.value || 'female',
                 speed: Number(speedSelect?.value || 1)
             });
+
+            // The page changed or narration was stopped while the voice was being prepared.
+            if (requestId !== narrationRequestId) return;
 
             if (playButton) playButton.disabled = false;
             if (!result?.success) {
