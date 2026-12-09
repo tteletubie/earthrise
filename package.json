@@ -29,6 +29,7 @@
     "electron-fix": "^1.1.7",
     "lucide": "^1.68.0",
     "nunjucks": "^3.2.4",
+    "sherpa-onnx-node": "1.13.8",
     "yauzl": "^3.4.0",
     "yazl": "^3.3.1"
   },
