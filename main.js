@@ -380,6 +380,39 @@ ipcMain.handle('templates:render', async (event, templateName, bookId, mode, act
     ].includes(templateName)) {
       context.libro = CatalogModel.getBook(bookId, activityId);
     }
+
+    const adminHref = shell.breadcrumbParentHref || '#admin';
+    const bookHref = `#book?bookId=${encodeURIComponent(bookId)}`;
+    if (templateName === 'book_detail/book_detail.njk') {
+      shell.breadcrumbItems = [
+        { label: 'Biblioteca escolar', href: '#home' },
+        { label: 'Detalle del libro' }
+      ];
+    } else if (templateName === 'reading_session/reading_session.html') {
+      shell.breadcrumbItems = [
+        { label: 'Biblioteca escolar', href: '#home' },
+        { label: 'Detalle del libro', href: bookHref },
+        { label: 'Ver actividad' }
+      ];
+    } else if (templateName === 'admin/activity_form/activity_form.html') {
+      const activityMode = mode === 'activity';
+      shell.breadcrumbItems = [
+        { label: 'Administración', href: adminHref },
+        {
+          label: activityMode ? 'Actividades' : 'Libros',
+          href: activityMode ? '#activities-admin' : '#books-admin'
+        },
+        { label: activityMode ? 'Editar actividad' : 'Editar libro' }
+      ];
+    } else {
+      shell.breadcrumbItems = [
+        ...(shell.breadcrumbParent
+          ? [{ label: shell.breadcrumbParent, href: shell.breadcrumbParentHref }]
+          : []),
+        { label: shell.breadcrumbCurrent }
+      ];
+    }
+
     const html = nunjucks.render(templateName, {
       ...context
     });

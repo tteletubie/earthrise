@@ -30,7 +30,12 @@
             }
         });
 
-        app.querySelector('#exitActivity')?.addEventListener('click', returnToBook);
+        const returnToActivity = () => {
+            const bookId = encodeURIComponent(params.get('bookId'));
+            const activityId = params.get('activityId');
+            navigate(`#reading-session?bookId=${bookId}${activityId ? `&activityId=${encodeURIComponent(activityId)}` : ''}`);
+        };
+        app.querySelector('#exitActivity')?.addEventListener('click', returnToActivity);
 
         const matchingGame = app.querySelector('[data-matching-game]');
         if (matchingGame) {

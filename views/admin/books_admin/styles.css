@@ -345,6 +345,11 @@ input {
     color: #263d34;
 }
 
+.gestin-del-catlogo.books-admin-page,
+.gestin-del-catlogo.activities-admin-page {
+    height: auto;
+}
+
 .gestin-del-catlogo .encabezado {
     align-self: stretch;
     overflow: hidden;
@@ -980,6 +985,11 @@ input {
     .gestin-del-catlogo .admin-page-numbers {
         gap: 3px;
     }
+}
+
+#app > .app-layout > main.rea-de-trabajo:has(> .gestin-del-catlogo) {
+    overflow-x: hidden;
+    overflow-y: auto;
 }
 
 #app > .app-layout > main.rea-de-trabajo:has(> .gestin-del-catlogo),

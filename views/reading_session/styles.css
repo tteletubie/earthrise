@@ -153,7 +153,7 @@
 .actividad-de-comprensin .acciones-de-actividad{
     overflow: hidden;
     display: flex;
-    align-items: flex-start;
+    align-items: center;
     gap: 12px;
     font-size: 15px;
     color: #285344;
@@ -172,7 +172,6 @@
     padding: 0px 18px;
     gap: 8px;
     cursor: pointer;
-    border: 0;
     font-family: inherit;
 }
 
@@ -217,6 +216,7 @@
 .actividad-de-comprensin .actividad-y-gua-docente{
     align-self: stretch;
     flex: 1;
+    min-height: 0;
     overflow: hidden;
     display: flex;
     align-items: flex-start;
@@ -822,4 +822,36 @@
     .actividad-de-comprensin .informacin-de-sesin{
         height: 34px;
     }
+}
+
+#app > .app-layout > main.rea-de-trabajo:has(> .actividad-de-comprensin){
+    overflow-x: hidden;
+    overflow-y: auto;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+}
+
+#app > .app-layout > main.rea-de-trabajo:has(> .actividad-de-comprensin)::-webkit-scrollbar{
+    display: none;
+}
+
+.actividad-de-comprensin{
+    height: auto;
+    min-height: calc(100vh - 74px);
+    overflow: visible;
+    display: flex;
+}
+
+.actividad-de-comprensin .actividad-y-gua-docente{
+    flex: 0 0 auto;
+    overflow: visible;
+}
+
+.actividad-de-comprensin .preguntas-para-el-grupo{
+    flex: 1 1 auto;
+    overflow: visible;
+}
+
+.actividad-de-comprensin .controles-del-maestro{
+    overflow: visible;
 }

@@ -268,11 +268,16 @@
 {% macro navbar(shell) %}
 <header class="barra-superior">
     <nav class="breadcrumb" aria-label="Ruta de navegación">
-        {% if shell.breadcrumbParent %}
-        <a class="breadcrumb-parent" href="{{ shell.breadcrumbParentHref }}">{{ shell.breadcrumbParent }}</a>
+        {% for item in shell.breadcrumbItems %}
+        {% if not loop.first %}
         <span class="breadcrumb-separator" aria-hidden="true">/</span>
         {% endif %}
-        <span class="breadcrumb-current" aria-current="page">{{ shell.breadcrumbCurrent }}</span>
+        {% if item.href %}
+        <a class="breadcrumb-parent" href="{{ item.href }}">{{ item.label }}</a>
+        {% else %}
+        <span class="breadcrumb-current" aria-current="page">{{ item.label }}</span>
+        {% endif %}
+        {% endfor %}
     </nav>
 </header>
 {% endmacro %}
