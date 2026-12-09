@@ -18,18 +18,18 @@
       "questions": [
         {
           "prompt": "¿Por qué Camilo tenía miedo?",
-          "answer": null,
+          "answer": "Camilo tenía miedo a la oscuridad.",
           "type": "recordar"
         },
         {
           "prompt": "¿Qué hizo Juana?",
-          "answer": null,
+          "answer": "Juana se acercó al monstruo, le pidió que se fuera y le ofreció una cobija para dormir en otra parte.",
           "type": "recordar"
         },
         {
           "prompt": "¿A quién le dirías si tienes miedo?",
-          "answer": null,
-          "type": "recordar"
+          "answer": "Respuesta abierta; puede mencionar a una persona adulta o de confianza que pueda escuchar y ayudar.",
+          "type": "conectar"
         }
       ]
     },
@@ -75,6 +75,31 @@
           "type": "conectar"
         }
       ]
+    },
+    {
+      "title": "Memorama de miedo y cuidado",
+      "instructions": "Encuentren las parejas y expliquen cómo cada personaje o acción se relaciona con el cuidado en la historia.",
+      "minutes": 8,
+      "type": "memorama",
+      "content": [
+        {
+          "frente": "Camilo",
+          "reverso": "Tiene miedo a la oscuridad"
+        },
+        {
+          "frente": "Juana",
+          "reverso": "Ayuda con valentía a su hermano"
+        },
+        {
+          "frente": "Monstruo de estambre",
+          "reverso": "Recibe una cobija para dormir en otra parte"
+        },
+        {
+          "frente": "Contar que sentimos miedo",
+          "reverso": "Permite que alguien pueda ayudarnos"
+        }
+      ],
+      "questions": []
     }
   ],
   "pages": [

@@ -18,8 +18,8 @@
       "questions": [
         {
           "prompt": "¿A qué isla llegaría el pirata y qué encontraría?",
-          "answer": null,
-          "type": "recordar"
+          "answer": "Respuesta abierta; pueden imaginar una isla y un hallazgo, y explicar cómo se relacionan con las aventuras o los nuevos amigos del pirata.",
+          "type": "conectar"
         }
       ]
     },
@@ -60,6 +60,31 @@
           "type": "comprender"
         }
       ]
+    },
+    {
+      "title": "Pistas y deseos del pirata",
+      "instructions": "Encuentren las pistas de la historia y relacionen cada objeto o deseo con lo que podría buscar el pirata.",
+      "minutes": 8,
+      "type": "memorama",
+      "content": [
+        {
+          "frente": "Monedas de oro",
+          "reverso": "Un tesoro"
+        },
+        {
+          "frente": "Un barco",
+          "reverso": "Recorrer los mares"
+        },
+        {
+          "frente": "Muchos libros",
+          "reverso": "Leer y aprender"
+        },
+        {
+          "frente": "Nuevos amigos",
+          "reverso": "Compartir aventuras"
+        }
+      ],
+      "questions": []
     }
   ],
   "pages": [

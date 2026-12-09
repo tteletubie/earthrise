@@ -18,8 +18,13 @@
       "questions": [
         {
           "prompt": "¿Crees qué era mucho o poco lo que pidió Sissa?",
-          "answer": null,
-          "type": "recordar"
+          "answer": "Al principio parecía poco, pero la cantidad se duplicaba en cada casilla y el total era mayor que todo el trigo del reino.",
+          "type": "comprender"
+        },
+        {
+          "prompt": "¿Por qué el rey pensó que la petición era pequeña?",
+          "answer": "Porque Sissa pidió solo un grano en la primera casilla y el rey no imaginó cuánto crecería al duplicarse.",
+          "type": "comprender"
         }
       ]
     },

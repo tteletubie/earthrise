@@ -18,7 +18,7 @@
       "questions": [
         {
           "prompt": "¿Qué animales crees que tiene mezclados un alebrije?",
-          "answer": null,
+          "answer": "Respuesta abierta; el texto explica que un alebrije puede mezclar rasgos de varios animales reales o imaginarios.",
           "type": "recordar"
         }
       ]

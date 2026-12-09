@@ -18,7 +18,12 @@
       "questions": [
         {
           "prompt": "¿Qué aprendiste hoy sobre el árbol de chicle?",
-          "answer": null,
+          "answer": "Respuesta abierta; puede mencionar que el chicle se obtiene de la resina del chicozapote y que los chicleros la hierven para formar una masa.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Qué hacen los chicleros con el líquido blanco que recolectan?",
+          "answer": "Lo hierven hasta obtener una masa que después se utiliza para fabricar chicle.",
           "type": "recordar"
         }
       ]

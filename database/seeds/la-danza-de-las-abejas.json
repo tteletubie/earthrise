@@ -18,8 +18,13 @@
       "questions": [
         {
           "prompt": "¿Cómo avisan las abejas dónde hay comida?",
-          "answer": null,
+          "answer": "Bailan en círculos si la comida está cerca y dibujan un ocho si está lejos; la posición del sol indica la dirección.",
           "type": "recordar"
+        },
+        {
+          "prompt": "¿Qué diferencia hay entre el baile en círculos y el baile en ocho?",
+          "answer": "Los círculos indican que el alimento está cerca; el ocho indica que está lejos.",
+          "type": "comprender"
         }
       ]
     },

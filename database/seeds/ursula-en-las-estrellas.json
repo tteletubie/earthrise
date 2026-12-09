@@ -18,13 +18,13 @@
       "questions": [
         {
           "prompt": "¿Qué le diría Úrsula a la estrella?",
-          "answer": null,
-          "type": "recordar"
+          "answer": "Respuesta abierta; Úrsula podría agradecerle la invitación y contarle que quiere conocer más del universo.",
+          "type": "conectar"
         },
         {
           "prompt": "¿Y la estrella a Úrsula?",
-          "answer": null,
-          "type": "recordar"
+          "answer": "Respuesta abierta; la estrella podría contarle sobre las constelaciones y galaxias, e invitarla a seguir explorando.",
+          "type": "conectar"
         }
       ]
     },
@@ -65,6 +65,31 @@
           "type": "conectar"
         }
       ]
+    },
+    {
+      "title": "Palabras del universo",
+      "instructions": "Relacionen cada palabra o elemento con la pista que aparece en la aventura de Úrsula.",
+      "minutes": 8,
+      "type": "vocabulario",
+      "content": [
+        {
+          "frente": "Constelación",
+          "reverso": "Grupo de estrellas que forma figuras en el cielo"
+        },
+        {
+          "frente": "Galaxia",
+          "reverso": "Conjunto enorme de estrellas y otros cuerpos del universo"
+        },
+        {
+          "frente": "Agujero negro",
+          "reverso": "Lugar misterioso del espacio que Úrsula se acerca a explorar"
+        },
+        {
+          "frente": "Frasco de estrellas",
+          "reverso": "Regalo que Úrsula quiere compartir con sus amigas"
+        }
+      ],
+      "questions": []
     }
   ],
   "pages": [

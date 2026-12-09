@@ -18,8 +18,13 @@
       "questions": [
         {
           "prompt": "¿Cómo cambiarías el final?",
-          "answer": null,
-          "type": "recordar"
+          "answer": "Respuesta abierta; puede inventar un desenlace y explicar qué haría el hombre con el sombrero después de divertir a los niños.",
+          "type": "conectar"
+        },
+        {
+          "prompt": "¿Qué cambiarías para que el sombrero ayudara a alguien de otra manera?",
+          "answer": "Respuesta abierta; debe proponer un uso nuevo para la magia del sombrero y explicar a quién ayudaría.",
+          "type": "conectar"
         }
       ]
     },

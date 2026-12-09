@@ -17,13 +17,13 @@
       "content": [],
       "questions": [
         {
-          "prompt": "¿Les gusta a las dos?",
-          "answer": null,
+          "prompt": "¿Qué cosas les gustan a la narradora y a Emi?",
+          "answer": "A las dos les gustan las brujas, las hadas y girar hasta marearse.",
           "type": "recordar"
         },
         {
           "prompt": "¿En qué es diferente?",
-          "answer": null,
+          "answer": "Les gustan deportes distintos: a una le gusta la natación y a la otra el fútbol.",
           "type": "recordar"
         }
       ]

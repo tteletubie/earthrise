@@ -17,9 +17,9 @@
       "content": [],
       "questions": [
         {
-          "prompt": "¿Qué sientes cuando llueve",
-          "answer": null,
-          "type": "recordar"
+          "prompt": "¿Qué sientes cuando llueve?",
+          "answer": "Respuesta abierta; puede describir una sensación o un sonido y relacionarlo con la pausa para escuchar la lluvia.",
+          "type": "conectar"
         }
       ]
     },

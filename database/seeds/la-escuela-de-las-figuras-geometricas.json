@@ -18,8 +18,13 @@
       "questions": [
         {
           "prompt": "¿Cómo se sintió círculo?",
-          "answer": "¿Y las otras figuras?",
+          "answer": "Círculo se sintió triste y solo porque las otras figuras no querían jugar con él por ser diferente.",
           "type": "recordar"
+        },
+        {
+          "prompt": "¿Qué lograron hacer las figuras cuando trabajaron juntas?",
+          "answer": "Combinaron círculos, cuadrados, triángulos y rectángulos para crear una cara y un cohete.",
+          "type": "comprender"
         }
       ]
     },
