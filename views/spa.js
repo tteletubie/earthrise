@@ -77,6 +77,7 @@
 
   function showError(message) {
     app.querySelector('.spa-route-error')?.remove();
+    app.querySelector('.startup-skeleton')?.remove();
     const error = document.createElement('div');
     error.className = 'spa-route-error';
     error.setAttribute('role', 'alert');

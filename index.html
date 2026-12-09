@@ -7,7 +7,52 @@
     <link rel="stylesheet" href="views/spa.css">
   </head>
   <body>
-    <div id="app" aria-live="polite"></div>
+    <div id="app" aria-busy="true">
+      <div class="startup-skeleton" role="status" aria-label="Cargando EarthRise">
+        <aside class="startup-skeleton-sidebar" aria-hidden="true">
+          <div class="startup-skeleton-brand">
+            <span class="startup-skeleton-block startup-skeleton-brand-icon"></span>
+            <span class="startup-skeleton-lines">
+              <span class="startup-skeleton-block startup-skeleton-line startup-skeleton-line-medium"></span>
+              <span class="startup-skeleton-block startup-skeleton-line startup-skeleton-line-short"></span>
+            </span>
+          </div>
+          <span class="startup-skeleton-block startup-skeleton-line startup-skeleton-line-short"></span>
+          <span class="startup-skeleton-block startup-skeleton-nav"></span>
+          <span class="startup-skeleton-block startup-skeleton-nav"></span>
+          <span class="startup-skeleton-block startup-skeleton-nav startup-skeleton-nav-active"></span>
+          <span class="startup-skeleton-block startup-skeleton-panel"></span>
+          <span class="startup-skeleton-block startup-skeleton-panel startup-skeleton-panel-small"></span>
+          <span class="startup-skeleton-block startup-skeleton-profile"></span>
+        </aside>
+        <main class="startup-skeleton-main" aria-hidden="true">
+          <header class="startup-skeleton-topbar">
+            <span class="startup-skeleton-block startup-skeleton-line startup-skeleton-line-medium"></span>
+            <span class="startup-skeleton-block startup-skeleton-line startup-skeleton-line-short"></span>
+          </header>
+          <section class="startup-skeleton-content">
+            <div class="startup-skeleton-heading">
+              <span class="startup-skeleton-block startup-skeleton-title"></span>
+              <span class="startup-skeleton-block startup-skeleton-line startup-skeleton-line-wide"></span>
+            </div>
+            <div class="startup-skeleton-summary">
+              <span class="startup-skeleton-block startup-skeleton-card"></span>
+              <span class="startup-skeleton-block startup-skeleton-card"></span>
+              <span class="startup-skeleton-block startup-skeleton-card"></span>
+            </div>
+            <span class="startup-skeleton-block startup-skeleton-filter"></span>
+            <div class="startup-skeleton-table">
+              <span class="startup-skeleton-block startup-skeleton-table-heading"></span>
+              <span class="startup-skeleton-block startup-skeleton-table-row"></span>
+              <span class="startup-skeleton-block startup-skeleton-table-row"></span>
+              <span class="startup-skeleton-block startup-skeleton-table-row"></span>
+              <span class="startup-skeleton-block startup-skeleton-table-row"></span>
+              <span class="startup-skeleton-block startup-skeleton-table-row"></span>
+            </div>
+          </section>
+        </main>
+      </div>
+    </div>
     <script src="node_modules/lucide/dist/umd/lucide.min.js"></script>
     <script src="controllers/homeController.js"></script>
     <script src="controllers/settingsViewController.js"></script>
