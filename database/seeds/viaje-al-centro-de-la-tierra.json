@@ -49,5 +49,48 @@
       "image": "page-10.jpg",
       "text": "Los tres viajeros regresaron a Hamburgo, donde fueron recibidos como héroes. El profesor Lidenbrock se volvió famoso, Axel se casó con su novia Graüben y Hans volvió tranquilamente a Islandia.\n\nJulio Verne publicó esta novela en 1864. Hoy sabemos que el centro de la Tierra está formado por metal muy caliente y que nadie podría viajar hasta él, pero esta historia sigue despertando la curiosidad de los lectores por conocer el interior de nuestro planeta."
     }
+  ],
+  "activities": [
+    {
+      "title": "Palabras para viajar al centro de la Tierra",
+      "instructions": "Después de leer el cuento, invite a los alumnos a relacionar cada palabra con su significado y a localizar en la historia el momento en que aparece. Al terminar, pídales que dibujen el corte de un volcán, señalen sus partes con las palabras aprendidas y expliquen cómo salieron los viajeros por el volcán Stromboli.",
+      "minutes": 15,
+      "type": "vocabulario",
+      "content": [
+        {
+          "frente": "Cráter",
+          "reverso": "Abertura en la parte alta de un volcán por donde salen la lava, los gases y las cenizas."
+        },
+        {
+          "frente": "Chimenea volcánica",
+          "reverso": "Conducto dentro del volcán por donde sube el magma desde el interior de la Tierra."
+        },
+        {
+          "frente": "Magma",
+          "reverso": "Roca fundida muy caliente que se encuentra bajo la superficie terrestre."
+        },
+        {
+          "frente": "Lava",
+          "reverso": "Magma que sale a la superficie durante una erupción."
+        },
+        {
+          "frente": "Erupción",
+          "reverso": "Momento en que un volcán expulsa lava, gases y cenizas."
+        },
+        {
+          "frente": "Fósil",
+          "reverso": "Resto o huella de un ser vivo muy antiguo que se conserva en las rocas."
+        },
+        {
+          "frente": "Mineral",
+          "reverso": "Sustancia natural sólida que forma las rocas, como el cuarzo o el hierro."
+        },
+        {
+          "frente": "Runas",
+          "reverso": "Letras de un antiguo alfabeto usado en el norte de Europa, como las del pergamino de Saknussemm."
+        }
+      ],
+      "questions": []
+    }
   ]
 }

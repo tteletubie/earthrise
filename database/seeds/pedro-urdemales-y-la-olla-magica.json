@@ -41,5 +41,51 @@
       "image": "page-08.jpg",
       "text": "Esa misma tarde, Pedro repartió las monedas de plata entre los campesinos, y cada uno recibió por fin el pago de su trabajo. Pedro Urdemales siguió su camino con su sombrero roto, buscando nuevas aventuras.\n\nDicen que por eso, cuando alguien convence a otro con pura labia, en muchos pueblos todavía se escucha: «Ese es más listo que Pedro Urdemales»."
     }
+  ],
+  "activities": [
+    {
+      "title": "Las palabras de Pedro Urdemales",
+      "instructions": "Después de leer el cuento, invite a los alumnos a responder las preguntas de manera individual y posteriormente compartir algunas respuestas con sus compañeros. Motívelos a regresar al texto para identificar cómo usa Pedro las palabras para convencer a los demás y a reflexionar sobre la diferencia entre el ingenio y el engaño.",
+      "minutes": 15,
+      "type": "conversacion",
+      "content": [],
+      "questions": [
+        {
+          "prompt": "¿Por qué estaban enojados los campesinos al terminar la cosecha?",
+          "answer": "Porque don Ambrosio se negó a pagarles su trabajo con el pretexto de que el maíz había salido pequeño.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Qué hizo Pedro para que pareciera que la olla hervía sin fuego?",
+          "answer": "Calentó los frijoles en una fogata, escondió las brasas bajo la tierra, puso la olla encima y la cubrió con hojas secas.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Por qué crees que Pedro inventó unos versos y dijo que la olla obedecía solo a quien sabía «hablarle bonito»?",
+          "answer": "Porque las palabras solemnes hacían más creíble el engaño y le daban una excusa para cuando la olla no funcionara con el patrón.",
+          "type": "comprender"
+        },
+        {
+          "prompt": "¿Qué quiso decir Pedro con la frase «usted solo sabe decir no les pago»?",
+          "answer": "Que el patrón usaba las palabras para negarles a los demás lo que era justo y que por eso no sabía hablar con el corazón.",
+          "type": "comprender"
+        },
+        {
+          "prompt": "¿Qué rasgo del carácter de don Ambrosio permitió que Pedro lo engañara?",
+          "answer": "Su codicia, porque pensó en todo lo que ahorraría y no se detuvo a pensar si la olla era real.",
+          "type": "comprender"
+        },
+        {
+          "prompt": "Pedro consiguió justicia para los campesinos, pero lo hizo con un engaño. ¿Qué opinas de su forma de actuar? ¿Qué otra solución pudo haber buscado?",
+          "answer": "Ejemplo: Me parece ingenioso, pero engañar no siempre es correcto; pudo reunir a los campesinos para reclamar juntos o pedir ayuda a una autoridad.",
+          "type": "conectar"
+        },
+        {
+          "prompt": "¿Recuerdas una situación en la que las palabras de alguien te convencieron de algo? ¿Cómo podemos darnos cuenta cuando alguien intenta convencernos con pura labia?",
+          "answer": "Ejemplo: Un anuncio me convenció de comprar un juguete que no era como decía. Podemos hacer preguntas, comprobar la información y pensar antes de decidir.",
+          "type": "conectar"
+        }
+      ]
+    }
   ]
 }

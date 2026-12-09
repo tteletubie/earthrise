@@ -49,5 +49,56 @@
       "image": "page-10.jpg",
       "text": "Entonces, en el cielo, Dios le pidió a uno de sus ángeles: —Tráeme las dos cosas más valiosas de la ciudad. El ángel le llevó el corazón de plomo y el pájaro sin vida.\n\n—Has elegido bien —dijo—, porque en mi jardín del Paraíso esta golondrina cantará por siempre, y en mi ciudad de oro el Príncipe Feliz será feliz de verdad. Así, quienes lo dieron todo por los demás fueron por fin recompensados."
     }
+  ],
+  "activities": [
+    {
+      "title": "Lo más valioso de la ciudad",
+      "instructions": "Después de leer el cuento, invite a los alumnos a responder las preguntas en parejas y posteriormente compartir sus respuestas con el grupo. Motívelos a regresar al texto para explicar las acciones de los personajes y a reflexionar sobre qué significa ser generoso y empático con las personas que nos rodean.",
+      "minutes": 15,
+      "type": "conversacion",
+      "content": [],
+      "questions": [
+        {
+          "prompt": "¿Cómo era la estatua del Príncipe Feliz al inicio del cuento?",
+          "answer": "Estaba cubierta de hojas de oro, tenía dos zafiros por ojos y un rubí en el puño de su espada.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Por qué lloraba el Príncipe Feliz?",
+          "answer": "Porque desde lo alto de la columna podía ver la pobreza y el sufrimiento de la gente de su ciudad, algo que nunca vio cuando vivía en el palacio.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿A quiénes ayudó el Príncipe con ayuda de la golondrina?",
+          "answer": "A una costurera con su hijo enfermo, a un joven escritor con frío y hambre, a una niña que vendía cerillos y a muchas familias pobres con sus hojas de oro.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Por qué la golondrina se sentía «calientita» aunque hacía frío?",
+          "answer": "Porque había hecho una buena acción; el cuento muestra que ayudar a otros nos llena de satisfacción.",
+          "type": "comprender"
+        },
+        {
+          "prompt": "¿Cómo cambió la golondrina a lo largo de la historia?",
+          "answer": "Al principio solo pensaba en irse a Egipto, pero poco a poco aprendió a preocuparse por los demás y decidió quedarse con el Príncipe por amistad.",
+          "type": "comprender"
+        },
+        {
+          "prompt": "¿Por qué el alcalde y los concejales dejaron de valorar la estatua?",
+          "answer": "Porque solo les importaba su apariencia; cuando perdió el oro y las joyas pensaron que ya no valía nada, sin saber todo el bien que había hecho.",
+          "type": "comprender"
+        },
+        {
+          "prompt": "¿Por qué el ángel eligió el corazón de plomo y el pájaro como las cosas más valiosas de la ciudad? ¿Estás de acuerdo?",
+          "answer": "Porque representaban la generosidad y el amor por los demás. Ejemplo: Estoy de acuerdo, porque lo que hacemos por otros vale más que el oro.",
+          "type": "conectar"
+        },
+        {
+          "prompt": "¿Quiénes necesitan ayuda en tu comunidad y qué podrías dar tú, aunque no sea dinero?",
+          "answer": "Ejemplo: Puedo dar mi tiempo para ayudar a un compañero con la tarea, donar ropa que ya no uso o acompañar a un vecino mayor.",
+          "type": "conectar"
+        }
+      ]
+    }
   ]
 }

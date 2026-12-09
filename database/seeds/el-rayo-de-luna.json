@@ -37,5 +37,51 @@
       "image": "page-07.jpg",
       "text": "Desde aquella noche, Manrique cambió. Ya no soñaba ni buscaba nada. Cuando su madre le hablaba del amor, de la gloria o de la alegría, él respondía con tristeza que todo aquello eran ilusiones, como el rayo de luna.\n\nAsí termina esta leyenda del poeta español Gustavo Adolfo Bécquer, publicada en 1862. Con ella, Bécquer nos invita a pensar en el poder de la imaginación y en la importancia de no perder el contacto con la realidad."
     }
+  ],
+  "activities": [
+    {
+      "title": "La figura blanca",
+      "instructions": "Después de leer la leyenda, invite a los alumnos a responder las preguntas de manera individual y posteriormente compartir algunas respuestas con sus compañeros. Motívelos a identificar los elementos que hacen de este texto una leyenda y a reflexionar sobre el equilibrio entre la imaginación y la realidad.",
+      "minutes": 15,
+      "type": "conversacion",
+      "content": [],
+      "questions": [
+        {
+          "prompt": "¿Cómo era Manrique y qué le gustaba hacer?",
+          "answer": "Era un joven noble y soñador que prefería la soledad, la poesía y caminar junto al río Duero; tenía mucha imaginación.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Qué vio Manrique entre las ruinas del monasterio de los Templarios?",
+          "answer": "Una figura blanca que se movía entre los árboles y que le pareció el vestido de una mujer.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Qué descubrió Manrique cuando por fin alcanzó la figura blanca?",
+          "answer": "Que no era una mujer, sino un rayo de luna que se colaba entre las hojas y se movía con el viento.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Por qué Manrique estaba tan seguro de que la figura era una mujer?",
+          "answer": "Porque su imaginación era muy grande y deseaba tanto encontrar a la mujer ideal que vio lo que quería ver.",
+          "type": "comprender"
+        },
+        {
+          "prompt": "¿Cómo cambió Manrique después de descubrir la verdad?",
+          "answer": "Se volvió triste y desilusionado; pensaba que el amor, la gloria y la alegría eran solo ilusiones, como el rayo de luna.",
+          "type": "comprender"
+        },
+        {
+          "prompt": "¿Alguna vez confundiste algo en la oscuridad con otra cosa? ¿Qué pasó?",
+          "answer": "Ejemplo: Una noche creí que una chamarra colgada era una persona; cuando encendí la luz me di cuenta de que no era nada.",
+          "type": "conectar"
+        },
+        {
+          "prompt": "¿Crees que es bueno soñar e imaginar? ¿Cómo podemos hacerlo sin perder el contacto con la realidad?",
+          "answer": "Ejemplo: Sí, porque la imaginación nos ayuda a crear y a tener metas; podemos soñar y al mismo tiempo comprobar las cosas y platicar con las personas que nos rodean.",
+          "type": "conectar"
+        }
+      ]
+    }
   ]
 }

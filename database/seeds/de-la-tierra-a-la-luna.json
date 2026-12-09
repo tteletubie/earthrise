@@ -45,5 +45,56 @@
       "image": "page-09.jpg",
       "text": "Durante días, nadie supo qué había pasado. Por fin, desde un gran telescopio instalado en las Montañas Rocosas, un astrónomo logró ver el proyectil: no había llegado a la Luna, pero se había convertido en un pequeño satélite que giraba a su alrededor.\n\nAsí termina esta novela de Julio Verne, publicada en 1865, que inspiró a muchos científicos a soñar con viajar al espacio. La aventura de los tres viajeros continúa en otro libro: Alrededor de la Luna."
     }
+  ],
+  "activities": [
+    {
+      "title": "Rumbo a la Luna",
+      "instructions": "Después de leer el cuento, invite a los alumnos a responder las preguntas de manera individual y posteriormente compartir algunas respuestas en equipo. Motívelos a distinguir qué ideas científicas aparecen en la historia y cuáles son imaginación del autor, y a comparar el relato con los viajes espaciales reales.",
+      "minutes": 15,
+      "type": "conversacion",
+      "content": [],
+      "questions": [
+        {
+          "prompt": "¿Qué era el Gun Club y por qué sus miembros estaban aburridos?",
+          "answer": "Era un club de inventores de cañones y armas en Baltimore; estaban aburridos porque, al llegar la paz, ya no tenían nada que inventar.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Por qué el cañón tenía que ser tan grande?",
+          "answer": "Porque el proyectil debía salir a una velocidad enorme, de unos once kilómetros por segundo, para escapar de la gravedad de la Tierra.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Quién era Michel Ardan y qué propuso?",
+          "answer": "Era un aventurero francés que pidió que el proyectil fuera hueco para viajar dentro de él hasta la Luna.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Por qué eligieron Florida para construir el cañón?",
+          "answer": "Porque necesitaban un lugar cercano al ecuador para que la Luna pasara justo por encima del cañón.",
+          "type": "comprender"
+        },
+        {
+          "prompt": "¿Cómo logró Ardan que Barbicane y Nicholl dejaran de ser enemigos?",
+          "answer": "Los encontró antes del duelo y les propuso viajar los tres juntos; así convirtió la rivalidad en trabajo en equipo.",
+          "type": "comprender"
+        },
+        {
+          "prompt": "¿Qué pasó con el proyectil al final de la novela?",
+          "answer": "No llegó a la Luna, sino que quedó girando a su alrededor como un pequeño satélite.",
+          "type": "comprender"
+        },
+        {
+          "prompt": "Verne imaginó un viaje a la Luna desde Florida cien años antes de que ocurriera. ¿Qué invento te gustaría imaginar para el futuro? ¿Qué problema resolvería?",
+          "answer": "Ejemplo: Imaginaría una máquina que limpie el plástico de los océanos para proteger a los animales marinos.",
+          "type": "conectar"
+        },
+        {
+          "prompt": "¿Por qué crees que la imaginación es importante para la ciencia?",
+          "answer": "Ejemplo: Porque muchas ideas que parecían imposibles se hicieron realidad cuando alguien se atrevió a imaginarlas y luego investigó cómo lograrlas.",
+          "type": "conectar"
+        }
+      ]
+    }
   ]
 }

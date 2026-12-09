@@ -37,5 +37,51 @@
       "image": "page-07.jpg",
       "text": "—Así, señor conde —terminó Patronio—, antes de actuar, piense con calma y pida consejo a personas sabias que lo quieran bien. Si lo que va a hacer es bueno y justo, hágalo, sin preocuparse demasiado por lo que digan los demás.\n\nAl conde le pareció un buen consejo y lo siguió. Y la enseñanza quedó escrita para siempre: quien solo escucha las críticas de todos nunca podrá decidir por sí mismo."
     }
+  ],
+  "activities": [
+    {
+      "title": "¿Quién va en el burro?",
+      "instructions": "Después de leer el cuento, invite a los alumnos a representar en equipos el camino del campesino, su hijo y el burro, y después a responder las preguntas. Motívelos a explicar la enseñanza con sus propias palabras y a relacionarla con situaciones en las que las opiniones de otros influyen en sus decisiones.",
+      "minutes": 15,
+      "type": "conversacion",
+      "content": [],
+      "questions": [
+        {
+          "prompt": "¿Cómo le daba consejos Patronio al conde Lucanor?",
+          "answer": "En lugar de darle una respuesta directa, le contaba una historia con una enseñanza.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Qué problema le planteó el conde a Patronio?",
+          "answer": "Quería hacer algo que le parecía bueno, pero temía que algunas personas lo criticaran, hiciera lo que hiciera.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Qué críticas recibieron el campesino y su hijo en cada parte del camino?",
+          "answer": "Que eran tontos por caminar teniendo un burro; que el hijo era malcriado; que el padre era egoísta; y que eran crueles por cargar al burro con los dos.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Qué descubrió el campesino después de escuchar todas las críticas?",
+          "answer": "Que nunca podría hacer algo que les pareciera bien a todos y que era mejor actuar según lo que considerara correcto.",
+          "type": "comprender"
+        },
+        {
+          "prompt": "¿Por qué crees que don Juan Manuel usó una historia en lugar de dar el consejo directamente?",
+          "answer": "Porque una historia es más fácil de recordar y ayuda a entender la enseñanza con un ejemplo concreto.",
+          "type": "comprender"
+        },
+        {
+          "prompt": "¿Has cambiado de opinión o de decisión solo por lo que otros decían? ¿Qué pasó?",
+          "answer": "Ejemplo: Dejé de usar una mochila que me gustaba porque unos compañeros se burlaron; después me di cuenta de que no debía importarme tanto su opinión.",
+          "type": "conectar"
+        },
+        {
+          "prompt": "El cuento dice que hay que pedir consejo a personas sabias que nos quieran bien. ¿A quién acudes tú cuando necesitas tomar una decisión importante y por qué?",
+          "answer": "Ejemplo: A mi mamá o a mi maestra, porque me escuchan, me conocen y quieren lo mejor para mí.",
+          "type": "conectar"
+        }
+      ]
+    }
   ]
 }

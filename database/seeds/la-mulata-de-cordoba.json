@@ -41,5 +41,51 @@
       "image": "page-08.jpg",
       "text": "Nadie volvió a ver a la Mulata de Córdoba. Algunos dicen que navegó hasta tierras lejanas; otros, que todavía recorre el Golfo de México en las noches de luna.\n\nLa leyenda se sigue contando en Veracruz y en todo el país, y nos recuerda el poder de la imaginación para escapar de la injusticia, así como el daño que pueden causar los rumores."
     }
+  ],
+  "activities": [
+    {
+      "title": "El barco de carbón",
+      "instructions": "Después de leer la leyenda, invite a los alumnos a responder las preguntas de manera individual y posteriormente compartir algunas respuestas con sus compañeros. Motívelos a distinguir los hechos históricos de los elementos fantásticos y a reflexionar sobre cómo los rumores y los prejuicios pueden lastimar a las personas.",
+      "minutes": 15,
+      "type": "conversacion",
+      "content": [],
+      "questions": [
+        {
+          "prompt": "¿Por qué la gente buscaba a la Mulata de Córdoba?",
+          "answer": "Porque conocía los secretos de las plantas y preparaba remedios para la fiebre, el dolor y las heridas; también daba buenos consejos.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Dónde estuvo encerrada la Mulata y cómo era ese lugar?",
+          "answer": "En la fortaleza de San Juan de Ulúa, una prisión de piedra sobre un islote frente al puerto de Veracruz, en un calabozo húmedo y oscuro.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Qué le pidió la Mulata al carcelero la noche anterior a su sentencia?",
+          "answer": "Un pedazo de carbón, con el que dibujó un barco en la pared.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Por qué crees que los vecinos empezaron a desconfiar de ella?",
+          "answer": "Porque no entendían cómo curaba ni por qué no envejecía, y los rumores hicieron que el miedo creciera hasta acusarla de brujería.",
+          "type": "comprender"
+        },
+        {
+          "prompt": "¿Qué elementos de la leyenda son reales y cuáles son fantásticos?",
+          "answer": "Son reales la ciudad de Córdoba, San Juan de Ulúa y la Inquisición; es fantástico que no envejeciera y que escapara en un barco dibujado.",
+          "type": "comprender"
+        },
+        {
+          "prompt": "¿Qué daño pueden causar los rumores en la escuela o en la comunidad? ¿Qué podemos hacer para detenerlos?",
+          "answer": "Pueden lastimar y aislar a una persona. Podemos no repetirlos, comprobar si son ciertos y defender a quien es acusado injustamente.",
+          "type": "conectar"
+        },
+        {
+          "prompt": "Si tuvieras un carbón mágico como el de la Mulata, ¿qué dibujarías y a dónde te llevaría?",
+          "answer": "Ejemplo: Dibujaría un globo aerostático para volar sobre las montañas de mi estado y conocer otros pueblos.",
+          "type": "conectar"
+        }
+      ]
+    }
   ]
 }

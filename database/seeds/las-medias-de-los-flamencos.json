@@ -37,5 +37,51 @@
       "image": "page-07.jpg",
       "text": "Los flamencos no murieron, pero corrieron a meterse al agua, gritando de dolor. Sus patas, que eran blancas, quedaron rojas por el veneno, y desde entonces sienten un ardor que no se les quita.\n\nPor eso, hasta hoy, los flamencos pasan casi todo el día con las patas metidas en el agua, y a veces se quedan horas parados en una sola pata. Los peces conocen la historia y se burlan de ellos, pero los flamencos se vengan comiéndose a los pececitos que se acercan demasiado."
     }
+  ],
+  "activities": [
+    {
+      "title": "El baile de las víboras",
+      "instructions": "Después de leer el cuento, invite a los alumnos a responder las preguntas en equipos y posteriormente compartir sus respuestas con el grupo. Motívelos a comparar la explicación fantástica del cuento con lo que sabe la ciencia sobre los flamencos y a reflexionar sobre la envidia y la aceptación de uno mismo.",
+      "minutes": 15,
+      "type": "conversacion",
+      "content": [],
+      "questions": [
+        {
+          "prompt": "¿Cómo se arreglaron los invitados para el baile de las víboras?",
+          "answer": "Los yacarés se pusieron collares de plátanos, los sapos se pegaron escamas de pescado, las ranas se perfumaron y llevaban luciérnagas, y las víboras se vistieron con faldas de tul.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Por qué estaban tristes los flamencos al inicio del baile?",
+          "answer": "Porque no habían sabido cómo arreglarse y envidiaban a todos, sobre todo a las víboras de coral.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Qué les dio la lechuza a los flamencos y qué les advirtió?",
+          "answer": "Les dio pieles de víboras de coral en lugar de medias y les advirtió que bailaran toda la noche sin detenerse.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Por qué el tatú mandó a los flamencos con la lechuza?",
+          "answer": "Porque quería burlarse de ellos; sabía que no existían medias así y los mandó a buscar algo que los metería en problemas.",
+          "type": "comprender"
+        },
+        {
+          "prompt": "¿Cómo descubrieron las víboras de coral el engaño?",
+          "answer": "Sospecharon al ver las medias, pidieron luciérnagas a las ranas y, cuando un flamenco cansado cayó, iluminaron sus patas y reconocieron las pieles.",
+          "type": "comprender"
+        },
+        {
+          "prompt": "El cuento explica por qué los flamencos tienen las patas rojas. ¿En qué se parece a una leyenda? ¿Qué dice la ciencia sobre su color?",
+          "answer": "Se parece porque inventa un origen fantástico para algo real. En realidad, el color rosado y rojo de los flamencos viene de los pigmentos de los pequeños crustáceos y algas que comen.",
+          "type": "comprender"
+        },
+        {
+          "prompt": "Los flamencos querían parecerse a otros por envidia. ¿Qué consecuencias puede tener querer imitar a los demás en lugar de valorarnos como somos?",
+          "answer": "Ejemplo: Podemos hacer cosas que no nos gustan o que nos ponen en peligro solo para impresionar; es mejor aceptar y valorar nuestras propias cualidades.",
+          "type": "conectar"
+        }
+      ]
+    }
   ]
 }

@@ -41,5 +41,51 @@
       "image": "page-08.jpg",
       "text": "El padre del niño repitió sus palabras, y la frase pasó de boca en boca: —¡Un niño dice que va sin ropa! Al final, todo el pueblo gritaba lo mismo.\n\nEl emperador sintió un escalofrío, porque sospechaba que tenían razón, pero pensó: «Ahora debo aguantar hasta el final». Y siguió caminando muy derecho, mientras los chambelanes cargaban una cola que no existía."
     }
+  ],
+  "activities": [
+    {
+      "title": "La verdad que nadie quería decir",
+      "instructions": "Después de leer el cuento, invite a los alumnos a responder las preguntas de manera individual y posteriormente comentar algunas respuestas en equipo. Motívelos a explicar sus opiniones con ejemplos de la historia y de su vida diaria, y a reflexionar sobre la importancia de la honestidad y de pensar por sí mismos.",
+      "minutes": 15,
+      "type": "conversacion",
+      "content": [],
+      "questions": [
+        {
+          "prompt": "¿Qué propiedad especial tenía, según los estafadores, la tela que iban a tejer?",
+          "answer": "Que era invisible para cualquier persona que no fuera digna de su cargo o que fuera muy tonta.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Qué hicieron los falsos tejedores con la seda y los hilos de oro que pidieron?",
+          "answer": "Los guardaron en sus maletas y fingieron trabajar en telares vacíos.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Por qué el ministro no dijo que no veía la tela?",
+          "answer": "Porque tuvo miedo de que pensaran que era tonto o que no merecía su cargo.",
+          "type": "comprender"
+        },
+        {
+          "prompt": "¿Por qué crees que el niño fue el único que se atrevió a decir la verdad?",
+          "answer": "Porque no le preocupaba quedar bien ni perder un puesto; simplemente dijo lo que veía.",
+          "type": "comprender"
+        },
+        {
+          "prompt": "¿Qué significa que el emperador decidiera «aguantar hasta el final»?",
+          "answer": "Que, aunque sospechaba que lo habían engañado, prefirió fingir para no reconocer su error frente a todos.",
+          "type": "comprender"
+        },
+        {
+          "prompt": "¿Alguna vez has dicho que estabas de acuerdo con algo solo porque los demás lo decían? ¿Cómo te sentiste?",
+          "answer": "Ejemplo: Sí, dije que me gustaba una película que no me gustó porque todos mis amigos decían que era buena; me sentí incómodo por no ser sincero.",
+          "type": "conectar"
+        },
+        {
+          "prompt": "¿Qué podemos hacer en el salón para que todos se sientan con confianza de decir lo que piensan, aunque sea diferente?",
+          "answer": "Ejemplo: Escuchar con respeto, no burlarnos de las opiniones de los demás y reconocer que equivocarse es parte de aprender.",
+          "type": "conectar"
+        }
+      ]
+    }
   ]
 }

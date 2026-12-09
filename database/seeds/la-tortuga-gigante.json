@@ -41,5 +41,51 @@
       "image": "page-08.jpg",
       "text": "Al escuchar esto, la tortuga sintió una fuerza enorme y siguió caminando. De madrugada, el director del Zoológico vio llegar a una tortuga flaca y llena de lodo, con su amigo atado sobre el caparazón. Corrió por remedios y el cazador se curó muy pronto.\n\nCuando el hombre supo que la tortuga había caminado trescientas leguas para salvarlo, no quiso separarse de ella. Desde entonces vive feliz en el Jardín Zoológico, y su amigo la visita todas las tardes para darle una palmadita en el caparazón."
     }
+  ],
+  "activities": [
+    {
+      "title": "Un viaje de trescientas leguas",
+      "instructions": "Después de leer el cuento, invite a los alumnos a responder las preguntas en parejas y posteriormente compartir algunas respuestas con el grupo. Motívelos a regresar al texto para describir el viaje de la tortuga y a reflexionar sobre la gratitud y el respeto hacia los animales.",
+      "minutes": 15,
+      "type": "conversacion",
+      "content": [],
+      "questions": [
+        {
+          "prompt": "¿Por qué el hombre se fue a vivir al monte?",
+          "answer": "Porque enfermó y los médicos le dijeron que solo se curaría en el campo; su amigo, el director del Zoológico, le pagó por adelantado para que cazara y sus hermanos pudieran comer.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Cómo encontró el cazador a la tortuga y qué hizo por ella?",
+          "answer": "La vio a la orilla de una laguna mientras un tigre intentaba comérsela; detuvo al tigre, le vendó la cabeza con tiras de su camisa y la curó todos los días.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Por qué la tortuga decidió cuidar al hombre cuando él enfermó?",
+          "answer": "Porque recordó que él no se la comió aunque tenía hambre y que la curó; quería devolverle el favor.",
+          "type": "comprender"
+        },
+        {
+          "prompt": "¿Qué dificultades enfrentó la tortuga durante el viaje?",
+          "answer": "Cruzó montes, campos, ríos enormes y pantanos, caminó de día y de noche con el hombre a cuestas y dejó de comer para llegar más rápido.",
+          "type": "comprender"
+        },
+        {
+          "prompt": "¿Qué papel tuvo el ratoncito en la historia?",
+          "answer": "Le dijo a la tortuga que la luz que veía era Buenos Aires; eso le devolvió la esperanza y la fuerza para terminar el viaje.",
+          "type": "comprender"
+        },
+        {
+          "prompt": "En el cuento, los animales piensan y hablan. ¿Qué cosas de la historia podrían pasar en la vida real y cuáles no?",
+          "answer": "Ejemplo: Es real que existen tortugas muy grandes y que las personas pueden curar animales heridos; no es real que una tortuga entienda lo que dice un hombre y lo cargue hasta la ciudad.",
+          "type": "conectar"
+        },
+        {
+          "prompt": "¿Alguna vez alguien te ayudó y después tú pudiste ayudarlo? ¿Por qué es importante ser agradecidos?",
+          "answer": "Ejemplo: Mi vecina me ayudó con una tarea y después yo le ayudé a cargar sus bolsas. Ser agradecidos fortalece la amistad y la confianza.",
+          "type": "conectar"
+        }
+      ]
+    }
   ]
 }

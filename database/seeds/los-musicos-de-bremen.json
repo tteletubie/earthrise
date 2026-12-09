@@ -41,5 +41,24 @@
       "image": "page-08.jpg",
       "text": "El ladrón corrió con sus compañeros y les contó, temblando: —¡En la casa hay una bruja que me arañó la cara, un hombre con un cuchillo que me picó la pierna, un monstruo que me golpeó con un garrote y un juez que gritaba desde el techo: «¡Tráiganme a ese bribón!».\n\nLos ladrones nunca se atrevieron a volver. Y a los cuatro músicos les gustó tanto la casa que ya no quisieron irse. Nunca llegaron a Bremen, pero juntos encontraron un hogar donde cada uno era valorado."
     }
+  ],
+  "activities": [
+    {
+      "title": "El viaje de los músicos de Bremen",
+      "instructions": "Después de leer el cuento, invite a los alumnos a ordenar los momentos de la historia tal como sucedieron. Pídales que trabajen en equipos de cuatro, que cada integrante represente a uno de los animales y que expliquen cómo la cooperación les permitió resolver los problemas que enfrentaron.",
+      "minutes": 12,
+      "type": "ordena-historia",
+      "content": [
+        "El burro, ya viejo, decide irse a Bremen para ser músico.",
+        "El burro invita a un perro de caza cansado a unirse al viaje.",
+        "Un gato viejo, al que su dueña ya no quiere, se une al grupo.",
+        "Un gallo que iba a terminar en la sopa del domingo se va con ellos.",
+        "En el bosque, el gallo ve una lucecita a lo lejos.",
+        "Los animales se suben uno sobre otro y espantan a los ladrones con su música.",
+        "Un ladrón regresa de noche y los animales lo atacan en la oscuridad.",
+        "Los ladrones no vuelven y los cuatro amigos se quedan a vivir en la casa."
+      ],
+      "questions": []
+    }
   ]
 }

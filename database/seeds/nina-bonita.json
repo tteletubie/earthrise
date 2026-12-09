@@ -33,5 +33,56 @@
       "image": "page-06.jpg",
       "text": "Cuando la conejita negra salía a pasear y le preguntaban su secreto para ser tan bonita, ella respondía que no había ningún secreto, sino los encantos de su madre."
     }
+  ],
+  "activities": [
+    {
+      "title": "El secreto de la niña bonita",
+      "instructions": "Después de leer el cuento,  motive a los alumnos a reflexionar sobre las diferencias físicas, los rasgos heredados de la familia y la importancia de valorar a todas las personas.",
+      "minutes": 15,
+      "type": "conversacion",
+      "content": [],
+      "questions": [
+        {
+          "prompt": "¿Cómo describía el cuento a la niña bonita?",
+          "answer": "Tenía ojos como aceitunas negras, cabello rizado como la noche y piel oscura y lustrosa. Su mamá solía peinarla con trencitas y cintas de colores.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Qué significa la expresión «piel oscura y lustrosa» que aparece en el cuento?",
+          "answer": "Significa que la niña tenía la piel de tono oscuro y brillante.",
+          "type": "conectar"
+        },
+        {
+          "prompt": "¿Qué hizo el conejo para intentar cambiar el color de su pelaje?",
+          "answer": "Primero se echó tinta negra, después bebió mucho café negro y posteriormente comió muchas uvas negras.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Por qué ninguno de los intentos del conejo consiguió que cambiara de color?",
+          "answer": "Porque el color de las personas y los animales no cambia por comer ciertos alimentos o cubrirse de tinta. La madre explicó que las características de la niña estaban relacionadas con sus antepasados.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Qué explicó la mamá de la niña sobre el origen de su belleza y su color de piel?",
+          "answer": "Explicó que no existía ningún secreto, sino que la niña tenía los encantos de una abuela negra que había tenido.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Qué características físicas o cualidades tienes que también puedes encontrar en otros integrantes de tu familia?",
+          "answer": "Tengo el cabello rizado como mi mamá y los ojos parecidos a los de mi abuela.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Por qué es importante respetar y valorar las diferencias físicas de todas las personas?",
+          "answer": "Porque cada persona es diferente y todas merecen respeto. Ningún color de piel o característica física hace que alguien sea más o menos valioso.",
+          "type": "conectar"
+        },
+        {
+          "prompt": "¿Cuál es la enseñanza principal que te deja el cuento de la niña bonita y el conejo?",
+          "answer": "Que nuestras características pueden venir de nuestros antepasados, que no existe una fórmula para tener una apariencia determinada y que debemos valorar la diversidad física.",
+          "type": "conectar"
+        }
+      ]
+    }
   ]
 }

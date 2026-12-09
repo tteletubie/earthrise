@@ -49,5 +49,56 @@
       "image": "page-10.jpg",
       "text": "Así continuaron su camino, el caballero soñador y el escudero práctico, uno viendo gigantes y el otro viendo molinos.\n\nEsta aventura forma parte de Don Quijote de la Mancha, la novela que Miguel de Cervantes publicó en 1605 y que es considerada una de las obras más importantes de la lengua española. Hoy, cuando alguien lucha contra problemas imaginarios, decimos que «pelea contra molinos de viento»."
     }
+  ],
+  "activities": [
+    {
+      "title": "Gigantes o molinos",
+      "instructions": "Después de leer el cuento, invite a los alumnos a responder las preguntas en parejas, uno con el papel de don Quijote y otro con el de Sancho Panza. Motívelos a regresar al texto para comparar la forma de pensar y de hablar de ambos personajes y a reflexionar sobre la diferencia entre la imaginación y la realidad.",
+      "minutes": 15,
+      "type": "conversacion",
+      "content": [],
+      "questions": [
+        {
+          "prompt": "¿Qué le pasó a Alonso Quijano por leer tantos libros de caballería?",
+          "answer": "Perdió el juicio y empezó a creer que todo lo que contaban era verdad, así que decidió convertirse en caballero andante.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Quiénes son Rocinante, Dulcinea y Sancho Panza?",
+          "answer": "Rocinante es su caballo, Dulcinea es la dama a quien dedica sus hazañas y Sancho Panza es su escudero.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Qué le prometió don Quijote a Sancho para convencerlo de acompañarlo?",
+          "answer": "Le prometió que algún día lo haría gobernador de una ínsula.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿En qué se diferencian la forma de ver el mundo de don Quijote y la de Sancho?",
+          "answer": "Don Quijote es soñador y ve aventuras y gigantes en todas partes; Sancho es práctico y ve las cosas como realmente son.",
+          "type": "comprender"
+        },
+        {
+          "prompt": "¿Cómo explicó don Quijote su derrota contra los molinos? ¿Por qué crees que lo hizo así?",
+          "answer": "Dijo que un encantador convirtió a los gigantes en molinos; lo hizo para no aceptar que se había equivocado.",
+          "type": "comprender"
+        },
+        {
+          "prompt": "¿Qué significa la expresión «pelear contra molinos de viento»?",
+          "answer": "Luchar contra problemas o enemigos imaginarios, o esforzarse en algo que no tiene sentido.",
+          "type": "comprender"
+        },
+        {
+          "prompt": "La imaginación puede ayudarnos o meternos en problemas. Da un ejemplo de cada caso en tu vida.",
+          "answer": "Ejemplo: Me ayuda cuando invento historias o resuelvo un problema de forma creativa; me mete en problemas cuando imagino algo malo de un amigo sin comprobarlo.",
+          "type": "conectar"
+        },
+        {
+          "prompt": "¿Tienes un amigo que, como Sancho, te ayude a ver las cosas con claridad? ¿Por qué es importante tener amigos así?",
+          "answer": "Ejemplo: Sí, mi amiga me dice la verdad aunque no me guste; es importante porque nos ayuda a tomar mejores decisiones.",
+          "type": "conectar"
+        }
+      ]
+    }
   ]
 }

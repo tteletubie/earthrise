@@ -33,5 +33,48 @@
       "image": "page-06.jpg",
       "text": "En nuestra cara tenemos una serie de puntos que los científicos llamaron Ampollas de Lorenzini, que nos ayudan a detectar las señales eléctricas generadas por otros animales\nLas quimeras somos ovovivíparas, de manera que dentro de nuestro cuerpo producimos huevos, pero damos a luz crías vivas."
     }
+  ],
+  "activities": [
+    {
+      "title": "Memorama de los peces cartilaginosos",
+      "instructions": "Después de leer el texto, invite a los alumnos a jugar memorama en equipos pequeños, formando parejas entre cada concepto y su descripción. Cada vez que un equipo encuentre una pareja, pídale que lea en voz alta la parte del texto donde aparece esa información y que la explique con sus propias palabras.",
+      "minutes": 12,
+      "type": "memorama",
+      "content": [
+        {
+          "frente": "Peces cartilaginosos",
+          "reverso": "Peces cuyo esqueleto está hecho de cartílago y no de huesos."
+        },
+        {
+          "frente": "Respiración branquial",
+          "reverso": "Forma de respirar de los peces, tomando el oxígeno del agua."
+        },
+        {
+          "frente": "Tiburón ballena",
+          "reverso": "El pez más grande del mundo; mide alrededor de 15 metros y se alimenta de plancton."
+        },
+        {
+          "frente": "Primeros tiburones",
+          "reverso": "Aparecieron hace alrededor de 400 millones de años."
+        },
+        {
+          "frente": "Rayas",
+          "reverso": "Peces de cuerpo aplanado en forma de disco que no usan la cola para nadar."
+        },
+        {
+          "frente": "Quimeras",
+          "reverso": "Los peces cartilaginosos más primitivos, separados de los tiburones hace millones de años."
+        },
+        {
+          "frente": "Ampollas de Lorenzini",
+          "reverso": "Puntos en la cara que detectan las señales eléctricas generadas por otros animales."
+        },
+        {
+          "frente": "Ovovivíparo",
+          "reverso": "Animal que produce huevos dentro de su cuerpo, pero da a luz crías vivas."
+        }
+      ],
+      "questions": []
+    }
   ]
 }

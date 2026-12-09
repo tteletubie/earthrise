@@ -33,5 +33,51 @@
       "image": "page-06.jpg",
       "text": "Una mañana de invierno, el gigante miró por la ventana y vio en un rincón del jardín un árbol cubierto de flores blancas con ramas de oro y frutos de plata, y debajo estaba su pequeño amigo. Al acercarse, notó marcas de clavos en sus manos y pies, a lo que el niño respondió que eran las heridas del Amor y lo invitó a su jardín, el Paraíso. Esa tarde, los niños encontraron al gigante muerto bajo el árbol, cubierto de flores blancas."
     }
+  ],
+  "activities": [
+    {
+      "title": "El jardín que volvió a florecer",
+      "instructions": "Después de leer el cuento, invite a los alumnos a responder las preguntas de manera individual y posteriormente compartir algunas respuestas con sus compañeros. Motívelos a comparar cómo era el jardín antes y después del cambio del gigante, y a reflexionar sobre el valor de compartir y convivir con los demás.",
+      "minutes": 15,
+      "type": "conversacion",
+      "content": [],
+      "questions": [
+        {
+          "prompt": "¿Qué hizo el gigante al regresar y encontrar a los niños jugando en su jardín?",
+          "answer": "Los echó con enojo, levantó un muro alto alrededor del jardín y puso un cartel prohibiendo la entrada.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Qué pasó en el jardín cuando los niños ya no podían entrar?",
+          "answer": "Se quedó atrapado en el invierno: las flores se marchitaban, los pájaros no cantaban y solo había nieve, hielo, granizo y viento del Norte.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Por qué crees que la primavera regresó al jardín cuando los niños entraron por el hueco del muro?",
+          "answer": "Porque la alegría de los niños daba vida al jardín; el cuento muestra que compartir trae felicidad.",
+          "type": "comprender"
+        },
+        {
+          "prompt": "¿Qué hizo que el gigante comprendiera lo egoísta que había sido?",
+          "answer": "Ver llorar al niño pequeño que no alcanzaba las ramas del árbol en el rincón donde seguía el invierno.",
+          "type": "comprender"
+        },
+        {
+          "prompt": "¿Cómo demostró el gigante que había cambiado?",
+          "answer": "Ayudó al niño a subir al árbol, derribó el muro con un martillo y les dijo a los niños que el jardín ya era suyo.",
+          "type": "comprender"
+        },
+        {
+          "prompt": "¿Por qué el gigante consideraba a los niños «las flores más hermosas»? ¿Qué cosas te hacen sentir feliz cuando las compartes?",
+          "answer": "Porque su alegría le daba más felicidad que cualquier flor. Ejemplo: Me hace feliz compartir mis juegos y mi almuerzo con mis amigos.",
+          "type": "conectar"
+        },
+        {
+          "prompt": "¿Qué «muros» construimos a veces las personas cuando no queremos compartir o convivir? ¿Cómo podemos derribarlos?",
+          "answer": "Ejemplo: No dejar que otros jueguen con nosotros o no prestar nuestras cosas. Podemos derribarlos invitando a otros y siendo amables.",
+          "type": "conectar"
+        }
+      ]
+    }
   ]
 }

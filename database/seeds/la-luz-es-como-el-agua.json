@@ -49,5 +49,51 @@
       "image": "page-10.jpg",
       "text": "Todo ocurría en Madrid, en esa ciudad lejana de veranos ardientes y vientos helados, donde no hay mar ni río y donde la gente de tierra firme nunca aprendió el arte de navegar sobre la luz.\n\nAsí terminó aquella noche en el quinto piso del número 47 del Paseo de la Castellana, entre el resplandor dorado que llenaba cada rincón y el silencio de una casa convertida en océano."
     }
+  ],
+  "activities": [
+    {
+      "title": "Navegantes de luz",
+      "instructions": "Después de leer el cuento, invite a los alumnos a responder las preguntas en equipos y posteriormente compartir sus respuestas con el grupo. Motívelos a identificar los elementos reales y fantásticos del relato, a regresar al texto para justificar sus ideas y a reflexionar sobre el poder de la imaginación y las consecuencias de nuestras decisiones.",
+      "minutes": 15,
+      "type": "conversacion",
+      "content": [],
+      "questions": [
+        {
+          "prompt": "¿Qué les prometieron sus padres a Totó y Joel si ganaban el laurel del tercer año?",
+          "answer": "Un bote de remos con brújula y sextante.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿De dónde nació la idea de navegar en la luz?",
+          "answer": "De una respuesta dada sin pensar: cuando Totó preguntó cómo se encendía la luz, le respondieron que la luz es como el agua y brota al abrir un grifo.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Qué hacían los hermanos cada miércoles cuando sus padres salían al cine?",
+          "answer": "Cerraban puertas y ventanas, rompían una bombilla encendida y dejaban que la luz llenara el departamento para navegar en el bote.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Qué opinaba la madre de los hermanos sobre su esfuerzo en la escuela?",
+          "answer": "Que no se esforzaban en sus obligaciones escolares, pero eran capaces de ganarse cualquier cosa cuando se trataba de un capricho.",
+          "type": "comprender"
+        },
+        {
+          "prompt": "¿Qué ocurrió la noche de la fiesta y por qué?",
+          "answer": "Abrieron tantas luces al mismo tiempo que el departamento se desbordó; la luz cayó como cascada por la fachada y llegaron los bomberos.",
+          "type": "comprender"
+        },
+        {
+          "prompt": "¿Por qué decimos que este cuento mezcla la realidad con la fantasía?",
+          "answer": "Porque ocurre en un lugar real, Madrid, con una familia común, pero la luz se comporta como agua y permite navegar y bucear.",
+          "type": "comprender"
+        },
+        {
+          "prompt": "Si la luz fuera como el agua en tu casa, ¿qué aventura imaginarías? ¿Qué cuidado tendrías para que no terminara como en el cuento?",
+          "answer": "Ejemplo: Bucearía bajo mi cama para buscar juguetes perdidos; abriría poca luz y avisaría a un adulto.",
+          "type": "conectar"
+        }
+      ]
+    }
   ]
 }

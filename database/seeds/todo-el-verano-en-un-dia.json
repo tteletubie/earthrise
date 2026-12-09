@@ -33,5 +33,56 @@
       "image": "page-06.jpg",
       "text": "Con los rostros pálidos y la mirada clavada en el suelo por la vergüenza, los niños caminaron en silencio por el pasadizo bajo el estruendo de la lluvia. Al llegar frente al armario, esperaron unos segundos sin escuchar ningún ruido al otro lado de la madera. Finalmente, abrieron la puerta muy despacio y dejaron salir a Margot, sabiendo que le habían robado el verano."
     }
+  ],
+  "activities": [
+    {
+      "title": "El día que salió el Sol",
+      "instructions": "Después de leer el cuento, invite a los alumnos a responder las preguntas de manera individual y posteriormente compartir algunas respuestas en equipo. Motívelos a ponerse en el lugar de Margot, a regresar al texto para justificar sus ideas y a reflexionar sobre la empatía y el respeto hacia quienes son diferentes.",
+      "minutes": 15,
+      "type": "conversacion",
+      "content": [],
+      "questions": [
+        {
+          "prompt": "¿Por qué los habitantes de Venus vivían en ciudades subterráneas?",
+          "answer": "Porque en Venus llovía sin parar desde hacía siete años.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Qué anunciaron los científicos que pasaría ese día y por qué era tan especial para los niños?",
+          "answer": "Que la tormenta se detendría y el Sol saldría durante apenas dos horas; ninguno de los niños lograba recordar haberlo visto.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Qué le hicieron William y los demás niños a Margot antes de que regresara la maestra?",
+          "answer": "William le dijo que el anuncio del Sol era una broma, y entre todos la arrastraron por un pasadizo y la encerraron con llave en un armario.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Por qué crees que los compañeros trataban mal a Margot?",
+          "answer": "Porque ella venía de la Tierra y recordaba el Sol, y eso les causaba envidia, ya que ellos nunca lo habían visto.",
+          "type": "comprender"
+        },
+        {
+          "prompt": "¿Cómo cambiaron los sentimientos de los niños desde que salieron a jugar hasta que regresaron al armario?",
+          "answer": "Primero sentían alegría y emoción por el Sol; al recordar a Margot sintieron horror y después vergüenza por lo que habían hecho.",
+          "type": "comprender"
+        },
+        {
+          "prompt": "¿Qué significa la frase final «sabiendo que le habían robado el verano»?",
+          "answer": "Que le quitaron a Margot la única oportunidad en siete años de ver y sentir el Sol, lo que ella más deseaba.",
+          "type": "comprender"
+        },
+        {
+          "prompt": "¿Cómo crees que se sintió Margot dentro del armario mientras la lluvia se detenía? ¿Qué le dirías si fueras su compañero?",
+          "answer": "Ejemplo: Se sintió triste, sola y desesperada. Le pediría perdón y le preguntaría cómo era el Sol en la Tierra.",
+          "type": "conectar"
+        },
+        {
+          "prompt": "¿Qué podemos hacer en el salón para que un compañero nuevo o diferente se sienta incluido y respetado?",
+          "answer": "Ejemplo: Invitarlo a jugar, interesarnos por su historia y no permitir burlas ni exclusiones.",
+          "type": "conectar"
+        }
+      ]
+    }
   ]
 }

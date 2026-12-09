@@ -41,5 +41,48 @@
       "image": "page-08.jpg",
       "text": "Las anfisbenias vivimos en zonas tropicales y templadas, pasando la mayor parte del tiempo enterradas.   Las serpientes vivimos casi en todas partes, climas y tipos de vegetación; podemos ser terrestres, arborícolas, acuáticas y marinas.   Los cocodrilos vivimos principalmente en zonas tropicales, en zonas donde hay corrientes y fuentes de agua; incluso algunos nos metemos al mar."
     }
+  ],
+  "activities": [
+    {
+      "title": "Diccionario de reptiles",
+      "instructions": "Después de leer el texto, invite a los alumnos a relacionar cada palabra con su significado y a buscar en la lectura la página donde aparece. Al terminar, pídales que elijan un grupo de reptiles y lo describan a sus compañeros usando al menos tres de las palabras aprendidas.",
+      "minutes": 12,
+      "type": "vocabulario",
+      "content": [
+        {
+          "frente": "Reptil",
+          "reverso": "Animal vertebrado con el cuerpo cubierto de escamas o placas, cuyos huevos están protegidos por un cascarón grueso."
+        },
+        {
+          "frente": "Herpetólogo",
+          "reverso": "Científico que se dedica al estudio de los reptiles."
+        },
+        {
+          "frente": "Escamosos",
+          "reverso": "Grupo de reptiles formado por las lagartijas, las anfisbenias y las serpientes."
+        },
+        {
+          "frente": "Caparazón",
+          "reverso": "Cubierta de hueso que protege la espalda y el vientre de las tortugas."
+        },
+        {
+          "frente": "Anfisbenia",
+          "reverso": "Reptil de cuerpo alargado con escamas en forma de anillos que pasa la mayor parte del tiempo enterrado."
+        },
+        {
+          "frente": "Diurno",
+          "reverso": "Que está activo durante el día, como la mayoría de las lagartijas."
+        },
+        {
+          "frente": "Crepúsculo",
+          "reverso": "Momento del atardecer o del amanecer, cuando hay poca luz; algunas lagartijas prefieren estar activas entonces."
+        },
+        {
+          "frente": "Arborícola",
+          "reverso": "Que vive en los árboles, como algunas serpientes y lagartijas."
+        }
+      ],
+      "questions": []
+    }
   ]
 }

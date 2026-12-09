@@ -49,5 +49,56 @@
       "image": "page-10.jpg",
       "text": "Cuando llegó el otoño y se acercó el final de su vida, reunió a las abejas jóvenes para compartir su sabiduría. Les explicó que la verdadera fuerza no está en la astucia, sino en el trabajo y el sentido del deber. Así les enseñó que esforzarse por la felicidad de toda la comunidad es el ideal más grande de la vida."
     }
+  ],
+  "activities": [
+    {
+      "title": "La lección de la abeja haragana",
+      "instructions": "Después de leer el cuento, invite a los alumnos a responder las preguntas en parejas y posteriormente compartir algunas respuestas con el grupo. Motívelos a regresar al texto para explicar cómo usó la abeja lo que sabía de la naturaleza y a reflexionar sobre la responsabilidad y el trabajo en comunidad.",
+      "minutes": 15,
+      "type": "conversacion",
+      "content": [],
+      "questions": [
+        {
+          "prompt": "¿Por qué decían que la abeja era haragana?",
+          "answer": "Porque no quería trabajar; en lugar de guardar el néctar para fabricar miel, se lo tomaba todo y salía a pasear de flor en flor.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Qué pasó cuando la abeja quiso regresar a la colmena aquella tarde de viento helado?",
+          "answer": "Las guardianas le cerraron el paso diciéndole que no había entrada para las haraganas, aunque ella suplicó entre lágrimas.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Qué prueba hizo la culebra para demostrar que era más hábil?",
+          "answer": "Hizo girar como trompo una cápsula de semillas de eucalipto enrollando su cola alrededor de ella.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Cómo logró la abeja «desaparecer» sin salir de la cueva? ¿Qué conocimiento de la naturaleza usó?",
+          "answer": "Se escondió dentro de una hoja de la planta sensitiva, que se cierra al menor contacto; aprovechó lo que había observado de esa planta.",
+          "type": "comprender"
+        },
+        {
+          "prompt": "¿Por qué las guardianas dejaron entrar a la abeja sin decir nada a la mañana siguiente?",
+          "answer": "Porque comprendieron que en una sola noche había aprendido una dura lección.",
+          "type": "comprender"
+        },
+        {
+          "prompt": "¿Qué quiso decir la abeja al explicar que la verdadera fuerza no está en la astucia, sino en el trabajo?",
+          "answer": "Que ser listo ayuda en un momento difícil, pero lo que sostiene a una comunidad es el esfuerzo y la responsabilidad de cada uno.",
+          "type": "comprender"
+        },
+        {
+          "prompt": "¿Crees que las guardianas actuaron de forma justa al dejarla afuera durante la tormenta? ¿Qué habrías hecho tú?",
+          "answer": "Ejemplo: Fue una medida dura, pero le ayudó a aprender. Yo habría hablado con ella antes para darle otra oportunidad.",
+          "type": "conectar"
+        },
+        {
+          "prompt": "¿Qué tareas te corresponden en tu casa o en el salón, y qué pasaría si dejaras de hacerlas?",
+          "answer": "Ejemplo: Me toca tender mi cama y ayudar a recoger la mesa; si no lo hago, otros tendrían que hacer más trabajo.",
+          "type": "conectar"
+        }
+      ]
+    }
   ]
 }

@@ -33,5 +33,46 @@
       "image": "page-06.jpg",
       "text": "Cuando el emperador vio las montañas, dijo a su pueblo: —Iztaccíhuatl y Popocatépetl murieron de tristeza porque no podían vivir el uno sin el otro. El amor los ha transformado en volcanes y su corazón fiel arderá como una llama para siempre."
     }
+  ],
+  "activities": [
+    {
+      "title": "El amor que se convirtió en volcanes",
+      "instructions": "Pida a los alumnos que recuerden los acontecimientos principales y los organicen según sucedieron. Posteriormente, deberán responder preguntas que les permitan explicar las acciones de los personajes, identificar las consecuencias de la noticia falsa y relacionar la historia con sus propias experiencias. Motive a los alumnos a justificar sus respuestas utilizando información de la lectura.",
+      "minutes": 12,
+      "type": "conversacion",
+      "content": [],
+      "questions": [
+        {
+          "prompt": "¿Quiénes eran Iztaccíhuatl y Popocatépetl, y qué relación tenían?",
+          "answer": "Iztaccíhuatl era una princesa y Popocatépetl era un joven guerrero valeroso e inteligente. Ambos estaban enamorados y planeaban casarse.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Por qué Iztaccíhuatl dejó de comer y cayó en un sueño profundo?",
+          "answer": "Porque escuchó que Popocatépetl había muerto en combate y sintió una tristeza tan grande que dejó de comer y cayó en un sueño del que nadie podía despertarla.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Qué hicieron los guerreros envidiosos para separar a Iztaccíhuatl y Popocatépetl?",
+          "answer": "Le dijeron al emperador que Popocatépetl había muerto en combate, aunque era mentira.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Por qué consideras importante comprobar que una noticia sea verdadera antes de compartirla con otras personas?",
+          "answer": "Porque podemos causar tristeza, preocupación o problemas a otras personas si compartimos información falsa.",
+          "type": "comprender"
+        },
+        {
+          "prompt": "Si fueras el emperador, ¿cómo habrías reaccionado al descubrir que los guerreros te habían engañado sobre la muerte de Popocatépetl?",
+          "answer": "Ejemplo: Me habría sentido engañado y triste, porque la mentira provocó mucho sufrimiento. También habría buscado la manera de evitar que algo así volviera a suceder.",
+          "type": "conectar"
+        },
+        {
+          "prompt": "¿Qué enseñanza te deja esta leyenda sobre el amor, la confianza y las consecuencias de las mentiras?",
+          "answer": "Que debemos valorar a las personas que queremos, confiar en la verdad y evitar las mentiras, porque pueden causar mucho daño.",
+          "type": "conectar"
+        }
+      ]
+    }
   ]
 }

@@ -41,5 +41,44 @@
       "image": "page-08.jpg",
       "text": "Un panal de miel cayó al suelo y miles de moscas acudieron a comer. Estaba tan dulce que se metieron hasta el fondo, y cuando quisieron irse se dieron cuenta de que sus patas estaban pegadas en la miel.\n\nAtrapadas, lamentaban haber sido tan glotonas. Moraleja: los excesos, aunque al principio parezcan agradables, pueden terminar causándonos problemas. Y así terminan estas fábulas, que llevan más de doscientos años enseñando a lectores de todas las edades."
     }
+  ],
+  "activities": [
+    {
+      "title": "Memorama de fábulas y moralejas",
+      "instructions": "Después de leer las fábulas, invite a los alumnos a jugar memorama en equipos pequeños, formando parejas entre cada fábula y su moraleja. Cada vez que un equipo encuentre una pareja, pídale que resuma la fábula con sus propias palabras y que comparta una situación de la vida diaria en la que se cumpla esa enseñanza.",
+      "minutes": 15,
+      "type": "memorama",
+      "content": [
+        {
+          "frente": "La lechera",
+          "reverso": "No descuides el presente por soñar demasiado con el futuro."
+        },
+        {
+          "frente": "La cigarra y la hormiga",
+          "reverso": "Quien no se prepara a tiempo, después sufre las consecuencias."
+        },
+        {
+          "frente": "El cuervo y el zorro",
+          "reverso": "Desconfía de quien te llena de elogios para sacar provecho."
+        },
+        {
+          "frente": "La zorra y las uvas",
+          "reverso": "Fingir que no queríamos algo no cambia que no pudimos conseguirlo."
+        },
+        {
+          "frente": "El león y el ratón",
+          "reverso": "Nadie es tan pequeño que no pueda ayudar ni tan grande que no necesite ayuda."
+        },
+        {
+          "frente": "La gallina de los huevos de oro",
+          "reverso": "La avaricia hace perder lo que ya se tiene."
+        },
+        {
+          "frente": "Las moscas",
+          "reverso": "Los excesos pueden atraparnos aunque al principio parezcan agradables."
+        }
+      ],
+      "questions": []
+    }
   ]
 }

@@ -57,5 +57,56 @@
       "image": "page-12.jpg",
       "text": "Esa noche, los niños agradecen a su padre por el viaje que nunca olvidarán y le prometen recordarlo siempre.\n\nEsa noche, los niños agradecen a su padre por el viaje que nunca olvidarán y le prometen recordarlo siempre.\n\nMás tarde, María besa a Bodoni, le dice que ahora comprende lo que hizo y le pide que alguna noche la lleve a dar un paseo corto, y él le responde con un «buenas noches» tranquilo en la oscuridad de la casa."
     }
+  ],
+  "activities": [
+    {
+      "title": "Un viaje a Marte sin salir del patio",
+      "instructions": "Después de leer el cuento, invite a los alumnos a responder las preguntas de manera individual y posteriormente compartir algunas respuestas en equipo. Motívelos a regresar al texto para explicar las decisiones de Bodoni y a reflexionar sobre la imaginación, el ingenio y el amor familiar.",
+      "minutes": 15,
+      "type": "conversacion",
+      "content": [],
+      "questions": [
+        {
+          "prompt": "¿Qué le dijo el viejo Bramante a Bodoni sobre los viajes en cohete?",
+          "answer": "Que la gente pobre nunca podría viajar en cohete y que, si solo un miembro de la familia viajaba, los demás sentirían envidia.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Cómo decidió la familia quién viajaría a Marte con los ahorros?",
+          "answer": "Sortearon con pajitas; primero María y luego Paolo sacaron la corta, pero ambos renunciaron, y al final decidieron que nadie viajaría.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Qué le compró Bodoni al señor Mathews y para qué tenía guardado ese dinero?",
+          "answer": "Un modelo de aluminio de un cohete por dos mil dólares; el dinero era para comprar maquinaria.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Por qué Bodoni cambió de idea cuando estaba a punto de destruir el cohete?",
+          "answer": "Al mirar la nave y las luces de su casa, se le ocurrió usarla para crear un viaje imaginario a Marte para sus hijos.",
+          "type": "comprender"
+        },
+        {
+          "prompt": "¿Cómo logró Bodoni que sus hijos creyeran que viajaban al espacio?",
+          "answer": "Colocó motores viejos y hamacas, y usó pantallas, espejos y películas para simular el despegue, la Luna, los meteoros y la llegada a Marte.",
+          "type": "comprender"
+        },
+        {
+          "prompt": "¿Qué quiso decir María cuando le dijo a Bodoni que ahora comprendía lo que había hecho?",
+          "answer": "Que entendió que su esposo no había desperdiciado el dinero, sino que regaló a sus hijos un recuerdo inolvidable compartido por toda la familia.",
+          "type": "comprender"
+        },
+        {
+          "prompt": "¿Crees que el viaje fue «real» para los niños? ¿Por qué un recuerdo puede valer más que un objeto?",
+          "answer": "Ejemplo: Sí, porque lo vivieron con emoción y lo recordarán siempre; los recuerdos con la familia no se rompen ni se pierden.",
+          "type": "conectar"
+        },
+        {
+          "prompt": "¿Recuerdas algún momento en que alguien de tu familia usó su ingenio para hacerte feliz con pocos recursos? Cuéntalo.",
+          "answer": "Ejemplo: Mi papá armó una casa de campaña con sábanas en la sala y acampamos ahí toda la noche.",
+          "type": "conectar"
+        }
+      ]
+    }
   ]
 }

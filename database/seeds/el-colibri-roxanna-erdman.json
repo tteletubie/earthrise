@@ -1,0 +1,88 @@
+{
+  "key": "el-colibri-roxanna-erdman",
+  "title": "El Colibrí",
+  "author": "Roxanna Erdman",
+  "illustrator": "Fabricio Vanden Broeck",
+  "description": null,
+  "category": "Naturaleza",
+  "grade": "4°",
+  "minutes": 10,
+  "cover": "cover.jpg",
+  "pages": [
+    {
+      "image": "page-01.jpg",
+      "text": "Los mayas, más viejos y sabios, cuentan\nque los dioses crearon todas las cosas\nde la Tierra. Y a cada animal, a cada\nárbol y a cada piedra le encargaron\nun trabajo. Pero, cuando ya habían\nterminado, notaron que no había nadie\nencargado de llevar los deseos y los\npensamientos de un lado a otro."
+    },
+    {
+      "image": "page-02.jpg",
+      "text": "Como ya no tenían barro ni maíz\npara hacer otro animal, tomaron una\npiedra de jade y tallaron una flecha.\nEra una flecha muy chiquita. Cuando\nestuvo lista, soplaron sobre ella y\nla flechita salió volando. Ya no era\nuna flechita, porque estaba viva.\nLos dioses habían hecho un colibrí."
+    },
+    {
+      "image": "page-03.jpg",
+      "text": "Era tan frágil y tan ligero el colibrí\nque podía acercarse a las flores más\ndelicadas sin mover uno solo de sus\npétalos. Sus plumas brillaban bajo el\nsol como gotas de lluvia y reflejaban\ntodos los colores."
+    },
+    {
+      "image": "page-04.jpg",
+      "text": "Entonces los hombres trataron\nde atrapar al pájaro precioso para\nadornarse con sus plumitas. Los dioses\nse enojaron y ordenaron: \"Si alguien lo\natrapa, el colibrí morirá\".\nPor eso, nunca nadie ha visto un\ncolibrí en una jaula ni en la mano de\nun hombre."
+    },
+    {
+      "image": "page-05.jpg",
+      "text": "Así, el misterioso y delicado pajarillo\npudo hacer tranquilo su trabajo: llevar\nde aquí para allá los pensamientos de\nlos hombres. Si te desean un bien, él\nte trae el deseo; si te desean un mal, él\ntambién te lo trae."
+    },
+    {
+      "image": "page-06.jpg",
+      "text": "Si un colibrí vuela alrededor de tu\ncabeza, no lo toques. Él tomará tu deseo\ny lo llevará a los otros; piensa bien y\ndesea cosas buenas para todos. Por algo\npasa el colibrí por tu camino; puede ser\npor bien... o puede ser por mal."
+    }
+  ],
+  "activities": [
+    {
+      "title": "El misterioso viaje del colibrí",
+      "instructions": "Después de leer el cuento, invite a los alumnos a responder las preguntas de manera individual y posteriormente compartir algunas respuestas con sus compañeros. Motívelos a regresar al texto cuando necesiten encontrar información y a explicar sus opiniones. La actividad debe promover la participación, la reflexión y la comprensión del mensaje de la historia.",
+      "minutes": 15,
+      "type": "conversacion",
+      "content": [],
+      "questions": [
+        {
+          "prompt": "¿Qué materiales utilizaron los dioses para crear al colibrí?",
+          "answer": "Utilizaron una piedra de jade, que tallaron hasta darle forma de flecha.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Qué misión le encargaron los dioses al colibrí?",
+          "answer": "Llevar los deseos y pensamientos de las personas de un lugar a otro.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Por qué los dioses ordenaron que el colibrí moriría si alguien lo atrapaba?",
+          "answer": "Porque querían protegerlo de las personas que intentaban atraparlo para utilizar sus plumas como adorno.",
+          "type": "comprender"
+        },
+        {
+          "prompt": "¿Qué significa que el colibrí pueda acercarse a las flores sin mover sus pétalos?",
+          "answer": "Significa que es un animal muy ligero y delicado.",
+          "type": "comprender"
+        },
+        {
+          "prompt": "¿Qué sucede cuando un colibrí vuela alrededor de la cabeza de una persona, según el cuento?",
+          "answer": "El colibrí toma su deseo y lo lleva a otras personas.",
+          "type": "recordar"
+        },
+        {
+          "prompt": "¿Alguna vez has visto un colibrí? ¿Qué recuerdas de ese momento o qué te gustaría observar de él?",
+          "answer": "Sí, he visto uno en un jardín y me llamó la atención porque era pequeño y tenía colores brillantes.",
+          "type": "conectar"
+        },
+        {
+          "prompt": "¿Cuál es la enseñanza principal que transmite el cuento sobre los animales?",
+          "answer": "Que debemos respetar y proteger a los animales, permitirles vivir libremente y no lastimarlos por su belleza.",
+          "type": "comprender"
+        },
+        {
+          "prompt": "Menciona una acción que puedes realizar para demostrar respeto y cuidado hacia los animales.",
+          "answer": "Por ejemplo: No capturarlos, no lastimarlos y respetar su hábitat.",
+          "type": "comprender"
+        }
+      ]
+    }
+  ]
+}
